@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-11-28 05:44:11",
-  "total": 140,
+  "updated_at": "2026-11-29 04:39:46",
+  "total": 141,
   "briefs": [
+    {
+      "date": "2026-11-29",
+      "display": "2026年11月29日 星期日",
+      "series": "科技资讯",
+      "headline": "AI竞争转向算力与法务双线，OpenAI反诉苹果窃密",
+      "count": 18,
+      "tech_quota": 12,
+      "general_quota": 6,
+      "sources": [
+        "36氪",
+        "IT之家",
+        "Solidot",
+        "凤凰科技",
+        "澎湃"
+      ]
+    },
     {
       "date": "2026-11-28",
       "display": "2026年11月28日 星期六",
