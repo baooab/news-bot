@@ -1,0 +1,219 @@
+{
+  "series": "科技资讯",
+  "headline": "AI攻入数学核心，黎曼猜想证明通过独立验证",
+  "date": "2026-11-30",
+  "date_display": "2026年11月30日 星期一 农历十月廿二",
+  "weekday": "星期一",
+  "lunar": "农历十月廿二",
+  "overview": "本期主线是 AI 从语言模型向数学与密码学核心地带突破：黎曼猜想证明通过独立验证，专家警告全球金融加密体系或受冲击。同时 MiniMax 用 Rust 重写闭源软件、SK 联盟扩至 100 家企业，能力竞赛正转向基础科学与产业生态的深层博弈。",
+  "generated_at": "2026-11-30 05:02:13",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "summary": "最新：黎曼猜想证明通过独立验证！",
+      "text": "最新：黎曼猜想证明通过独立验证！",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4089413855164800",
+      "section": "tech",
+      "pub_time": 1795914888.009,
+      "pub_display": "11-29 09:14"
+    },
+    {
+      "index": 2,
+      "title": "AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击",
+      "summary": "AI 或已攻破密码学核心难题，专家警告全球金融与政府加密体系面临冲击",
+      "text": "AI 或已攻破密码学核心难题，专家警告全球金融与政府加密体系面临冲击",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1795954439.516,
+      "pub_display": "11-29 20:13"
+    },
+    {
+      "index": 3,
+      "title": "MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能",
+      "summary": "MiniMax 披露内部模型逆向评估：用 Rust 重写复杂闭源软件主要功能",
+      "text": "MiniMax 披露内部模型逆向评估：用 Rust 重写复杂闭源软件主要功能",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/158.htm",
+      "section": "tech",
+      "pub_time": 1795913242.0,
+      "pub_display": "11-29 08:47"
+    },
+    {
+      "index": 4,
+      "title": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
+      "summary": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
+      "text": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/218.htm",
+      "section": "tech",
+      "pub_time": 1795928374.0,
+      "pub_display": "11-29 12:59"
+    },
+    {
+      "index": 5,
+      "title": "人均2.8亿美元！Anthropic七位联创被曝：IPO套现近20亿",
+      "summary": "Anthropic 七位联创被曝 IPO 套现近 20 亿美元，人均 2.8 亿美元",
+      "text": "Anthropic 七位联创被曝 IPO 套现近 20 亿美元，人均 2.8 亿美元",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yRX9rAg1DT",
+      "section": "tech",
+      "pub_time": 1795924021.0,
+      "pub_display": "11-29 11:47"
+    },
+    {
+      "index": 6,
+      "title": "美国AI数据中心正引发“抢人大战”",
+      "summary": "美国 AI 数据中心引发抢人大战，算力扩张进入人力瓶颈期",
+      "text": "美国 AI 数据中心引发抢人大战，算力扩张进入人力瓶颈期",
+      "source": "凤凰科技",
+      "link": "https://original.ifeng.com/c/8yRBmnuU6LC",
+      "section": "tech",
+      "pub_time": 1795907347.0,
+      "pub_display": "11-29 07:09"
+    },
+    {
+      "index": 7,
+      "title": "SK海力士员工人均全年奖金或近400万元",
+      "summary": "SK海力士员工人均全年奖金或近400万元",
+      "text": "SK海力士员工人均全年奖金或近400万元",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yQ6wTYEzAi",
+      "section": "tech",
+      "pub_time": 1795935300.0,
+      "pub_display": "11-29 14:55"
+    },
+    {
+      "index": 8,
+      "title": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
+      "summary": "长安汽车金钟罩固态电池整车端开发推进，能量密度≥350Wh/kg",
+      "text": "长安汽车金钟罩固态电池整车端开发推进，能量密度≥350Wh/kg",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/177.htm",
+      "section": "tech",
+      "pub_time": 1795917258.0,
+      "pub_display": "11-29 09:54"
+    },
+    {
+      "index": 9,
+      "title": "核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布",
+      "summary": "我国核电领域首个自主可控三维工厂设计软件“核枢龙宸”发布",
+      "text": "我国核电领域首个自主可控三维工厂设计软件“核枢龙宸”发布",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/161.htm",
+      "section": "tech",
+      "pub_time": 1795913901.0,
+      "pub_display": "11-29 08:58"
+    },
+    {
+      "index": 10,
+      "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+      "summary": "上海交大李政道研究所启动 AI 驱动自主物理实验室，探索未知物理世界",
+      "text": "上海交大李政道研究所启动 AI 驱动自主物理实验室，探索未知物理世界",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/150.htm",
+      "section": "tech",
+      "pub_time": 1795910975.0,
+      "pub_display": "11-29 08:09"
+    },
+    {
+      "index": 11,
+      "title": "少数用户设备遭勒索病毒攻击：极空间私有云发布重要安全提醒，称务必检查并关闭 DMZ",
+      "summary": "极空间私有云少数用户设备遭勒索病毒攻击，官方提醒关闭 DMZ",
+      "text": "极空间私有云少数用户设备遭勒索病毒攻击，官方提醒关闭 DMZ",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/211.htm",
+      "section": "tech",
+      "pub_time": 1795926150.0,
+      "pub_display": "11-29 12:22"
+    },
+    {
+      "index": 12,
+      "title": "Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS 系统，称网络攻击风险正在扩大",
+      "summary": "Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS，称网络攻击风险扩大",
+      "text": "Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS，称网络攻击风险扩大",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/153.htm",
+      "section": "tech",
+      "pub_time": 1795912153.0,
+      "pub_display": "11-29 08:29"
+    },
+    {
+      "index": 13,
+      "title": "“欧佩克+”主要产油国呼吁确保能源供应安全",
+      "summary": "“欧佩克+”主要产油国呼吁确保能源供应安全",
+      "text": "“欧佩克+”主要产油国呼吁确保能源供应安全",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1795983384.139,
+      "pub_display": "11-30 04:16"
+    },
+    {
+      "index": 14,
+      "title": "五地证监局同日披露多份罚单，一券商员工借账户炒股被罚没1627万元",
+      "summary": "五地证监局同日披露多份罚单，一券商员工借账户炒股被罚没 1627 万元",
+      "text": "五地证监局同日披露多份罚单，一券商员工借账户炒股被罚没 1627 万元",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1795961651.015,
+      "pub_display": "11-29 22:14"
+    },
+    {
+      "index": 15,
+      "title": "央视曝光部分惠民饮水工程成“摆设”：耗资数千万元村民仍挑水",
+      "summary": "央视曝光部分惠民饮水工程成“摆设”：耗资数千万元村民仍挑水",
+      "text": "央视曝光部分惠民饮水工程成“摆设”：耗资数千万元村民仍挑水",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1795960126.96,
+      "pub_display": "11-29 21:48"
+    },
+    {
+      "index": 16,
+      "title": "央媒曝光湖北公安县丹水河变黑水河：大面积死鱼死虾，记者取样被执法队长阻拦",
+      "summary": "央媒曝光湖北公安县丹水河变黑水河，大面积死鱼死虾，记者取样被阻拦",
+      "text": "央媒曝光湖北公安县丹水河变黑水河，大面积死鱼死虾，记者取样被阻拦",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1795929137.438,
+      "pub_display": "11-29 13:12"
+    },
+    {
+      "index": 17,
+      "title": "品胜再次召回近1.2万个充电宝，距上次召回不足三个月",
+      "summary": "品胜再次召回近 1.2 万个充电宝，距上次召回不足三个月",
+      "text": "品胜再次召回近 1.2 万个充电宝，距上次召回不足三个月",
+      "source": "凤凰科技",
+      "link": "https://original.ifeng.com/c/8yRrD3a0ABw",
+      "section": "general",
+      "pub_time": 1795937363.0,
+      "pub_display": "11-29 15:29"
+    },
+    {
+      "index": 18,
+      "title": "上海预计连续7天最高气温超20℃，或将破历史同期最高纪录",
+      "summary": "上海预计连续 7 天最高气温超 20℃，或将破历史同期最高纪录",
+      "text": "上海预计连续 7 天最高气温超 20℃，或将破历史同期最高纪录",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1795951414.488,
+      "pub_display": "11-29 19:23"
+    }
+  ]
+}
