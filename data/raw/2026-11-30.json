@@ -1,142 +1,106 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30 05:02:13",
-  "total": 199,
+  "generated_at": "2026-11-30 22:15:16",
+  "total": 241,
   "source_count": {
     "澎湃": 34,
     "中新网": 30,
     "IT之家": 60,
-    "36氪": 18,
-    "凤凰科技": 55,
-    "Solidot": 2
+    "36氪": 48,
+    "凤凰科技": 60,
+    "Solidot": 9
   },
   "sources": {
     "澎湃": [
       {
-        "title": "国常会重磅信号稳市！10位券商首席最新解读：资本市场战略定位提升，A股“政策底”已现",
+        "title": "西班牙大选改写政治格局：首相桑切斯承认败选，极右翼政党或首次入阁",
         "link": "",
-        "pub_time": 1795908853.014,
-        "pub_display": "11-29 07:34"
+        "pub_time": 1795999335.39,
+        "pub_display": "11-30 08:42"
       },
       {
-        "title": "马上测｜新规实施后电信、移动、联通、广电开机广告没了，仍有电信用户开机不能全屏直播",
+        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
         "link": "",
-        "pub_time": 1795908813.055,
-        "pub_display": "11-29 07:33"
+        "pub_time": 1796000498.509,
+        "pub_display": "11-30 09:01"
       },
       {
-        "title": "谭案说法｜北大教师遭医疗损害单眼近乎失明维权11年获赔388万元，锁定证据是关键",
+        "title": "100比101不敌黎巴嫩，中国男篮致歉",
         "link": "",
-        "pub_time": 1795932045.283,
-        "pub_display": "11-29 14:00"
+        "pub_time": 1795988310.015,
+        "pub_display": "11-30 05:38"
       },
       {
-        "title": "央媒曝光湖北公安县丹水河变黑水河：大面积死鱼死虾，记者取样被执法队长阻拦",
+        "title": "神舟二十三号载人飞船返回舱成功着陆，首次中外航天员联合飞行顺利完成",
         "link": "",
-        "pub_time": 1795929137.438,
-        "pub_display": "11-29 13:12"
+        "pub_time": 1795991024.761,
+        "pub_display": "11-30 06:23"
       },
       {
-        "title": "央视曝光部分惠民饮水工程成“摆设”：耗资数千万元村民仍挑水",
+        "title": "经纬度｜二手经济火热，该省省、该花花",
         "link": "",
-        "pub_time": 1795960126.96,
-        "pub_display": "11-29 21:48"
+        "pub_time": 1796002504.829,
+        "pub_display": "11-30 09:35"
       },
       {
-        "title": "人民锐评：“Human省”论文一路过关，问题不只在作者",
+        "title": "大学应有的模样｜大学要教学生怎么使用AI算力",
         "link": "",
-        "pub_time": 1795917587.962,
-        "pub_display": "11-29 09:59"
+        "pub_time": 1796000215.738,
+        "pub_display": "11-30 08:56"
       },
       {
-        "title": "李子柒当选四川省文联副主席，工人日报：视野请不要局限于网红“上岸”",
+        "title": "张雪给员工发茅台被告知“一次只能买6箱”，贵州茅台回应：尽全力服务好",
         "link": "",
-        "pub_time": 1795906972.439,
-        "pub_display": "11-29 07:02"
+        "pub_time": 1796036124.327,
+        "pub_display": "11-30 18:55"
       },
       {
-        "title": "湛江一女大学生校门口过斑马线被撞致颅内出血，多方回应",
+        "title": "马上评｜“信息撮合”成了盗窃帮凶？货拉拉不能装糊涂",
         "link": "",
-        "pub_time": 1795917465.823,
-        "pub_display": "11-29 09:57"
+        "pub_time": 1796026686.272,
+        "pub_display": "11-30 16:18"
       },
       {
-        "title": "专访丨董思成：认真做喜欢的事，每个阶段都有意义",
+        "title": "中国男篮，又到了算分时刻",
         "link": "",
-        "pub_time": 1795943798.067,
-        "pub_display": "11-29 17:16"
+        "pub_time": 1796012482.608,
+        "pub_display": "11-30 12:21"
       },
       {
-        "title": "上海预计连续7天最高气温超20℃，或将破历史同期最高纪录",
+        "title": "央视曝光农村供水工程 “建而不用”，湖南、河南两地连夜整改",
         "link": "",
-        "pub_time": 1795951414.488,
-        "pub_display": "11-29 19:23"
+        "pub_time": 1795969618.433,
+        "pub_display": "11-30 00:26"
       },
       {
-        "title": "2027年度国考公共科目笔试举行，270.4万人参加",
+        "title": "照明灯强光刺眼、严重超速，私改电动自行车为何屡禁不止？",
         "link": "",
-        "pub_time": 1795949423.852,
-        "pub_display": "11-29 18:50"
+        "pub_time": 1795995896.33,
+        "pub_display": "11-30 07:44"
       },
       {
-        "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
+        "title": "湖北郧西三中回应“学生购买演出服穿完退货”：正积极与商家对接处置",
         "link": "",
-        "pub_time": 1795912452.724,
-        "pub_display": "11-29 08:34"
+        "pub_time": 1796004060.58,
+        "pub_display": "11-30 10:01"
       },
       {
-        "title": "AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击",
+        "title": "马伯庸遭遇瓶颈期，但《两京十五日》口碑分化不能怪他",
         "link": "",
-        "pub_time": 1795954439.516,
-        "pub_display": "11-29 20:13"
+        "pub_time": 1796008659.742,
+        "pub_display": "11-30 11:17"
       },
       {
-        "title": "经济日报金观平：稳资本市场就是稳发展大局",
+        "title": "保交楼项目拖欠工资多年，专用账户资金疑似被其他项目人员套用，湖北黄冈人社局回复线索已移交公安",
         "link": "",
-        "pub_time": 1795906861.585,
-        "pub_display": "11-29 07:01"
+        "pub_time": 1796003292.723,
+        "pub_display": "11-30 09:48"
       },
       {
-        "title": "湖北成立联合调查组，对公安县丹水河受污染情况展开调查",
+        "title": "乌兰浩特一家长驾车入校11岁学生被撞伤，事发小学多人被处分",
         "link": "",
-        "pub_time": 1795944293.763,
-        "pub_display": "11-29 17:24"
-      },
-      {
-        "title": "言短意长｜是时候让仿品退出博物馆了",
-        "link": "",
-        "pub_time": 1795939232.166,
-        "pub_display": "11-29 16:00"
-      },
-      {
-        "title": "融资保证金比例降至80%明起施行，各证券公司已做好准备",
-        "link": "",
-        "pub_time": 1795937779.52,
-        "pub_display": "11-29 15:36"
-      },
-      {
-        "title": "有游泳运动员被曝婚讯传闻，体总：这场八卦闹剧当休矣",
-        "link": "",
-        "pub_time": 1795938679.322,
-        "pub_display": "11-29 15:51"
-      },
-      {
-        "title": "视频丨南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
-        "link": "",
-        "pub_time": 1795943725.005,
-        "pub_display": "11-29 17:15"
-      },
-      {
-        "title": "AI进厂挑战：生产现场数据和数据背后的人",
-        "link": "",
-        "pub_time": 1795919784.057,
-        "pub_display": "11-29 10:36"
-      },
-      {
-        "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
-        "link": "",
-        "pub_time": 1795967533.448,
-        "pub_display": "11-29 23:52"
+        "pub_time": 1796013980.251,
+        "pub_display": "11-30 12:46"
       },
       {
         "title": "五地证监局同日披露多份罚单，一券商员工借账户炒股被罚没1627万元",
@@ -145,1065 +109,1353 @@
         "pub_display": "11-29 22:14"
       },
       {
-        "title": "韩国警方调查已故“满分学霸”涉嫌AI作弊案",
+        "title": "天津市委常委、常务副市长王旭任天津市委副书记",
         "link": "",
-        "pub_time": 1795961187.262,
-        "pub_display": "11-29 22:06"
+        "pub_time": 1796001043.534,
+        "pub_display": "11-30 09:10"
       },
       {
-        "title": "技术派｜日本将引进新型反舰导弹，瞄准“反航母”作战？",
+        "title": "广州市长孙志洋任湖北省委常委、武汉市委书记，盛阅春不再担任",
         "link": "",
-        "pub_time": 1795960842.138,
-        "pub_display": "11-29 22:00"
+        "pub_time": 1796007521.554,
+        "pub_display": "11-30 10:58"
       },
       {
-        "title": "央视曝光部分惠民饮水工程成“摆设”：耗资数千万元村民仍挑水",
+        "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
         "link": "",
-        "pub_time": 1795960126.96,
-        "pub_display": "11-29 21:48"
+        "pub_time": 1795967533.448,
+        "pub_display": "11-29 23:52"
       },
       {
-        "title": "神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪",
+        "title": "搭乘神舟二十三号返回的3名航天员平安抵京，将进入隔离恢复期",
         "link": "",
-        "pub_time": 1795958567.667,
-        "pub_display": "11-29 21:22"
+        "pub_time": 1796013028.058,
+        "pub_display": "11-30 12:30"
       },
       {
-        "title": "澎湃早晚报｜晚安湃·两年，仰望到近看",
-        "link": "https://m.thepaper.cn/papernews/morningEveningPaper?n=268426",
-        "pub_time": 1795955837.628,
-        "pub_display": "11-29 20:37"
+        "title": "核观察｜轰炸机巡航、核潜艇交付，俄罗斯为何突然在远东“核亮剑”",
+        "link": "",
+        "pub_time": 1796043688.449,
+        "pub_display": "11-30 21:01"
       },
       {
-        "title": "AI或已攻破密码学核心难题，专家警告全球金融与政府加密体系或面临冲击",
+        "title": "应急管理部：高度重视超强厄尔尼诺事件影响",
         "link": "",
-        "pub_time": 1795954439.516,
-        "pub_display": "11-29 20:13"
+        "pub_time": 1796043184.934,
+        "pub_display": "11-30 20:53"
       },
       {
-        "title": "50余人逃单仅1人付10元？武汉警方：系误入橘园采摘引发纠纷",
+        "title": "2026新闻日历丨澎湃早晚报合辑（十一月）",
         "link": "",
-        "pub_time": 1795953525.166,
-        "pub_display": "11-29 19:58"
+        "pub_time": 1796041673.798,
+        "pub_display": "11-30 20:27"
       },
       {
-        "title": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪",
+        "title": "经济增速领跑欧元区，西班牙执政党为什么反而输了大选？｜907编辑部",
         "link": "",
-        "pub_time": 1795951829.364,
-        "pub_display": "11-29 19:30"
+        "pub_time": 1796041656.765,
+        "pub_display": "11-30 20:27"
       },
       {
-        "title": "270.4万人参加国考笔试",
+        "title": "上海第11批集中供地收金49.7亿元：两地块均溢价成交，土拍热度延续",
         "link": "",
-        "pub_time": 1795949423.852,
-        "pub_display": "11-29 18:50"
+        "pub_time": 1796041410.649,
+        "pub_display": "11-30 20:23"
       },
       {
-        "title": "12月新规涉及食品安全交通",
+        "title": "商务部、海关总署：对部分腿式机器人相关物项实施出口管制",
         "link": "",
-        "pub_time": 1795942616.299,
-        "pub_display": "11-29 16:56"
+        "pub_time": 1796040228.133,
+        "pub_display": "11-30 20:03"
       },
       {
-        "title": "视频丨神舟二十三号飞船返回制动结束，航天员报告感觉良好",
-        "link": "",
-        "pub_time": 1795985993.793,
-        "pub_display": "11-30 04:59"
+        "title": "澎湃早晚报｜晚安湃·西班牙，向右转",
+        "link": "https://m.thepaper.cn/papernews/morningEveningPaper?n=268431",
+        "pub_time": 1796040081.57,
+        "pub_display": "11-30 20:01"
       },
       {
-        "title": "“欧佩克+”主要产油国呼吁确保能源供应安全",
+        "title": "明查｜特斯拉Optimus机器人在工坊“熟练敲钉”？网传视频为AI二创",
         "link": "",
-        "pub_time": 1795983384.139,
-        "pub_display": "11-30 04:16"
+        "pub_time": 1796037416.585,
+        "pub_display": "11-30 19:16"
+      },
+      {
+        "title": "公布，2027年1月1日起施行",
+        "link": "",
+        "pub_time": 1796036593.726,
+        "pub_display": "11-30 19:03"
+      },
+      {
+        "title": "明天起，2027年度个税专项附加扣除信息确认启动",
+        "link": "",
+        "pub_time": 1796036162.127,
+        "pub_display": "11-30 18:56"
+      },
+      {
+        "title": "“2026中国企业500强”出炉",
+        "link": "",
+        "pub_time": 1796025471.457,
+        "pub_display": "11-30 15:57"
+      },
+      {
+        "title": "“医保定额报销”政策扩围",
+        "link": "",
+        "pub_time": 1796031680.397,
+        "pub_display": "11-30 17:41"
+      },
+      {
+        "title": "天合光能拟增资13.5亿元加码储能业务",
+        "link": "",
+        "pub_time": 1796047761.642,
+        "pub_display": "11-30 22:09"
+      },
+      {
+        "title": "解读丨中国对部分腿式机器人相关物项实施出口管制：闸门落下，航路打开",
+        "link": "",
+        "pub_time": 1796047654.408,
+        "pub_display": "11-30 22:07"
       }
     ],
     "中新网": [
       {
-        "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
-        "pub_time": 1795935723.0,
-        "pub_display": "11-29 15:02"
+        "title": "17.7万名外卖骑手成食品安全监督员 8.4万个问题线索被核查处置",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740308.shtml",
+        "pub_time": 1796017512.0,
+        "pub_display": "11-30 13:45"
       },
       {
-        "title": "第四届“中医药前沿交叉技术”博士后学术交流活动在漳州开幕",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml",
-        "pub_time": 1795931730.0,
-        "pub_display": "11-29 13:55"
+        "title": "中国超110个国家气象站刷新11月下旬最高气温历史极值",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740297.shtml",
+        "pub_time": 1796017298.0,
+        "pub_display": "11-30 13:41"
       },
       {
-        "title": "“星润童心”慈善项目落地广州市天河区启慧学校",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739756.shtml",
-        "pub_time": 1795929784.0,
-        "pub_display": "11-29 13:23"
+        "title": "哈尔滨市香坊区：伏尔加庄园、彩灯大世界两大IP升级迎客",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740288.shtml",
+        "pub_time": 1796016112.0,
+        "pub_display": "11-30 13:21"
       },
       {
-        "title": "“我们衢州见”2026中美民间友好交流活动在北京举行",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739755.shtml",
-        "pub_time": 1795929736.0,
-        "pub_display": "11-29 13:22"
+        "title": "云南民营企业家纳汝明：三十余载致力守正创新民族菜",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740290.shtml",
+        "pub_time": 1796016100.0,
+        "pub_display": "11-30 13:21"
       },
       {
-        "title": "全国24支醒狮队伍齐聚广州争夺狮王桂冠",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739754.shtml",
-        "pub_time": 1795929620.0,
-        "pub_display": "11-29 13:20"
+        "title": "海南旅游拓展新体验 国际游客玩法持续“上新”",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740286.shtml",
+        "pub_time": 1796016050.0,
+        "pub_display": "11-30 13:20"
       },
       {
-        "title": "广西河池推出AI“数字三姐”开展精准普法",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739753.shtml",
-        "pub_time": 1795929524.0,
-        "pub_display": "11-29 13:18"
+        "title": "黑龙江多维度激活巾帼力量 赋能地方振兴发展",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740287.shtml",
+        "pub_time": 1796016046.0,
+        "pub_display": "11-30 13:20"
       },
       {
-        "title": "中国计算机学会计算机博物馆在浙江东阳开馆",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739749.shtml",
-        "pub_time": 1795928525.0,
-        "pub_display": "11-29 13:02"
+        "title": "一江清水出云南 中缅“胞波”叙深情",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740278.shtml",
+        "pub_time": 1796015848.0,
+        "pub_display": "11-30 13:17"
       },
       {
-        "title": "美食文旅节目《寻味山海》在北京昌平觅燕山栗林好风味",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739748.shtml",
-        "pub_time": 1795928242.0,
-        "pub_display": "11-29 12:57"
+        "title": "2026年广东知识产权国际人才交流项目活动在深圳举行",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740277.shtml",
+        "pub_time": 1796015802.0,
+        "pub_display": "11-30 13:16"
       },
       {
-        "title": "（乡村行·看振兴）贵州水城：农民画讲述幸福故事",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739745.shtml",
-        "pub_time": 1795928162.0,
-        "pub_display": "11-29 12:56"
+        "title": "第五届“闽港澳台侨社会责任推广大使”颁授典礼在福州举行",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740272.shtml",
+        "pub_time": 1796015498.0,
+        "pub_display": "11-30 13:11"
       },
       {
-        "title": "财经调查丨耗资数千万元村民仍挑水 惠民饮水工程成“纯摆设”",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739747.shtml",
-        "pub_time": 1795928106.0,
-        "pub_display": "11-29 12:55"
+        "title": "广东气温逐渐回升 全省最高气温达27.3℃",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740263.shtml",
+        "pub_time": 1796015488.0,
+        "pub_display": "11-30 13:11"
       },
       {
-        "title": "财经调查丨投资千万元饮水工程没通水！惠民饮水工程打水漂",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739744.shtml",
-        "pub_time": 1795928040.0,
-        "pub_display": "11-29 12:54"
+        "title": "第四届北京市大学生中外文化交流节举行",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740259.shtml",
+        "pub_time": 1796015390.0,
+        "pub_display": "11-30 13:09"
       },
       {
-        "title": "南北风物荟萃福州 “八方风物市集”鸣锣开市",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739738.shtml",
-        "pub_time": 1795927758.0,
-        "pub_display": "11-29 12:49"
+        "title": "今年汛期广东成功避让地质灾害36起",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740257.shtml",
+        "pub_time": 1796015324.0,
+        "pub_display": "11-30 13:08"
       },
       {
-        "title": "财经调查丨饮水工程糊涂账 四个部门竟有四种说法",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739742.shtml",
-        "pub_time": 1795927612.0,
-        "pub_display": "11-29 12:46"
+        "title": "假“专家”真收割 杭州警方打掉非法荐股窝点",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740255.shtml",
+        "pub_time": 1796015282.0,
+        "pub_display": "11-30 13:08"
       },
       {
-        "title": "37个国家和地区2000名选手登顶广州塔",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739733.shtml",
-        "pub_time": 1795926803.0,
-        "pub_display": "11-29 12:33"
+        "title": "深圳国际仲裁院乌鲁木齐中心揭牌",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740251.shtml",
+        "pub_time": 1796015013.0,
+        "pub_display": "11-30 13:03"
       },
       {
-        "title": "黑龙江省气象台发布道路结冰和降雪预报",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739729.shtml",
-        "pub_time": 1795926038.0,
-        "pub_display": "11-29 12:20"
+        "title": "甘肃白银“农家小院”的灯光",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740245.shtml",
+        "pub_time": 1796014793.0,
+        "pub_display": "11-30 12:59"
       },
       {
-        "title": "广西下达2026年水库移民资金37.7亿元",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739718.shtml",
-        "pub_time": 1795924891.0,
-        "pub_display": "11-29 12:01"
+        "title": "大雪未至暖先到 哈尔滨中央大街98级台阶“限时装备”今冬再升级",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740280.shtml",
+        "pub_time": 1796014625.0,
+        "pub_display": "11-30 12:57"
       },
       {
-        "title": "厦门口岸今年出入境旅客量破600万人次 台胞同比增超25%",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739717.shtml",
-        "pub_time": 1795924597.0,
-        "pub_display": "11-29 11:56"
+        "title": "沈阳“九·一八”历史博物馆：用志愿服务讲好抗战历史",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740282.shtml",
+        "pub_time": 1796014583.0,
+        "pub_display": "11-30 12:56"
       },
       {
-        "title": "西藏墨脱2026年“冬游墨脱·奔赴暖阳”系列文旅活动启幕",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739690.shtml",
-        "pub_time": 1795924371.0,
-        "pub_display": "11-29 11:52"
+        "title": "雄安新区累计开发面积覆盖225平方公里",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740273.shtml",
+        "pub_time": 1796014069.0,
+        "pub_display": "11-30 12:47"
       },
       {
-        "title": "西藏在建投资最大的中型水库梅帕塘水库正式并网发电",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739684.shtml",
-        "pub_time": 1795924165.0,
-        "pub_display": "11-29 11:49"
+        "title": "新疆职工长期护理保险参保缴费工作将全面启动",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740271.shtml",
+        "pub_time": 1796014009.0,
+        "pub_display": "11-30 12:46"
       },
       {
-        "title": "草原上的生命守护者：让民族医学守护好群众健康",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739678.shtml",
-        "pub_time": 1795924109.0,
-        "pub_display": "11-29 11:48"
+        "title": "专家学者江西九江共话茶文化传承与传播",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740266.shtml",
+        "pub_time": 1796013666.0,
+        "pub_display": "11-30 12:41"
       },
       {
-        "title": "健康中国浙江先行：让“全生命周期健康”更具实感",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739705.shtml",
-        "pub_time": 1795923800.0,
-        "pub_display": "11-29 11:43"
+        "title": "网传“重庆放3天雪假”不实（2026·11·30）",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740262.shtml",
+        "pub_time": 1796013442.0,
+        "pub_display": "11-30 12:37"
       },
       {
-        "title": "非遗拥抱数字浪潮 广西马山推动文化瑰宝“活”起来",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739707.shtml",
-        "pub_time": 1795923662.0,
-        "pub_display": "11-29 11:41"
+        "title": "祁连山“自然课堂”：促人与万物由“共鸣”向“共生”",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740231.shtml",
+        "pub_time": 1796012585.0,
+        "pub_display": "11-30 12:23"
       },
       {
-        "title": "北京南中轴文博集群将用上绿色集中供能",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739669.shtml",
-        "pub_time": 1795923514.0,
-        "pub_display": "11-29 11:38"
+        "title": "特写：平安凯旋在冬夜",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740227.shtml",
+        "pub_time": 1796012553.0,
+        "pub_display": "11-30 12:22"
       },
       {
-        "title": "暴雪大暴雪！这里局地新增积雪50厘米！",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739715.shtml",
-        "pub_time": 1795922742.0,
-        "pub_display": "11-29 11:25"
+        "title": "赛场砺技强本领 全国应急通信比武交流活动举行",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740222.shtml",
+        "pub_time": 1796011198.0,
+        "pub_display": "11-30 11:59"
       },
       {
-        "title": "中缅边境云南西双版纳：一位民警的三十年坚守",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739663.shtml",
-        "pub_time": 1795922107.0,
-        "pub_display": "11-29 11:15"
+        "title": "（乡村行·看振兴）河南固始：小银针织就“归雁”共富路",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740221.shtml",
+        "pub_time": 1796010762.0,
+        "pub_display": "11-30 11:52"
       },
       {
-        "title": "11件中外艺术家作品串起浙江温州龙湾“一峰一谷”",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739653.shtml",
-        "pub_time": 1795921178.0,
-        "pub_display": "11-29 10:59"
+        "title": "新修订《苏州市阳澄湖水源水质保护条例》将于12月1日起施行",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740219.shtml",
+        "pub_time": 1796010527.0,
+        "pub_display": "11-30 11:48"
       },
       {
-        "title": "稻田里的“超级碗”：广西苍梧非遗抢花炮点燃冬日乡村",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739652.shtml",
-        "pub_time": 1795921122.0,
-        "pub_display": "11-29 10:58"
+        "title": "数百只珍稀东方白鹳飞抵广东",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740196.shtml",
+        "pub_time": 1796007183.0,
+        "pub_display": "11-30 10:53"
       },
       {
-        "title": "从“帐篷”到“港湾”：祁连山腹地管护员多年坚守八一冰川",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739648.shtml",
-        "pub_time": 1795921062.0,
-        "pub_display": "11-29 10:57"
+        "title": "黄海湿地监测到东方白鹳118只 “高空哨兵”助力科技护鸟",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740189.shtml",
+        "pub_time": 1796006684.0,
+        "pub_display": "11-30 10:44"
       },
       {
-        "title": "淮河流域最大跨径斜拉桥通车",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739640.shtml",
-        "pub_time": 1795920988.0,
-        "pub_display": "11-29 10:56"
+        "title": "功能品质双提升 湖北仙人渡镇绘就精致集镇建设新画卷",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740186.shtml",
+        "pub_time": 1796006510.0,
+        "pub_display": "11-30 10:41"
       },
       {
-        "title": "“冰雪专线”联通林海雪原 伊春铁力打造冬季旅游集散地",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739638.shtml",
-        "pub_time": 1795920265.0,
-        "pub_display": "11-29 10:44"
+        "title": "用一杯葡萄美酒，醉美在云南香格里拉",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740173.shtml",
+        "pub_time": 1796002404.0,
+        "pub_display": "11-30 09:33"
       }
     ],
     "IT之家": [
       {
-        "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
-        "link": "https://www.ithome.com/1/034/245.htm",
-        "pub_time": 1795939346.0,
-        "pub_display": "11-29 16:02"
+        "title": "宝马新世代 BMW i3 明年 1 月开启交付，30L 及 50L 车型 4 月交付",
+        "link": "https://www.ithome.com/1/034/722.htm",
+        "pub_time": 1796018392.0,
+        "pub_display": "11-30 13:59"
       },
       {
-        "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
-        "link": "https://www.ithome.com/1/034/244.htm",
-        "pub_time": 1795936561.0,
-        "pub_display": "11-29 15:16"
+        "title": "消息称徕卡 Q3 43 Monochrom 黑白数码相机将推限量版，全球仅 999 台",
+        "link": "https://www.ithome.com/1/034/721.htm",
+        "pub_time": 1796018339.0,
+        "pub_display": "11-30 13:58"
       },
       {
-        "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
-        "link": "https://www.ithome.com/1/034/243.htm",
-        "pub_time": 1795935807.0,
-        "pub_display": "11-29 15:03"
+        "title": "今日宜休 ISHO App 新增鸿蒙版，App Gallery 已上架",
+        "link": "https://www.ithome.com/1/034/720.htm",
+        "pub_time": 1796017553.0,
+        "pub_display": "11-30 13:45"
       },
       {
-        "title": "各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
-        "link": "https://www.ithome.com/1/034/242.htm",
-        "pub_time": 1795935268.0,
-        "pub_display": "11-29 14:54"
+        "title": "批量发布不实文章造谣抹黑，MCN 机构向顺丰公开致歉",
+        "link": "https://www.ithome.com/1/034/719.htm",
+        "pub_time": 1796016909.0,
+        "pub_display": "11-30 13:35"
       },
       {
-        "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
-        "link": "https://www.ithome.com/1/034/241.htm",
-        "pub_time": 1795934918.0,
-        "pub_display": "11-29 14:48"
+        "title": "海盗船与英伟达合作，推出企业级 XR 与 AI 加速计算服务器 Corsair PRO FlexGrid VisionStream",
+        "link": "https://www.ithome.com/1/034/718.htm",
+        "pub_time": 1796016585.0,
+        "pub_display": "11-30 13:29"
       },
       {
-        "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
-        "link": "https://www.ithome.com/1/034/240.htm",
-        "pub_time": 1795933647.0,
-        "pub_display": "11-29 14:27"
+        "title": "realme 真我 17 Ultra 手机参数曝光：全金属机身 + 主动散热 +9000mAh 大电池",
+        "link": "https://www.ithome.com/1/034/716.htm",
+        "pub_time": 1796015548.0,
+        "pub_display": "11-30 13:12"
       },
       {
-        "title": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米",
-        "link": "https://www.ithome.com/1/034/239.htm",
-        "pub_time": 1795933428.0,
-        "pub_display": "11-29 14:23"
+        "title": "苹果推出全新（RED）系列产品：含 AirPods Max 2、Apple Watch Series 12 等",
+        "link": "https://www.ithome.com/1/034/715.htm",
+        "pub_time": 1796015515.0,
+        "pub_display": "11-30 13:11"
       },
       {
-        "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
-        "link": "https://www.ithome.com/1/034/230.htm",
-        "pub_time": 1795932362.0,
-        "pub_display": "11-29 14:06"
+        "title": "商务部、海关总署对部分腿式机器人相关物项实施出口管制，12 月 29 日起实施",
+        "link": "https://www.ithome.com/1/034/714.htm",
+        "pub_time": 1796015196.0,
+        "pub_display": "11-30 13:06"
       },
       {
-        "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
-        "link": "https://www.ithome.com/1/034/229.htm",
-        "pub_time": 1795932340.0,
-        "pub_display": "11-29 14:05"
+        "title": "零跑汽车声明：警惕冒充“召回通知”的诈骗短信",
+        "link": "https://www.ithome.com/1/034/713.htm",
+        "pub_time": 1796014231.0,
+        "pub_display": "11-30 12:50"
       },
       {
-        "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
-        "link": "https://www.ithome.com/1/034/228.htm",
-        "pub_time": 1795932189.0,
-        "pub_display": "11-29 14:03"
+        "title": "我国发布伦理指引规范智能机器人研发，明确以人为本等 5 项基本原则",
+        "link": "https://www.ithome.com/1/034/712.htm",
+        "pub_time": 1796013920.0,
+        "pub_display": "11-30 12:45"
       },
       {
-        "title": "LVG 二阶段 0-3 出局，中国战队告别《CS2》PGL Major 新加坡 2026",
-        "link": "https://www.ithome.com/1/034/227.htm",
-        "pub_time": 1795932008.0,
-        "pub_display": "11-29 14:00"
+        "title": "游戏《影之刃零》上线整一个月：制作人梁其伟发文致谢，新的玩法正在研发中",
+        "link": "https://www.ithome.com/1/034/710.htm",
+        "pub_time": 1796013425.0,
+        "pub_display": "11-30 12:37"
       },
       {
-        "title": "闪鳞 11.3L 小机箱 S400AIR 在售：兼容 BKB 与标准 ITX 主板，349 元起",
-        "link": "https://www.ithome.com/1/034/226.htm",
-        "pub_time": 1795931948.0,
-        "pub_display": "11-29 13:59"
+        "title": "205 款游戏获批，国家新闻出版署公布 11 月国产网络游戏审批名单",
+        "link": "https://www.ithome.com/1/034/709.htm",
+        "pub_time": 1796012818.0,
+        "pub_display": "11-30 12:26"
       },
       {
-        "title": "饭山 iiyama 推出 ProLite XCB4994DQSU-B1 显示器，49 英寸 32:9 QHD 带鱼屏",
-        "link": "https://www.ithome.com/1/034/225.htm",
-        "pub_time": 1795931145.0,
-        "pub_display": "11-29 13:45"
+        "title": "市场监管总局：17.7 万名外卖骑手加入食品安全监督员队伍",
+        "link": "https://www.ithome.com/1/034/708.htm",
+        "pub_time": 1796012633.0,
+        "pub_display": "11-30 12:23"
       },
       {
-        "title": "神舟二十三号载人飞船返回舱即将返回，空中分队准备就绪",
-        "link": "https://www.ithome.com/1/034/223.htm",
-        "pub_time": 1795930669.0,
-        "pub_display": "11-29 13:37"
+        "title": "小米米家冰箱巨能装 Pro 508L 系列预售：十字门 / 法式门可选，2799 元起",
+        "link": "https://www.ithome.com/1/034/706.htm",
+        "pub_time": 1796012151.0,
+        "pub_display": "11-30 12:15"
       },
       {
-        "title": "优派“VA1653-3”15.6 英寸便携显示器开售：1080P 60Hz，554 元",
-        "link": "https://www.ithome.com/1/034/222.htm",
-        "pub_time": 1795930377.0,
-        "pub_display": "11-29 13:32"
+        "title": "消息称三星电子明年智能手机生产目标暂定为约 2.5 亿台，较今年出货量增加近 10%",
+        "link": "https://www.ithome.com/1/034/705.htm",
+        "pub_time": 1796011826.0,
+        "pub_display": "11-30 12:10"
       },
       {
-        "title": "福瑞泰克：800 万像素摄像头模组 FVM85 规模化量产交付，获头部车企定点",
-        "link": "https://www.ithome.com/1/034/220.htm",
-        "pub_time": 1795929629.0,
-        "pub_display": "11-29 13:20"
+        "title": "DeepSeek 招聘新岗位，加码 AI 智能体开发",
+        "link": "https://www.ithome.com/1/034/703.htm",
+        "pub_time": 1796010541.0,
+        "pub_display": "11-30 11:49"
       },
       {
-        "title": "海贝 HiBy R6 III Ultimate Edition 音乐播放器官宣，12 月登场",
-        "link": "https://www.ithome.com/1/034/219.htm",
-        "pub_time": 1795929124.0,
-        "pub_display": "11-29 13:12"
+        "title": "大众集团与埃森哲将组建 AI 驱动的工程合资企业，2026 年市场规模约 698 亿美元",
+        "link": "https://www.ithome.com/1/034/702.htm",
+        "pub_time": 1796010418.0,
+        "pub_display": "11-30 11:46"
       },
       {
-        "title": "SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态",
-        "link": "https://www.ithome.com/1/034/218.htm",
-        "pub_time": 1795928374.0,
-        "pub_display": "11-29 12:59"
+        "title": "R 星为《GTA6》游戏推送 01.003.000 更新，修复大量 Bug",
+        "link": "https://www.ithome.com/1/034/701.htm",
+        "pub_time": 1796009887.0,
+        "pub_display": "11-30 11:38"
       },
       {
-        "title": "优步收购德国外卖巨头 Delivery Hero 要约获 87.13% 股本支持，交易预计 2027 年下半年完成",
-        "link": "https://www.ithome.com/1/034/217.htm",
-        "pub_time": 1795928180.0,
-        "pub_display": "11-29 12:56"
+        "title": "博主多次使用贬损意味称谓代指小鹏汽车，公开致歉",
+        "link": "https://www.ithome.com/1/034/698.htm",
+        "pub_time": 1796009370.0,
+        "pub_display": "11-30 11:29"
       },
       {
-        "title": "“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消",
-        "link": "https://www.ithome.com/1/034/215.htm",
-        "pub_time": 1795927706.0,
-        "pub_display": "11-29 12:48"
+        "title": "达尔优 AE5 抓握电竞鼠标开售：重约 55g，到手价 299 元起",
+        "link": "https://www.ithome.com/1/034/697.htm",
+        "pub_time": 1796008800.0,
+        "pub_display": "11-30 11:20"
       },
       {
-        "title": "长城 H6L 混动版、插混版发布：手车互联全覆盖，10.59 万元起",
-        "link": "https://www.ithome.com/1/034/214.htm",
-        "pub_time": 1795927542.0,
-        "pub_display": "11-29 12:45"
+        "title": "CounterPoint：中东和非洲智能手机市场 Q3 暴跌 25%，三星苹果份额升至 43%",
+        "link": "https://www.ithome.com/1/034/675.htm",
+        "pub_time": 1796008538.0,
+        "pub_display": "11-30 11:15"
       },
       {
-        "title": "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
-        "link": "https://www.ithome.com/1/034/213.htm",
-        "pub_time": 1795927401.0,
-        "pub_display": "11-29 12:43"
+        "title": "挑战谷歌和微软：亚马逊 AWS 推出 Quick 办公套件，号称“AI 原生”",
+        "link": "https://www.ithome.com/1/034/691.htm",
+        "pub_time": 1796008724.0,
+        "pub_display": "11-30 11:18"
       },
       {
-        "title": "网易《逆水寒》手游藏品被全球最大计算机博物馆永久收藏",
-        "link": "https://www.ithome.com/1/034/212.htm",
-        "pub_time": 1795926906.0,
-        "pub_display": "11-29 12:35"
+        "title": "忆联推出消费级 QLC M.2 固态硬盘 AE631，提供 10GB/s 顺序性能",
+        "link": "https://www.ithome.com/1/034/662.htm",
+        "pub_time": 1796007972.0,
+        "pub_display": "11-30 11:06"
       },
       {
-        "title": "少数用户设备遭勒索病毒攻击：极空间私有云发布重要安全提醒，称务必检查并关闭 DMZ",
-        "link": "https://www.ithome.com/1/034/211.htm",
-        "pub_time": 1795926150.0,
-        "pub_display": "11-29 12:22"
+        "title": "7999 元：联想 ThinkBook 14 AI 办公本开启预约，酷睿 7 350 处理器",
+        "link": "https://www.ithome.com/1/034/661.htm",
+        "pub_time": 1796007582.0,
+        "pub_display": "11-30 10:59"
       },
       {
-        "title": "消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器",
-        "link": "https://www.ithome.com/1/034/210.htm",
-        "pub_time": 1795924705.0,
-        "pub_display": "11-29 11:58"
+        "title": "三星在美国停止 Galaxy Z 折叠屏手机免费更换内屏保护膜活动，将收费 39 美元",
+        "link": "https://www.ithome.com/1/034/660.htm",
+        "pub_time": 1796007334.0,
+        "pub_display": "11-30 10:55"
       },
       {
-        "title": "国产全新奔驰 VLE MPV 车型明年 1 月上市，预计售价 40-60 万元",
-        "link": "https://www.ithome.com/1/034/209.htm",
-        "pub_time": 1795923948.0,
-        "pub_display": "11-29 11:45"
+        "title": "理想 AI 眼镜 Livis 11 月 OTA 升级：新增自适应音量、录音标记功能",
+        "link": "https://www.ithome.com/1/034/659.htm",
+        "pub_time": 1796006829.0,
+        "pub_display": "11-30 10:47"
       },
       {
-        "title": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪",
-        "link": "https://www.ithome.com/1/034/207.htm",
-        "pub_time": 1795923840.0,
-        "pub_display": "11-29 11:44"
+        "title": "华硕 ROG 夜魔 98 HE 键盘 V2X 磁轴配置上市，2348.55 元",
+        "link": "https://www.ithome.com/1/034/657.htm",
+        "pub_time": 1796006714.0,
+        "pub_display": "11-30 10:45"
       },
       {
-        "title": "长城猛龙家族上市：燃油、混动双动力选择，限时换新价 13.69 万元起",
-        "link": "https://www.ithome.com/1/034/206.htm",
-        "pub_time": 1795923592.0,
-        "pub_display": "11-29 11:39"
+        "title": "价格不变速度更快：阿里千问 Qwen4-Max API 输出速度提升至 100+ tokens/s",
+        "link": "https://www.ithome.com/1/034/656.htm",
+        "pub_time": 1796006597.0,
+        "pub_display": "11-30 10:43"
       },
       {
-        "title": "开发者将《CS 1.6》游戏移植到 AutoCAD，支持 Dust 2、机器人对战",
-        "link": "https://www.ithome.com/1/034/205.htm",
-        "pub_time": 1795923079.0,
-        "pub_display": "11-29 11:31"
+        "title": "消息称苹果 iPhone Duo 折叠屏手机遭遇小幅减产",
+        "link": "https://www.ithome.com/1/034/655.htm",
+        "pub_time": 1796005967.0,
+        "pub_display": "11-30 10:32"
       },
       {
-        "title": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
-        "link": "https://www.ithome.com/1/034/200.htm",
-        "pub_time": 1795921821.0,
-        "pub_display": "11-29 11:10"
+        "title": "Keychron G6 HE 鼠标首发上市：光磁微动，内置电池 499 元、换电 599 元",
+        "link": "https://www.ithome.com/1/034/654.htm",
+        "pub_time": 1796005814.0,
+        "pub_display": "11-30 10:30"
       },
       {
-        "title": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
-        "link": "https://www.ithome.com/1/034/198.htm",
-        "pub_time": 1795921062.0,
-        "pub_display": "11-29 10:57"
+        "title": "网红“梭哈哥”被刑拘：曾售 68 万元课程，警方称正在侦办",
+        "link": "https://www.ithome.com/1/034/653.htm",
+        "pub_time": 1796005519.0,
+        "pub_display": "11-30 10:25"
       },
       {
-        "title": "NixOS 26.11 系统发布：搭载 GNOME 51、KDE Plasma 6.8",
-        "link": "https://www.ithome.com/1/034/197.htm",
-        "pub_time": 1795920406.0,
-        "pub_display": "11-29 10:46"
+        "title": "OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？",
+        "link": "https://www.ithome.com/1/034/651.htm",
+        "pub_time": 1796005281.0,
+        "pub_display": "11-30 10:21"
       },
       {
-        "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
-        "link": "https://www.ithome.com/1/034/195.htm",
-        "pub_time": 1795918885.0,
-        "pub_display": "11-29 10:21"
+        "title": "荣耀 MagicOS 十二月更新内容公布：新增丢失智能保护与远程锁定等功能",
+        "link": "https://www.ithome.com/1/034/647.htm",
+        "pub_time": 1796004911.0,
+        "pub_display": "11-30 10:15"
       },
       {
-        "title": "吉利星越 L PLUS 官宣 12 月 6 日上市，预售 15.77 万元起",
-        "link": "https://www.ithome.com/1/034/194.htm",
-        "pub_time": 1795918641.0,
-        "pub_display": "11-29 10:17"
+        "title": "珂芝 GT68HE 全铝有线磁轴键盘现货开售：0.001mm 精度，双灯位，到手价 449 元",
+        "link": "https://www.ithome.com/1/034/648.htm",
+        "pub_time": 1796004913.0,
+        "pub_display": "11-30 10:15"
       },
       {
-        "title": "育碧确认《雷曼：传奇再叙》需首日补丁，安装后可离线游玩",
-        "link": "https://www.ithome.com/1/034/179.htm",
-        "pub_time": 1795917319.0,
-        "pub_display": "11-29 09:55"
+        "title": "极氪第 100 万辆量产车下线，用时 5 年多",
+        "link": "https://www.ithome.com/1/034/639.htm",
+        "pub_time": 1796004366.0,
+        "pub_display": "11-30 10:06"
       },
       {
-        "title": "大众安徽刘展术：明年 1 月与众 06、07 四驱高性能版将上市",
-        "link": "https://www.ithome.com/1/034/178.htm",
-        "pub_time": 1795917276.0,
-        "pub_display": "11-29 09:54"
+        "title": "2.1-Pro 接棒：华为云 openPangu-2.0-Flash / Pro 两款模型正式下线",
+        "link": "https://www.ithome.com/1/034/637.htm",
+        "pub_time": 1796004160.0,
+        "pub_display": "11-30 10:02"
       },
       {
-        "title": "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
-        "link": "https://www.ithome.com/1/034/177.htm",
-        "pub_time": 1795917258.0,
-        "pub_display": "11-29 09:54"
+        "title": "Counterpoint：欧洲智能手机市场 2026Q3 两头承压，600~999 美元高端机型占据最大份额",
+        "link": "https://www.ithome.com/1/034/621.htm",
+        "pub_time": 1796003329.0,
+        "pub_display": "11-30 09:48"
       },
       {
-        "title": "盘活校园闲置资源：高校将废弃自行车改成共享单车免费骑",
-        "link": "https://www.ithome.com/1/034/175.htm",
-        "pub_time": 1795917022.0,
-        "pub_display": "11-29 09:50"
+        "title": "品胜官方旗舰店下架充电宝，此前主动召回近 1.2 万个相关产品",
+        "link": "https://www.ithome.com/1/034/636.htm",
+        "pub_time": 1796003791.0,
+        "pub_display": "11-30 09:56"
       },
       {
-        "title": "广汽埃安 Ray 7 开启首批车主交付：搭载华为 DriveONE 多合一电驱，限时价 11.47 万元起",
-        "link": "https://www.ithome.com/1/034/174.htm",
-        "pub_time": 1795916582.0,
-        "pub_display": "11-29 09:43"
+        "title": "高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私",
+        "link": "https://www.ithome.com/1/034/635.htm",
+        "pub_time": 1796003573.0,
+        "pub_display": "11-30 09:52"
       },
       {
-        "title": "奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，搭载 1000V 平台",
-        "link": "https://www.ithome.com/1/034/173.htm",
-        "pub_time": 1795915574.0,
-        "pub_display": "11-29 09:26"
+        "title": "“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统",
+        "link": "https://www.ithome.com/1/034/633.htm",
+        "pub_time": 1796003530.0,
+        "pub_display": "11-30 09:52"
       },
       {
-        "title": "英国被曝拟向流媒体用户征收 BBC 牌照费：每年 180 英镑，最早 2028 年生效",
-        "link": "https://www.ithome.com/1/034/171.htm",
-        "pub_time": 1795915335.0,
-        "pub_display": "11-29 09:22"
+        "title": "12 月 5 日起国内航线燃油附加费变更：800 公里以上涨 10 元，800 公里及以下不变",
+        "link": "https://www.ithome.com/1/034/600.htm",
+        "pub_time": 1796002777.0,
+        "pub_display": "11-30 09:39"
       },
       {
-        "title": "游戏更新：降低内存占用、优化战斗自动锁定逻辑，修复大量错误",
-        "link": "https://www.ithome.com/1/034/170.htm",
-        "pub_time": 1795915221.0,
-        "pub_display": "11-29 09:20"
+        "title": "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限",
+        "link": "https://www.ithome.com/1/034/599.htm",
+        "pub_time": 1796002741.0,
+        "pub_display": "11-30 09:39"
       },
       {
-        "title": "奇瑞星途 EX6 广州车展全球首秀：搭载 1.5T 混动，支持城市 NOA",
-        "link": "https://www.ithome.com/1/034/169.htm",
-        "pub_time": 1795914403.0,
-        "pub_display": "11-29 09:06"
+        "title": "139.9 元办公平替：雷柏 MT760 人体工学大手鼠标秒杀，支持 M + 跨屏传输",
+        "link": "https://www.ithome.com/1/034/592.htm",
+        "pub_time": 1796002523.0,
+        "pub_display": "11-30 09:35"
       },
       {
-        "title": "VAIO 更新 S13 和 Pro PG 笔记本：英特尔 Wildcat Lake 平台、重量不到 1kg",
-        "link": "https://www.ithome.com/1/034/162.htm",
-        "pub_time": 1795914185.0,
-        "pub_display": "11-29 09:03"
+        "title": "长鑫科技回应注册咖啡商标：服务公司内部，没有对外商业运营的打算",
+        "link": "https://www.ithome.com/1/034/589.htm",
+        "pub_time": 1796002396.0,
+        "pub_display": "11-30 09:33"
       },
       {
-        "title": "核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布",
-        "link": "https://www.ithome.com/1/034/161.htm",
-        "pub_time": 1795913901.0,
-        "pub_display": "11-29 08:58"
+        "title": "消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求",
+        "link": "https://www.ithome.com/1/034/585.htm",
+        "pub_time": 1796002117.0,
+        "pub_display": "11-30 09:28"
       },
       {
-        "title": "水滴筹捐个款却被买 4 份保险，多位消费者遭遇诱导投保、不知情扣费",
-        "link": "https://www.ithome.com/1/034/159.htm",
-        "pub_time": 1795913588.0,
-        "pub_display": "11-29 08:53"
+        "title": "华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏",
+        "link": "https://www.ithome.com/1/034/583.htm",
+        "pub_time": 1796001800.0,
+        "pub_display": "11-30 09:23"
       },
       {
-        "title": "MiniMax 披露内部模型逆向评估结果：用 Rust 重写复杂闭源软件主要功能",
-        "link": "https://www.ithome.com/1/034/158.htm",
-        "pub_time": 1795913242.0,
-        "pub_display": "11-29 08:47"
+        "title": "摩尔线程完成腾讯混元 Hy4 模型训练适配",
+        "link": "https://www.ithome.com/1/034/582.htm",
+        "pub_time": 1796001685.0,
+        "pub_display": "11-30 09:21"
       },
       {
-        "title": "优派“VA32B09M”显示器开售：31.5 英寸 1080P 75Hz，1110 元",
-        "link": "https://www.ithome.com/1/034/156.htm",
-        "pub_time": 1795912504.0,
-        "pub_display": "11-29 08:35"
+        "title": "国家铁路局等部门：到 2027 年储能型锂电池铁路运输通道有效打通，动力型锂电池铁路运输规模显著扩大",
+        "link": "https://www.ithome.com/1/034/581.htm",
+        "pub_time": 1796001388.0,
+        "pub_display": "11-30 09:16"
       },
       {
-        "title": "达尔优 Cool68 V2 磁轴键盘 12 月 1 日开售：创新 68.1 配列，349 元起",
-        "link": "https://www.ithome.com/1/034/154.htm",
-        "pub_time": 1795912157.0,
-        "pub_display": "11-29 08:29"
+        "title": "小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持",
+        "link": "https://www.ithome.com/1/034/580.htm",
+        "pub_time": 1796001229.0,
+        "pub_display": "11-30 09:13"
       },
       {
-        "title": "Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS 系统，称网络攻击风险正在扩大",
-        "link": "https://www.ithome.com/1/034/153.htm",
-        "pub_time": 1795912153.0,
-        "pub_display": "11-29 08:29"
+        "title": "三星电子副总裁：全球 AI 基建规模远超预期，PCIe Gen6 固态硬盘加速量产",
+        "link": "https://www.ithome.com/1/034/579.htm",
+        "pub_time": 1796001101.0,
+        "pub_display": "11-30 09:11"
       },
       {
-        "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
-        "link": "https://www.ithome.com/1/034/152.htm",
-        "pub_time": 1795911589.0,
-        "pub_display": "11-29 08:19"
+        "title": "日本人工智能独角兽 Sakana AI CEO 称基础模型为贬值最快资产，计划 2027 年推出 Sawara",
+        "link": "https://www.ithome.com/1/034/577.htm",
+        "pub_time": 1796000698.0,
+        "pub_display": "11-30 09:04"
       },
       {
-        "title": "中国汽车出口量明年预计达 1500 万辆，现代物流子公司格罗唯视加快扩充船队",
-        "link": "https://www.ithome.com/1/034/151.htm",
-        "pub_time": 1795911053.0,
-        "pub_display": "11-29 08:10"
+        "title": "GFK 数据：华为音频连续 38 个月居国内销量第一",
+        "link": "https://www.ithome.com/1/034/576.htm",
+        "pub_time": 1796000548.0,
+        "pub_display": "11-30 09:02"
       },
       {
-        "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
-        "link": "https://www.ithome.com/1/034/150.htm",
-        "pub_time": 1795910975.0,
-        "pub_display": "11-29 08:09"
+        "title": "中国企联发布 2026 中国企业 500 强：国家电网蝉联榜首，京东为前十唯一民营企业",
+        "link": "https://www.ithome.com/1/034/575.htm",
+        "pub_time": 1796000540.0,
+        "pub_display": "11-30 09:02"
       },
       {
-        "title": "Linux Mint 考虑推出官方 KDE 或 GNOME 版本，暂无明确落地计划",
-        "link": "https://www.ithome.com/1/034/149.htm",
-        "pub_time": 1795910712.0,
-        "pub_display": "11-29 08:05"
+        "title": "启境 GX7 首次 OTA 全量推送：可通过华为乾崑 App 使用“云瞰”功能，新增车道级导航",
+        "link": "https://www.ithome.com/1/034/574.htm",
+        "pub_time": 1796000492.0,
+        "pub_display": "11-30 09:01"
       },
       {
-        "title": "曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台",
-        "link": "https://www.ithome.com/1/034/147.htm",
-        "pub_time": 1795910598.0,
-        "pub_display": "11-29 08:03"
+        "title": "技嘉在 2026 年推出英特尔 LGA1150 主板改款 H81M-H M.2 (Rev. 1.1/1.2)",
+        "link": "https://www.ithome.com/1/034/573.htm",
+        "pub_time": 1796000410.0,
+        "pub_display": "11-30 09:00"
       },
       {
-        "title": "一汽大众王胜利称绝不造“速成车”，但在全体系能力提升上一直在加速奔跑",
-        "link": "https://www.ithome.com/1/034/146.htm",
-        "pub_time": 1795910264.0,
-        "pub_display": "11-29 07:57"
+        "title": "华为 FreeClip 系列耳夹耳机 24 年开售至今发货量突破 1000 万台",
+        "link": "https://www.ithome.com/1/034/572.htm",
+        "pub_time": 1796000048.0,
+        "pub_display": "11-30 08:54"
       },
       {
-        "title": "大众 12 亿美元关税案将奔驰、宝马拖下水，印度反驳称“具有误导性”",
-        "link": "https://www.ithome.com/1/034/145.htm",
-        "pub_time": 1795910194.0,
-        "pub_display": "11-29 07:56"
+        "title": "字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布：手机交办、云端电脑执行",
+        "link": "https://www.ithome.com/1/034/569.htm",
+        "pub_time": 1795999736.0,
+        "pub_display": "11-30 08:48"
       },
       {
-        "title": "数毛社：《GTA 6》在 XBOX One 上成功串流运行，是了不起的成就",
-        "link": "https://www.ithome.com/1/034/144.htm",
-        "pub_time": 1795909546.0,
-        "pub_display": "11-29 07:45"
+        "title": "传 SK 海力士拟于英特尔美国俄亥俄园区建设全资 DRAM 内存晶圆厂，年内动工",
+        "link": "https://www.ithome.com/1/034/568.htm",
+        "pub_time": 1795999624.0,
+        "pub_display": "11-30 08:47"
       },
       {
-        "title": "上市 14 个月，蔚来全新 ES8 完成第 17 万台新车交付",
-        "link": "https://www.ithome.com/1/034/143.htm",
-        "pub_time": 1795909367.0,
-        "pub_display": "11-29 07:42"
+        "title": "QQ 鸿蒙版 App 获 9.2.90 正式版更新，新增历史头像查看、表情搜索等功能",
+        "link": "https://www.ithome.com/1/034/567.htm",
+        "pub_time": 1795999551.0,
+        "pub_display": "11-30 08:45"
       },
       {
-        "title": "系列游戏 Steam 平台 1 折特卖，《三位一体 1》国区仅 4.8 元",
-        "link": "https://www.ithome.com/1/034/141.htm",
-        "pub_time": 1795909171.0,
-        "pub_display": "11-29 07:39"
+        "title": "华为音频九大黑科技公布：自研第三代音频 AI 芯片、星闪连接、射频天线技术等",
+        "link": "https://www.ithome.com/1/034/566.htm",
+        "pub_time": 1795999287.0,
+        "pub_display": "11-30 08:41"
       }
     ],
     "36氪": [
       {
-        "title": "DeepSeek成了知乎的答案",
-        "link": "https://36kr.com/p/4090360491244169",
-        "pub_time": 1795941059.0,
-        "pub_display": "11-29 16:30"
+        "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
+        "link": "https://36kr.com/p/4091496292416134",
+        "pub_time": 1795997252.914,
+        "pub_display": "11-30 08:07"
       },
       {
-        "title": "最新：黎曼猜想证明通过独立验证！",
-        "link": "https://36kr.com/p/4089413855164800",
-        "pub_time": 1795914888.009,
-        "pub_display": "11-29 09:14"
+        "title": "马斯克下场炮轰，Claude被曝投毒AI科研，官方辟谣大翻车",
+        "link": "https://36kr.com/p/4091428217141893",
+        "pub_time": 1795997601.635,
+        "pub_display": "11-30 08:13"
       },
       {
-        "title": "Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏",
-        "link": "https://36kr.com/p/4090203030649479",
-        "pub_time": 1795921566.0,
-        "pub_display": "11-29 11:06"
+        "title": "Anthropic拆毁数百万本纸书喂AI：人类知识，机器真造不出来？",
+        "link": "https://36kr.com/p/4090382766553474",
+        "pub_time": 1795999707.149,
+        "pub_display": "11-30 08:48"
       },
       {
-        "title": "后 AI 时代，那些从未用过 AI 的人",
-        "link": "https://36kr.com/p/4090178760800647",
-        "pub_time": 1795918442.0,
-        "pub_display": "11-29 10:14"
+        "title": "第一批靠 AI 短剧发财的人，已经被裁员了",
+        "link": "https://36kr.com/p/4091435677940358",
+        "pub_time": 1795997465.672,
+        "pub_display": "11-30 08:11"
       },
       {
-        "title": "全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了",
-        "link": "https://36kr.com/p/4089344380655237",
-        "pub_time": 1795930203.0,
-        "pub_display": "11-29 13:30"
+        "title": "为什么年轻人的二级市场，都在崩盘",
+        "link": "https://36kr.com/p/4090827440748935",
+        "pub_time": 1796003233.108,
+        "pub_display": "11-30 09:47"
       },
       {
-        "title": "中年人的心酸，是从随身带药开始的",
-        "link": "https://36kr.com/p/4089262770207111",
-        "pub_time": 1795915385.691,
-        "pub_display": "11-29 09:23"
+        "title": "仅隔9天，AI再破全实域广义黎曼猜想，00后华人带队再辟菲奖难题新路",
+        "link": "https://36kr.com/p/4091546395769475",
+        "pub_time": 1796000512.081,
+        "pub_display": "11-30 09:01"
       },
       {
-        "title": "人再笨还当不了英伟达CEO吗？",
-        "link": "https://36kr.com/p/4089444677024135",
-        "pub_time": 1795913749.06,
-        "pub_display": "11-29 08:55"
+        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+        "link": "https://36kr.com/p/4090437201214082",
+        "pub_time": 1796003083.612,
+        "pub_display": "11-30 09:44"
       },
       {
-        "title": "你的神经系统是不是已经透支了？",
-        "link": "https://36kr.com/p/4055282105815940",
-        "pub_time": 1795910438.588,
-        "pub_display": "11-29 08:00"
+        "title": "DeepSeek「梦女」忙搬家，AI角色扮演也走到了十字路口",
+        "link": "https://36kr.com/p/4088005134866053",
+        "pub_time": 1796005176.32,
+        "pub_display": "11-30 10:19"
       },
       {
-        "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
-        "link": "https://36kr.com/p/4090559552748169",
-        "pub_time": 1795940017.223,
-        "pub_display": "11-29 16:13"
+        "title": "RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破",
+        "link": "https://36kr.com/p/4090736335223432",
+        "pub_time": 1795999164.505,
+        "pub_display": "11-30 08:39"
       },
       {
-        "title": "车企都在喊难，供应商扛着“隐形账期”一声没吭",
-        "link": "https://36kr.com/p/4090318270904968",
-        "pub_time": 1795941013.0,
-        "pub_display": "11-29 16:30"
+        "title": "获批！多条第二高铁，来了",
+        "link": "https://36kr.com/p/4091712932280966",
+        "pub_time": 1796012276.479,
+        "pub_display": "11-30 12:17"
       },
       {
-        "title": "一天狂揽252亿，GTA6被中国人玩成了「过家家」？",
-        "link": "https://36kr.com/p/4090141857331593",
-        "pub_time": 1795922484.0,
-        "pub_display": "11-29 11:21"
+        "title": "字节三个男人，盘出两张豆包脸",
+        "link": "https://36kr.com/p/4090332478461577",
+        "pub_time": 1796000616.442,
+        "pub_display": "11-30 09:03"
       },
       {
-        "title": "卖OA 软件最后都成了包工头",
-        "link": "https://36kr.com/p/4090151222246018",
-        "pub_time": 1795925615.0,
-        "pub_display": "11-29 12:13"
+        "title": "Anthropic联创发文：2033年人类沦为AI翻译官，马斯克：奇点已经来了",
+        "link": "https://36kr.com/p/4090736398449030",
+        "pub_time": 1795999192.909,
+        "pub_display": "11-30 08:39"
       },
       {
-        "title": "湖南兄弟在东莞创业，把鞋厂干到IPO，一年收入58亿",
-        "link": "https://36kr.com/p/4089438803704192",
-        "pub_time": 1795920604.0,
-        "pub_display": "11-29 10:50"
+        "title": "AI“杀死”新人",
+        "link": "https://36kr.com/p/4091913817586312",
+        "pub_time": 1796023515.2,
+        "pub_display": "11-30 15:25"
       },
       {
-        "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
-        "link": "https://36kr.com/p/4090268849682819",
-        "pub_time": 1795937456.0,
-        "pub_display": "11-29 15:30"
+        "title": "AI奇点已经到来？马斯克：Yes",
+        "link": "https://36kr.com/p/4090585763543681",
+        "pub_time": 1795997618.082,
+        "pub_display": "11-30 08:13"
       },
       {
-        "title": "当秒回消息成为一种职场表演",
-        "link": "https://36kr.com/p/4089530039686787",
-        "pub_time": 1795927306.0,
-        "pub_display": "11-29 12:41"
+        "title": "12月新机压轴大战来了，成本普涨，手机厂彻底不按套路出牌了",
+        "link": "https://36kr.com/p/4090898618537865",
+        "pub_time": 1795999969.883,
+        "pub_display": "11-30 08:52"
       },
       {
-        "title": "奶茶杯塞进整颗糖葫芦，这届草莓季怎么都在“做固体”？",
-        "link": "https://36kr.com/p/4090165970762116",
-        "pub_time": 1795924468.0,
-        "pub_display": "11-29 11:54"
+        "title": "Claude 戒掉了 99% 的破折号，人类却开始染上「AI 味」",
+        "link": "https://36kr.com/p/4091399856323209",
+        "pub_time": 1795999422.795,
+        "pub_display": "11-30 08:43"
       },
       {
-        "title": "中国公司全球化周报｜商米发布商业物理AI L1-L5分级体系 / 淘宝成为韩国增速最快的电商平台",
-        "link": "https://36kr.com/p/4090358778018434",
-        "pub_time": 1795927788.215,
-        "pub_display": "11-29 12:49"
+        "title": "牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态",
+        "link": "https://36kr.com/p/4091712106363524",
+        "pub_time": 1796011104.927,
+        "pub_display": "11-30 11:58"
       },
       {
-        "title": "墨奇智能首发MORPHI Sense Kit 无本体数采方案，破题具身数据高质量供给",
-        "link": "https://36kr.com/p/4090401102805637",
-        "pub_time": 1795930509.538,
-        "pub_display": "11-29 13:35"
+        "title": "Anthropic要跑？马斯克急寻大租客",
+        "link": "https://36kr.com/p/4091985228994181",
+        "pub_time": 1796029868.106,
+        "pub_display": "11-30 17:11"
+      },
+      {
+        "title": "马斯克警告AI破解密码学，比特币要归零了？",
+        "link": "https://36kr.com/p/4091684162255236",
+        "pub_time": 1796009994.284,
+        "pub_display": "11-30 11:39"
+      },
+      {
+        "title": "AI短剧，正把游戏踹下吸金王座",
+        "link": "https://36kr.com/p/4088007390345860",
+        "pub_time": 1796006608.015,
+        "pub_display": "11-30 10:43"
+      },
+      {
+        "title": "谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧",
+        "link": "https://36kr.com/p/4091400272460161",
+        "pub_time": 1795997516.885,
+        "pub_display": "11-30 08:11"
+      },
+      {
+        "title": "董宇辉卖爆的冷冻蛋糕，为什么让网友吵成一片",
+        "link": "https://36kr.com/p/4091526365641091",
+        "pub_time": 1796000031.568,
+        "pub_display": "11-30 08:53"
+      },
+      {
+        "title": "打工人羡慕哭的新增小长假，把家长和老师都难住了",
+        "link": "https://36kr.com/p/4090110263605894",
+        "pub_time": 1796000439.537,
+        "pub_display": "11-30 09:00"
+      },
+      {
+        "title": "豆包App要用「小豆」深度激活4.19亿月活用户",
+        "link": "https://36kr.com/p/4091459767794054",
+        "pub_time": 1796000548.999,
+        "pub_display": "11-30 09:02"
+      },
+      {
+        "title": "退无可退，外资车企，在广州车展发起反攻",
+        "link": "https://36kr.com/p/4091703051827844",
+        "pub_time": 1796010116.634,
+        "pub_display": "11-30 11:41"
+      },
+      {
+        "title": "具身智能的下一场产业革命",
+        "link": "https://36kr.com/p/4091639293934214",
+        "pub_time": 1796005864.331,
+        "pub_display": "11-30 10:31"
+      },
+      {
+        "title": "Claude连生图模型都没有，为什么能做出史上最牛PPT",
+        "link": "https://36kr.com/p/4092158962008584",
+        "pub_time": 1796038794.816,
+        "pub_display": "11-30 19:39"
+      },
+      {
+        "title": "李开复：黄仁勋曾登门请教DeepSeek团队",
+        "link": "https://36kr.com/p/4091868685007238",
+        "pub_time": 1796023756.45,
+        "pub_display": "11-30 15:29"
+      },
+      {
+        "title": "梁文锋“量化”聊天",
+        "link": "https://36kr.com/p/4088914171319941",
+        "pub_time": 1795999597.156,
+        "pub_display": "11-30 08:46"
+      },
+      {
+        "title": "神仙外企SAP裁员10000，员工焦虑观望",
+        "link": "https://36kr.com/p/4091643180169608",
+        "pub_time": 1796006575.994,
+        "pub_display": "11-30 10:42"
+      },
+      {
+        "title": "马斯克围观“Claude攻破RSA”，反转了",
+        "link": "https://36kr.com/p/4091800191105673",
+        "pub_time": 1796024661.376,
+        "pub_display": "11-30 15:44"
+      },
+      {
+        "title": "36氪首发丨药物化学博士做量子芯片，获国富量子等投资，已握数千万元订单",
+        "link": "https://36kr.com/p/4091597237975682",
+        "pub_time": 1796003290.569,
+        "pub_display": "11-30 09:48"
+      },
+      {
+        "title": "MCP大更新，和Skills合体了，能跑Agent自主循环",
+        "link": "https://36kr.com/p/4091800203131272",
+        "pub_time": 1796024588.602,
+        "pub_display": "11-30 15:43"
+      },
+      {
+        "title": "马斯克再现大手笔收购，把德国百年机床厂买了",
+        "link": "https://36kr.com/p/4091629155334537",
+        "pub_time": 1796006546.966,
+        "pub_display": "11-30 10:42"
+      },
+      {
+        "title": "谷歌连发“王炸”模型，DeepMind新帅揭秘",
+        "link": "https://36kr.com/p/4091651191224962",
+        "pub_time": 1796007210.912,
+        "pub_display": "11-30 10:53"
+      },
+      {
+        "title": "不要轻易把付款的权力，交给你的Agent",
+        "link": "https://36kr.com/p/4091574006987140",
+        "pub_time": 1796003060.165,
+        "pub_display": "11-30 09:44"
+      },
+      {
+        "title": "从第一到第九：魏建军的道德叙事，与长城的销量困局",
+        "link": "https://36kr.com/p/4091640491022214",
+        "pub_time": 1796007964.555,
+        "pub_display": "11-30 11:06"
+      },
+      {
+        "title": "“AI六小虎”三年考，谁在领跑？谁在掉队的路上？",
+        "link": "https://36kr.com/p/4091764346869634",
+        "pub_time": 1796025484.165,
+        "pub_display": "11-30 15:58"
+      },
+      {
+        "title": "全球AI数学大会战，48小时攻破2400道难题，幕后竟是18岁少年",
+        "link": "https://36kr.com/p/4091472051206528",
+        "pub_time": 1795997413.783,
+        "pub_display": "11-30 08:10"
+      },
+      {
+        "title": "硬氪首发丨上交系物理AI公司获蚂蚁、元璟领投数亿元，数据综合成本低于行业30%",
+        "link": "https://36kr.com/p/4091817594960259",
+        "pub_time": 1796016792.175,
+        "pub_display": "11-30 13:33"
+      },
+      {
+        "title": "Token经济时代，中国云厂商开始分道扬镳",
+        "link": "https://36kr.com/p/4091537184323975",
+        "pub_time": 1796000356.822,
+        "pub_display": "11-30 08:59"
+      },
+      {
+        "title": "从狂热到冷静，AI硬件还在等待自己的“iPhone时刻”",
+        "link": "https://36kr.com/p/4091703267555720",
+        "pub_time": 1796010027.642,
+        "pub_display": "11-30 11:40"
+      },
+      {
+        "title": "AI时代，比押对方向更重要的，是留在牌桌上",
+        "link": "https://36kr.com/p/4091555381705092",
+        "pub_time": 1796005252.673,
+        "pub_display": "11-30 10:20"
+      },
+      {
+        "title": "审稿人匿名的时代结束了，Claude一句话就能找出谁是谁",
+        "link": "https://36kr.com/p/4090268905601668",
+        "pub_time": 1795999688.541,
+        "pub_display": "11-30 08:48"
+      },
+      {
+        "title": "买了宝妈同款的创业AI主机后，我被人当傻子了",
+        "link": "https://36kr.com/p/4091451062925954",
+        "pub_time": 1795999555.14,
+        "pub_display": "11-30 08:45"
+      },
+      {
+        "title": "PCB，再发预警",
+        "link": "https://36kr.com/p/4090194718538372",
+        "pub_time": 1796000525.902,
+        "pub_display": "11-30 09:02"
+      },
+      {
+        "title": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+        "link": "https://36kr.com/p/4091649763383170",
+        "pub_time": 1796007461.305,
+        "pub_display": "11-30 10:57"
+      },
+      {
+        "title": "ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？",
+        "link": "https://36kr.com/p/4091598175983494",
+        "pub_time": 1796005150.322,
+        "pub_display": "11-30 10:19"
       }
     ],
     "凤凰科技": [
       {
-        "title": "腾讯明日发布AI原生语音助手Chatterfly",
-        "link": "https://original.ifeng.com/c/8yRv6CPKcrN",
-        "pub_time": 1795940816.0,
-        "pub_display": "11-29 16:26"
+        "title": "王腾感谢华为鸿蒙团队支持",
+        "link": "https://original.ifeng.com/c/8yTx0UWsoL5",
+        "pub_time": 1796046279.0,
+        "pub_display": "11-30 21:44"
       },
       {
-        "title": "胡锡进：警惕AI变成“人类之癌”，保护工作岗位刻不容缓",
-        "link": "https://original.ifeng.com/c/8yRuiePFThT",
-        "pub_time": 1795940005.0,
-        "pub_display": "11-29 16:13"
+        "title": "英伟达难招首席合规官：上哪找敢叫板黄仁勋的人？",
+        "link": "https://original.ifeng.com/c/8yTwqMN98oV",
+        "pub_time": 1796046109.0,
+        "pub_display": "11-30 21:41"
       },
       {
-        "title": "曝华为Pura X Max阔折叠手机销量突破125万台",
-        "link": "https://tech.ifeng.com/c/8yRv6CPKcmv",
-        "pub_time": 1795939824.0,
-        "pub_display": "11-29 16:10"
+        "title": "苹果推出全新（RED）系列产品：含AirPods Max 2等",
+        "link": "https://tech.ifeng.com/c/8yTwz56QjMT",
+        "pub_time": 1796045376.0,
+        "pub_display": "11-30 21:29"
       },
       {
-        "title": "大众12亿美元关税案将奔驰、宝马拖下水，印度：有误导性",
-        "link": "https://tech.ifeng.com/c/8yRt86gId3u",
-        "pub_time": 1795939054.0,
-        "pub_display": "11-29 15:57"
+        "title": "零跑汽车声明：警惕冒充“召回通知”诈骗",
+        "link": "https://tech.ifeng.com/c/8yTuPIkJynp",
+        "pub_time": 1796044802.0,
+        "pub_display": "11-30 21:20"
       },
       {
-        "title": "腾讯AI赛马：WorkBuddy已立",
-        "link": "https://tech.ifeng.com/c/8yRnPtkgIqn",
-        "pub_time": 1795937909.0,
-        "pub_display": "11-29 15:38"
+        "title": "为什么大家都在等小米18？网友：现在的旗舰都偏科",
+        "link": "https://tech.ifeng.com/c/8yTx0UWsoGA",
+        "pub_time": 1796044590.0,
+        "pub_display": "11-30 21:16"
       },
       {
-        "title": "AI抢完内存，开始抢汽车和医院的产线",
-        "link": "https://tech.ifeng.com/c/8yRoLMJIfQW",
-        "pub_time": 1795937895.0,
-        "pub_display": "11-29 15:38"
+        "title": "三星手机，明年产量增10%",
+        "link": "https://tech.ifeng.com/c/8yTtrsepEvj",
+        "pub_time": 1796043869.0,
+        "pub_display": "11-30 21:04"
       },
       {
-        "title": "赛博养老有着落了？护理机器人首次独立把老人抱上轮椅",
-        "link": "https://tech.ifeng.com/c/8yRpnDYKyc3",
-        "pub_time": 1795937879.0,
-        "pub_display": "11-29 15:37"
+        "title": "DeepSeek招聘新岗位，加码AI智能体开发",
+        "link": "https://tech.ifeng.com/c/8yTrQSklx4J",
+        "pub_time": 1796040343.0,
+        "pub_display": "11-30 20:05"
       },
       {
-        "title": "你刷短剧的姿势，正在决定下一台手机长什么样",
-        "link": "https://tech.ifeng.com/c/8yRrD3a0AAS",
-        "pub_time": 1795937605.0,
-        "pub_display": "11-29 15:33"
+        "title": "三星苹果逆势扩张：占据中东和非洲43%手机市场份额",
+        "link": "https://original.ifeng.com/c/8yTodF3DGIY",
+        "pub_time": 1796039838.0,
+        "pub_display": "11-30 19:57"
       },
       {
-        "title": "Waymo召回近4500辆Robotaxi自动驾驶车辆，高速运营遭叫停",
-        "link": "https://tech.ifeng.com/c/8yRt86gIcve",
-        "pub_time": 1795937545.0,
-        "pub_display": "11-29 15:32"
+        "title": "旗舰店下架停售，昔日中国充电宝销冠被小米甩开",
+        "link": "https://tech.ifeng.com/c/8yTnjBTEGqf",
+        "pub_time": 1796037933.0,
+        "pub_display": "11-30 19:25"
       },
       {
-        "title": "不上锁不收费 随取随骑！700辆僵尸车被爆改成共享单车",
-        "link": "https://tech.ifeng.com/c/8yRt86gIcuo",
-        "pub_time": 1795937420.0,
-        "pub_display": "11-29 15:30"
+        "title": "苹果史上最短命iPhone排行榜，全部不到一年就下架",
+        "link": "https://tech.ifeng.com/c/8yTodF3DGFH",
+        "pub_time": 1796037779.0,
+        "pub_display": "11-30 19:22"
       },
       {
-        "title": "6折具身老股，没人接",
-        "link": "https://tech.ifeng.com/c/8yRr0bUmlWE",
-        "pub_time": 1795937380.0,
-        "pub_display": "11-29 15:29"
+        "title": "公厕里的小网站，点进去会发生什么？微信揭秘",
+        "link": "https://tech.ifeng.com/c/8yTmaywwviR",
+        "pub_time": 1796036988.0,
+        "pub_display": "11-30 19:09"
       },
       {
-        "title": "品胜再次召回近1.2万个充电宝，距上次召回不足三个月",
-        "link": "https://original.ifeng.com/c/8yRrD3a0ABw",
-        "pub_time": 1795937363.0,
-        "pub_display": "11-29 15:29"
+        "title": "千问Qwen4-Max API提速至100+ tokens/s，价格不变",
+        "link": "https://tech.ifeng.com/c/8yTlBW2k49C",
+        "pub_time": 1796036499.0,
+        "pub_display": "11-30 19:01"
       },
       {
-        "title": "优必选发布全新一代人形机器人Walker S3：连干8小时",
-        "link": "https://tech.ifeng.com/c/8yRroeJTaP5",
-        "pub_time": 1795936734.0,
-        "pub_display": "11-29 15:18"
+        "title": "凤凰新媒体宣布最高200万美元股票回购计划",
+        "link": "https://original.ifeng.com/c/8yTkRX35bf7",
+        "pub_time": 1796036486.0,
+        "pub_display": "11-30 19:01"
       },
       {
-        "title": "iPhone Air 2传闻汇总：机身厚度不变 不升级扬声器",
-        "link": "https://tech.ifeng.com/c/8yRrips1yus",
-        "pub_time": 1795936582.0,
-        "pub_display": "11-29 15:16"
+        "title": "OpenAI反问印度法院：训练不在印度，凭什么归你管？",
+        "link": "https://original.ifeng.com/c/8yTlUsjgfjr",
+        "pub_time": 1796035900.0,
+        "pub_display": "11-30 18:51"
       },
       {
-        "title": "AI攻克黎曼猜想之后，英国卫报：更大的危险可能尚未公开",
-        "link": "https://original.ifeng.com/c/8yRp5r3Bhqa",
-        "pub_time": 1795936307.0,
-        "pub_display": "11-29 15:11"
+        "title": "没有黄仁勋的GTC大会讲了什么？英伟达提出五大网络支柱",
+        "link": "https://tech.ifeng.com/c/8yTkIa8972B",
+        "pub_time": 1796035850.0,
+        "pub_display": "11-30 18:50"
       },
       {
-        "title": "马斯克再谈SpaceX算力对外租赁，嘲讽对手是伪超大规模厂商",
-        "link": "https://tech.ifeng.com/c/8yRrW0l2Fu0",
-        "pub_time": 1795935987.0,
-        "pub_display": "11-29 15:06"
+        "title": "AI留给密码学的时间不多了",
+        "link": "https://tech.ifeng.com/c/8yTpMeVJfh2",
+        "pub_time": 1796035820.0,
+        "pub_display": "11-30 18:50"
       },
       {
-        "title": "SK海力士员工人均全年奖金或近400万元",
-        "link": "https://tech.ifeng.com/c/8yQ6wTYEzAi",
-        "pub_time": 1795935300.0,
-        "pub_display": "11-29 14:55"
+        "title": "中国插混，杀入了日系车的全球腹地",
+        "link": "https://tech.ifeng.com/c/8yTmaywwvnB",
+        "pub_time": 1796035173.0,
+        "pub_display": "11-30 18:39"
       },
       {
-        "title": "高校无手机自习室走红！50个名额秒抢光 大学生开始戒手机",
-        "link": "https://tech.ifeng.com/c/8yRo60QcLU8",
-        "pub_time": 1795932911.0,
-        "pub_display": "11-29 14:15"
+        "title": "马斯克与特朗普最新合影曝光",
+        "link": "https://tech.ifeng.com/c/8yTjyfth9EP",
+        "pub_time": 1796035151.0,
+        "pub_display": "11-30 18:39"
       },
       {
-        "title": "SK海力士员工人均全年奖金或近400万元",
-        "link": "https://tech.ifeng.com/c/8yRmFmVoZlv",
-        "pub_time": 1795932497.0,
-        "pub_display": "11-29 14:08"
+        "title": "多次使用贬损性称谓指代小鹏汽车，一博主公开致歉",
+        "link": "https://tech.ifeng.com/c/8yTjGnFKbCi",
+        "pub_time": 1796035142.0,
+        "pub_display": "11-30 18:39"
       },
       {
-        "title": "DeepSeek成了知乎的答案",
-        "link": "https://tech.ifeng.com/c/8yRkn4zkLaV",
-        "pub_time": 1795932483.0,
-        "pub_display": "11-29 14:08"
+        "title": "分手不到两个月，马斯克在特朗普海湖庄园揽着齐利斯合影",
+        "link": "https://tech.ifeng.com/c/8yTkRX35bnA",
+        "pub_time": 1796034404.0,
+        "pub_display": "11-30 18:26"
       },
       {
-        "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-        "link": "https://tech.ifeng.com/c/8yRoLMJIfO5",
-        "pub_time": 1795932000.0,
-        "pub_display": "11-29 14:00"
+        "title": "极氪官宣：第100万辆量产车正式下线",
+        "link": "https://tech.ifeng.com/c/8yTiSXNwajX",
+        "pub_time": 1796033799.0,
+        "pub_display": "11-30 18:16"
       },
       {
-        "title": "SU7、YU7、N70、N90一起上！小米汽车挑战冬季高速续航",
-        "link": "https://tech.ifeng.com/c/8yRjVR05cj1",
-        "pub_time": 1795930046.0,
-        "pub_display": "11-29 13:27"
+        "title": "Galaxy S27 Ultra用上iPhone同款设计",
+        "link": "https://tech.ifeng.com/c/8yTjUEJSyNg",
+        "pub_time": 1796033770.0,
+        "pub_display": "11-30 18:16"
       },
       {
-        "title": "张朝阳再谈“搜狐不做大模型”：庆幸没有进场",
-        "link": "https://tech.ifeng.com/c/8yRi4Mz2NFN",
-        "pub_time": 1795929843.0,
-        "pub_display": "11-29 13:24"
+        "title": "Anthropic要跑？马斯克急寻大租客",
+        "link": "https://tech.ifeng.com/c/8yTgXvim9QG",
+        "pub_time": 1796033388.0,
+        "pub_display": "11-30 18:09"
       },
       {
-        "title": "马斯克下场炮轰！Claude被曝投毒AI科研，官方辟谣大翻车",
-        "link": "https://tech.ifeng.com/c/8yQ8hviRCDy",
-        "pub_time": 1795928706.0,
-        "pub_display": "11-29 13:05"
+        "title": "iPhone Duo不再免费换新？苹果更改售后政策",
+        "link": "https://tech.ifeng.com/c/8yThTuuysCI",
+        "pub_time": 1796032660.0,
+        "pub_display": "11-30 17:57"
       },
       {
-        "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
-        "link": "https://tech.ifeng.com/c/8yRdavHC02E",
-        "pub_time": 1795928322.0,
-        "pub_display": "11-29 12:58"
+        "title": "硅谷140亿独角兽，腾讯字节就把它做成了免费功能",
+        "link": "https://tech.ifeng.com/c/8yTh25yL1nQ",
+        "pub_time": 1796032202.0,
+        "pub_display": "11-30 17:50"
       },
       {
-        "title": "2026年，国产模型还能追上Opus 5.5吗",
-        "link": "https://tech.ifeng.com/c/8yQ6wTYEzAg",
-        "pub_time": 1795924800.0,
-        "pub_display": "11-29 12:00"
+        "title": "小米汽车电池负责人：车企该和动力电池上下游拧成一股绳",
+        "link": "https://tech.ifeng.com/c/8yTgVOzMMJA",
+        "pub_time": 1796031843.0,
+        "pub_display": "11-30 17:44"
       },
       {
-        "title": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏",
-        "link": "https://tech.ifeng.com/c/8yRV1d401co",
-        "pub_time": 1795924673.0,
-        "pub_display": "11-29 11:57"
+        "title": "长鑫回应“跨界开咖啡店”传闻：仅服务公司内部",
+        "link": "https://tech.ifeng.com/c/8yTfiFgNsbg",
+        "pub_time": 1796031295.0,
+        "pub_display": "11-30 17:34"
       },
       {
-        "title": "人均2.8亿美元！Anthropic七位联创被曝：IPO套现近20亿",
-        "link": "https://tech.ifeng.com/c/8yRX9rAg1DT",
-        "pub_time": 1795924021.0,
-        "pub_display": "11-29 11:47"
+        "title": "史上最大并购新进展？SpaceX与特斯拉据称最快年底达成协议",
+        "link": "https://tech.ifeng.com/c/8yTRNMVG8na",
+        "pub_time": 1796031180.0,
+        "pub_display": "11-30 17:33"
       },
       {
-        "title": "品胜大规模召回充电宝！快看看你有没有",
-        "link": "https://tech.ifeng.com/c/8yRXe95ybrk",
-        "pub_time": 1795924014.0,
-        "pub_display": "11-29 11:46"
+        "title": "嫦娥六号样品12月起在上海科技馆免费展出",
+        "link": "https://tech.ifeng.com/c/8yTEmEGGEsM",
+        "pub_time": 1796030715.0,
+        "pub_display": "11-30 17:25"
       },
       {
-        "title": "第一批靠AI短剧发财的人，已经被裁员了",
-        "link": "https://tech.ifeng.com/c/8yRYQCuOVvR",
-        "pub_time": 1795923932.0,
-        "pub_display": "11-29 11:45"
+        "title": "前OpenAI研究员称Anthropic“不喜欢招中国人”",
+        "link": "https://tech.ifeng.com/c/8yTdcDv7tlB",
+        "pub_time": 1796029963.0,
+        "pub_display": "11-30 17:12"
       },
       {
-        "title": "买智能戒指别光看颜值！王腾揭秘用料门道",
-        "link": "https://tech.ifeng.com/c/8yRZ4SIdNNJ",
-        "pub_time": 1795923924.0,
-        "pub_display": "11-29 11:45"
+        "title": "2026中国企业500强榜单出炉：京东第8，华为第20",
+        "link": "https://tech.ifeng.com/c/8yTc89o1gw8",
+        "pub_time": 1796028966.0,
+        "pub_display": "11-30 16:56"
       },
       {
-        "title": "谁是窃密者？OpenAI正面硬刚苹果，引爆AI主权暗战",
-        "link": "https://tech.ifeng.com/c/8yRbPEnxbtQ",
-        "pub_time": 1795922580.0,
-        "pub_display": "11-29 11:23"
+        "title": "腾讯混元Hy4 flash限免延期至12月31日",
+        "link": "https://tech.ifeng.com/c/8yTcUJQ5gYa",
+        "pub_time": 1796028954.0,
+        "pub_display": "11-30 16:55"
       },
       {
-        "title": "零跑D19整装集结，官宣将执行神舟二十三返回搜救保障任务",
-        "link": "https://tech.ifeng.com/c/8yRZM1IzW44",
-        "pub_time": 1795921942.0,
-        "pub_display": "11-29 11:12"
+        "title": "传SK海力士拟于英特尔美国俄亥俄园区建设全资DRAM内存晶圆厂",
+        "link": "https://tech.ifeng.com/c/8yTEmEGGEsL",
+        "pub_time": 1796028424.0,
+        "pub_display": "11-30 16:47"
       },
       {
-        "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-        "link": "https://tech.ifeng.com/c/8yRbA7wJbnV",
-        "pub_time": 1795921918.0,
-        "pub_display": "11-29 11:11"
+        "title": "Anthropic首个澳洲数据中心遇阻：居民强烈反对",
+        "link": "https://tech.ifeng.com/c/8yTcNd8XMMz",
+        "pub_time": 1796028420.0,
+        "pub_display": "11-30 16:47"
       },
       {
-        "title": "Anthropic投资人被曝资助纽时专栏作者，关联媒体曾促黄仁勋辞职",
-        "link": "https://original.ifeng.com/c/8yRUlS9mJ1j",
-        "pub_time": 1795918617.0,
-        "pub_display": "11-29 10:16"
+        "title": "三星成立直属CTO的健康AI研究小组，推动可穿戴设备创新",
+        "link": "https://tech.ifeng.com/c/8yTRNMVG8nX",
+        "pub_time": 1796027938.0,
+        "pub_display": "11-30 16:38"
       },
       {
-        "title": "出圈没几天，“岛娘”唐飞虎宣布从Kimi离职：因过往言论",
-        "link": "https://tech.ifeng.com/c/8yQ6wTYEzAf",
-        "pub_time": 1795918277.0,
-        "pub_display": "11-29 10:11"
+        "title": "LPDDR6成本太高！高通选择放弃，小米成唯一商用厂商",
+        "link": "https://tech.ifeng.com/c/8yTcYkeT66E",
+        "pub_time": 1796027930.0,
+        "pub_display": "11-30 16:38"
       },
       {
-        "title": "五角大楼揭秘8批UFO文件只为脱敏 曝2027年外星生物将现身",
-        "link": "https://tech.ifeng.com/c/8yRUMTzpHKy",
-        "pub_time": 1795916972.0,
-        "pub_display": "11-29 09:49"
+        "title": "Astra上线近90天后，机器人“大脑”企业心态变了",
+        "link": "https://tech.ifeng.com/c/8yTbTUmD89X",
+        "pub_time": 1796027863.0,
+        "pub_display": "11-30 16:37"
       },
       {
-        "title": "三星自研人形机器人将于CES 2027首秀，主打“进厂打工”",
-        "link": "https://tech.ifeng.com/c/8yRSviKjvM3",
-        "pub_time": 1795916134.0,
-        "pub_display": "11-29 09:35"
+        "title": "真让余承东装到了？华为Pura X爆卖185万台",
+        "link": "https://tech.ifeng.com/c/8yTaNH397gy",
+        "pub_time": 1796027154.0,
+        "pub_display": "11-30 16:25"
       },
       {
-        "title": "Kimi唐飞虎发长文宣布离职，喊话Anthropic“捞捞我”",
-        "link": "https://original.ifeng.com/c/8yRQ9iZjKBl",
-        "pub_time": 1795914894.0,
-        "pub_display": "11-29 09:14"
+        "title": "Sakana AI CEO：基础模型是史上贬值最快资产之一",
+        "link": "https://original.ifeng.com/c/8yTaTYAMTxq",
+        "pub_time": 1796026937.0,
+        "pub_display": "11-30 16:22"
       },
       {
-        "title": "冯骥发8000字长文谈AI",
-        "link": "https://original.ifeng.com/c/8yRbA7wJbl9",
-        "pub_time": 1795914840.0,
-        "pub_display": "11-29 09:14"
+        "title": "史上最贵的iPhone，为何经不住一折？日媒把它拆开了",
+        "link": "https://tech.ifeng.com/c/8yTh25yL1xE",
+        "pub_time": 1796026653.0,
+        "pub_display": "11-30 16:17"
       },
       {
-        "title": "7100万倍，马斯克画出“宇宙级”大饼",
-        "link": "https://tech.ifeng.com/c/8yRNX3dex3m",
-        "pub_time": 1795914694.0,
-        "pub_display": "11-29 09:11"
+        "title": "华为耳机里的AI芯片有多快？每秒“听”40万次噪声",
+        "link": "https://tech.ifeng.com/c/8yTZcKBppea",
+        "pub_time": 1796026357.0,
+        "pub_display": "11-30 16:12"
       },
       {
-        "title": "登顶Waymo智驾榜单：小鹏拿出横跨水陆空的世界动作模型",
-        "link": "https://tech.ifeng.com/c/8yRS3XZXjjf",
-        "pub_time": 1795914581.0,
-        "pub_display": "11-29 09:09"
+        "title": "俞浩终于把追觅玩脱了",
+        "link": "https://tech.ifeng.com/c/8yTVUG31JwX",
+        "pub_time": 1796025696.0,
+        "pub_display": "11-30 16:01"
       },
       {
-        "title": "后AI时代，那些从未用过AI的人",
-        "link": "https://tech.ifeng.com/c/8yRNHHzjoGm",
-        "pub_time": 1795913461.0,
-        "pub_display": "11-29 08:51"
+        "title": "AI大模型周榜：谷歌Gemini4 Neon xHigh登综合榜第3",
+        "link": "https://tech.ifeng.com/c/8yTEmEGGEsJ",
+        "pub_time": 1796025693.0,
+        "pub_display": "11-30 16:01"
       },
       {
-        "title": "Anthropic否认Claude受过破坏工作训练",
-        "link": "https://tech.ifeng.com/c/8yRNHHzjoLl",
-        "pub_time": 1795912754.0,
-        "pub_display": "11-29 08:39"
+        "title": "小米澎湃OS 4又扩围：看看你的设备在不在名单",
+        "link": "https://original.ifeng.com/c/8yTYEecMKud",
+        "pub_time": 1796024725.0,
+        "pub_display": "11-30 15:45"
       },
       {
-        "title": "DeepSeek给免费对话标了价，谁先赚到钱",
-        "link": "https://tech.ifeng.com/c/8yQcxcbrCPW",
-        "pub_time": 1795911144.0,
-        "pub_display": "11-29 08:12"
+        "title": "火山引擎发布Seed Audio 1.5音频模型：单次可生成6分钟音频",
+        "link": "https://original.ifeng.com/c/8yTX3LRGqSl",
+        "pub_time": 1796024541.0,
+        "pub_display": "11-30 15:42"
       },
       {
-        "title": "穿戏服、甩水袖惊艳四方 宇树机器人杀进美国达人秀总决赛",
-        "link": "https://tech.ifeng.com/c/8yRLsWoK9j6",
-        "pub_time": 1795910709.0,
-        "pub_display": "11-29 08:05"
+        "title": "“亚洲最大”GW级数据中心动工，Anthropic或有意租赁",
+        "link": "https://tech.ifeng.com/c/8yTRNMVG8nQ",
+        "pub_time": 1796024415.0,
+        "pub_display": "11-30 15:40"
       },
       {
-        "title": "iPhone Duo内屏开裂售后政策调整，优先维修而非整机换新",
-        "link": "https://tech.ifeng.com/c/8yRLsWoK9bk",
-        "pub_time": 1795910304.0,
-        "pub_display": "11-29 07:58"
+        "title": "DeepSeek单周调用量突破100万亿Token，刷新历史纪录",
+        "link": "https://tech.ifeng.com/c/8yTRNMVG8nO",
+        "pub_time": 1796023818.0,
+        "pub_display": "11-30 15:30"
       },
       {
-        "title": "8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-        "link": "https://tech.ifeng.com/c/8yQcadH6kIQ",
-        "pub_time": 1795909860.0,
-        "pub_display": "11-29 07:51"
+        "title": "AI“杀死”新人",
+        "link": "https://tech.ifeng.com/c/8yTW26SxAu1",
+        "pub_time": 1796023709.0,
+        "pub_display": "11-30 15:28"
       },
       {
-        "title": "看短剧都不用手机了？“纸质版短剧”火了",
-        "link": "https://tech.ifeng.com/c/8yRIrlLdYh0",
-        "pub_time": 1795909625.0,
-        "pub_display": "11-29 07:47"
+        "title": "比亚迪收购首家欧洲工厂：最快1月达成协议，2027年底前投产",
+        "link": "https://original.ifeng.com/c/8yTW83d8dFe",
+        "pub_time": 1796023339.0,
+        "pub_display": "11-30 15:22"
       },
       {
-        "title": "特斯拉拟收购德国机床制造商Emag，加强机器人供应链掌控",
-        "link": "https://tech.ifeng.com/c/8yRKpXhyK89",
-        "pub_time": 1795908806.0,
-        "pub_display": "11-29 07:33"
+        "title": "Omdia：2026年三季度全球电视出货量同比下滑5%",
+        "link": "https://tech.ifeng.com/c/8yTRNMVG8nS",
+        "pub_time": 1796023308.0,
+        "pub_display": "11-30 15:21"
       },
       {
-        "title": "马斯克确认特斯拉FSD v15新功能一两周内到来",
-        "link": "https://tech.ifeng.com/c/8yRJ2fz5gVx",
-        "pub_time": 1795908026.0,
-        "pub_display": "11-29 07:20"
+        "title": "前OpenAI研究员：SK海力士是“强化学习时代的英伟达”",
+        "link": "https://original.ifeng.com/c/8yTVB1hFqBq",
+        "pub_time": 1796023085.0,
+        "pub_display": "11-30 15:18"
       },
       {
-        "title": "美国AI数据中心正引发“抢人大战”",
-        "link": "https://original.ifeng.com/c/8yRBmnuU6LC",
-        "pub_time": 1795907347.0,
-        "pub_display": "11-29 07:09"
+        "title": "美光预警DRAM缺货：2027年至2028年供应比今年更紧张",
+        "link": "https://tech.ifeng.com/c/8yTEmEGGEsD",
+        "pub_time": 1796023018.0,
+        "pub_display": "11-30 15:16"
       },
       {
-        "title": "星芒O1 Pro被曝3天激活约4700台！刘赫：呵呵 不予置评",
-        "link": "https://tech.ifeng.com/c/8yRJ2fz5gOx",
-        "pub_time": 1795906995.0,
-        "pub_display": "11-29 07:03"
+        "title": "千问发布语音模型Qwen-Audio-3.1-Live：边听边说边办事",
+        "link": "https://original.ifeng.com/c/8yTTUL8a0VS",
+        "pub_time": 1796021555.0,
+        "pub_display": "11-30 14:52"
       },
       {
-        "title": "合法拥有超大尾翼？这就是新款SU7 Ultra",
-        "link": "https://tech.ifeng.com/c/8yQpMSkiwiY",
-        "pub_time": 1795906980.0,
-        "pub_display": "11-29 07:03"
+        "title": "董明珠呼吁“灭害虫”，谁在颤抖",
+        "link": "https://tech.ifeng.com/c/8yTTUL8a0OW",
+        "pub_time": 1796021099.0,
+        "pub_display": "11-30 14:44"
       },
       {
-        "title": "小鹏X-Energy兆瓦闪充在中国香港投入运营",
-        "link": "https://tech.ifeng.com/c/8yRGwHmfcvG",
-        "pub_time": 1795905985.0,
-        "pub_display": "11-29 06:46"
+        "title": "台积电公布先进工艺路线图：2nm家族将长期服役",
+        "link": "https://tech.ifeng.com/c/8yTEmEGGEs8",
+        "pub_time": 1796020463.0,
+        "pub_display": "11-30 14:34"
+      },
+      {
+        "title": "刚以为曲面屏彻底凉了，iPhone 20却要带它卷土重来",
+        "link": "https://tech.ifeng.com/c/8yTEmEGGEs7",
+        "pub_time": 1796019999.0,
+        "pub_display": "11-30 14:26"
+      },
+      {
+        "title": "奇瑞越南合资工厂落成投产，将组装生产iCAR V27等车型",
+        "link": "https://tech.ifeng.com/c/8yTEmEGGEs6",
+        "pub_time": 1796019921.0,
+        "pub_display": "11-30 14:25"
+      },
+      {
+        "title": "中国汽车出口增五成，是日本车的近3倍",
+        "link": "https://original.ifeng.com/c/8yTRR15PtDB",
+        "pub_time": 1796019695.0,
+        "pub_display": "11-30 14:21"
+      },
+      {
+        "title": "为何推销、广告等电话总能“精准”打来：你的信息被卖了",
+        "link": "https://tech.ifeng.com/c/8yTRNMVG8nL",
+        "pub_time": 1796019600.0,
+        "pub_display": "11-30 14:20"
+      },
+      {
+        "title": "张雪称公司今年盈利：计划给全体员工发茅台",
+        "link": "https://original.ifeng.com/c/8yTRY3ijvK5",
+        "pub_time": 1796019149.0,
+        "pub_display": "11-30 14:12"
       }
     ],
     "Solidot": [
+      {
+        "title": "新百伦日本逾 370 万客户信息泄露",
+        "link": "https://www.solidot.org/story?sid=86030",
+        "pub_time": 1796008449.0,
+        "pub_display": "11-30 11:14"
+      },
+      {
+        "title": "韩国交易所上市信息公示系统被入侵",
+        "link": "https://www.solidot.org/story?sid=86029",
+        "pub_time": 1796007504.0,
+        "pub_display": "11-30 10:58"
+      },
+      {
+        "title": "微软将弃用其 Telnet 应用",
+        "link": "https://www.solidot.org/story?sid=86028",
+        "pub_time": 1795999509.0,
+        "pub_display": "11-30 08:45"
+      },
+      {
+        "title": "RuneScape 用户密码泄露",
+        "link": "https://www.solidot.org/story?sid=86027",
+        "pub_time": 1795997267.0,
+        "pub_display": "11-30 08:07"
+      },
+      {
+        "title": "全世界 20 年内净减少 1.77 亿公顷天然林",
+        "link": "https://www.solidot.org/story?sid=86026",
+        "pub_time": 1795994571.0,
+        "pub_display": "11-30 07:22"
+      },
+      {
+        "title": "B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队",
+        "link": "https://www.solidot.org/story?sid=86025",
+        "pub_time": 1795992660.0,
+        "pub_display": "11-30 06:51"
+      },
+      {
+        "title": "Google 因违规暂停比利时的数据中心项目建设",
+        "link": "https://www.solidot.org/story?sid=86024",
+        "pub_time": 1795989425.0,
+        "pub_display": "11-30 05:57"
+      },
       {
         "title": "天文学家在月球表面下发现巨大隧道证据",
         "link": "https://www.solidot.org/story?sid=86022",

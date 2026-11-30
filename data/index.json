@@ -1,18 +1,19 @@
 {
-  "updated_at": "2026-11-30 05:02:13",
+  "updated_at": "2026-11-30 22:15:16",
   "total": 142,
   "briefs": [
     {
       "date": "2026-11-30",
       "display": "2026年11月30日 星期一",
       "series": "科技资讯",
-      "headline": "AI攻入数学核心，黎曼猜想证明通过独立验证",
+      "headline": "DeepSeek单周调用量突破100，阿里千问Qwen4-Max API输",
       "count": 18,
       "tech_quota": 12,
       "general_quota": 6,
       "sources": [
-        "36氪",
         "IT之家",
+        "Solidot",
+        "中新网",
         "凤凰科技",
         "澎湃"
       ]
