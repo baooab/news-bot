@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "AI实验室集体踩刹车，Anthropic推迟下一代模型训练",
+  "date": "2026-12-01",
+  "date_display": "2026年12月01日 星期二 农历十月廿三",
+  "weekday": "星期二",
+  "lunar": "农历十月廿三",
+  "overview": "本期主线是前沿 AI 实验室集体踩刹车：Anthropic 推迟下一代模型训练并设14天自我改进等待期，OpenAI 同日呼吁为超级智能划定能力边界。与之对照，英伟达已强制10万颗 GPU 部署定位工具，能力扩张与可控性正面对撞。",
+  "generated_at": "2026-12-01 11:21:40",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "Anthropic主动给AI踩刹车：推迟下一代模型训练，呼吁立法限制AI自我进化",
+      "summary": "Anthropic 主动推迟下一代模型训练，设14天自我改进等待期，并呼吁立法限制AI自我进化",
+      "text": "Anthropic 主动推迟下一代模型训练，设14天自我改进等待期，并呼吁立法限制AI自我进化",
+      "source": "凤凰科技",
+      "link": "https://original.ifeng.com/c/8yUWgcsutih",
+      "section": "tech",
+      "pub_time": 1796078079.0,
+      "pub_display": "12-01 06:34"
+    },
+    {
+      "index": 2,
+      "title": "Anthropic之后，OpenAI也呼吁给AI发展“踩刹车”：曾暂停最强模型训练",
+      "summary": "OpenAI 同日跟进呼吁给AI发展设限，提出为超级智能划定动态能力边界",
+      "text": "OpenAI 同日跟进呼吁给AI发展设限，提出为超级智能划定动态能力边界",
+      "source": "凤凰科技",
+      "link": "https://original.ifeng.com/c/8yUV4ICEBNS",
+      "section": "tech",
+      "pub_time": 1796077856.0,
+      "pub_display": "12-01 06:30"
+    },
+    {
+      "index": 3,
+      "title": "Claude格密码突破公开：385个定理通过Lean验证",
+      "summary": "Claude格密码突破公开：385个定理通过 Lean验证",
+      "text": "Claude格密码突破公开：385个定理通过 Lean验证",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yTRNMVG8o8",
+      "section": "tech",
+      "pub_time": 1796086275.0,
+      "pub_display": "12-01 08:51"
+    },
+    {
+      "index": 4,
+      "title": "英伟达强制海外客户部署GPU定位工具：已覆盖10万颗芯片",
+      "summary": "英伟达强制海外客户部署 GPU 定位工具，已覆盖10万颗芯片，合规监控延伸至硬件层",
+      "text": "英伟达强制海外客户部署 GPU 定位工具，已覆盖10万颗芯片，合规监控延伸至硬件层",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yTEmEGGEtA",
+      "section": "tech",
+      "pub_time": 1796091179.0,
+      "pub_display": "12-01 10:12"
+    },
+    {
+      "index": 5,
+      "title": "苹果称 OpenAI 涉嫌窃取其至少 481 项商业机密，且这个数字只是“冰山一角”",
+      "summary": "苹果升级对 OpenAI 诉讼，指控窃取至少481项商业机密，称该数字只是冰山一角",
+      "text": "苹果升级对 OpenAI 诉讼，指控窃取至少481项商业机密，称该数字只是冰山一角",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/783.htm",
+      "section": "tech",
+      "pub_time": 1796055235.0,
+      "pub_display": "12-01 00:13"
+    },
+    {
+      "index": 6,
+      "title": "首颗 1.4nm 芯片重大进展、能效大增 50%，台积电 A14 制程的 PDK 0.9 版本就绪",
+      "summary": "台积电 A14 即1.4nm 制程 PDK 0.9 版本就绪，客户可开始设计，能效提升50%",
+      "text": "台积电 A14 即1.4nm 制程 PDK 0.9 版本就绪，客户可开始设计，能效提升50%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/807.htm",
+      "section": "tech",
+      "pub_time": 1796059647.0,
+      "pub_display": "12-01 01:27"
+    },
+    {
+      "index": 7,
+      "title": "Hugging Face报告：中国模型领跑开源，与闭源差距2-5个月",
+      "summary": "Hugging Face 报告：中国模型领跑开源，与闭源模型差距缩小至2-5个月",
+      "text": "Hugging Face 报告：中国模型领跑开源，与闭源模型差距缩小至2-5个月",
+      "source": "凤凰科技",
+      "link": "https://original.ifeng.com/c/8yUgO9jFJ7l",
+      "section": "tech",
+      "pub_time": 1796084045.0,
+      "pub_display": "12-01 08:14"
+    },
+    {
+      "index": 8,
+      "title": "阶跃星辰发布新一代旗舰模型 Step 5：综合智能与任务执行效率双重提升",
+      "summary": "阶跃星辰发布新一代旗舰模型 Step 5，综合智能与任务执行效率双重提升",
+      "text": "阶跃星辰发布新一代旗舰模型 Step 5，综合智能与任务执行效率双重提升",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/836.htm",
+      "section": "tech",
+      "pub_time": 1796064282.0,
+      "pub_display": "12-01 02:44"
+    },
+    {
+      "index": 9,
+      "title": "英伟达加码以色列AI基建，2030年前部署逾20万颗芯片",
+      "summary": "英伟达加码以色列 AI 基建，2030年前部署逾20万颗芯片",
+      "text": "英伟达加码以色列 AI 基建，2030年前部署逾20万颗芯片",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yTRNMVG8nc",
+      "section": "tech",
+      "pub_time": 1796071560.0,
+      "pub_display": "12-01 04:46"
+    },
+    {
+      "index": 10,
+      "title": "我国成功发射天罡系统 01 组卫星，力箭一号同步完成首次海上发射",
+      "summary": "我国成功发射天罡系统01组卫星，力箭一号同步完成首次海上发射",
+      "text": "我国成功发射天罡系统01组卫星，力箭一号同步完成首次海上发射",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/828.htm",
+      "section": "tech",
+      "pub_time": 1796063227.0,
+      "pub_display": "12-01 02:27"
+    },
+    {
+      "index": 11,
+      "title": "解读丨中国对部分腿式机器人相关物项实施出口管制：闸门落下，航路打开",
+      "summary": "中国对部分腿式机器人相关物项实施出口管制，闸门落下航路打开",
+      "text": "中国对部分腿式机器人相关物项实施出口管制，闸门落下航路打开",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1796047654.384,
+      "pub_display": "11-30 22:07"
+    },
+    {
+      "index": 12,
+      "title": "苹果升级对OpenAI的诉讼，指控前高管离职前拷贝机密文件",
+      "summary": "苹果升级对 OpenAI 诉讼，指控前高管离职前拷贝数万份机密文件",
+      "text": "苹果升级对 OpenAI 诉讼，指控前高管离职前拷贝数万份机密文件",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yTEmEGGEsr",
+      "section": "tech",
+      "pub_time": 1796089401.0,
+      "pub_display": "12-01 09:43"
+    },
+    {
+      "index": 13,
+      "title": "获批！多条第二高铁，来了",
+      "summary": "获批！多条第二高铁，来了",
+      "text": "获批！多条第二高铁，来了",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4091712932280966",
+      "section": "general",
+      "pub_time": 1796012276.479,
+      "pub_display": "11-30 12:17"
+    },
+    {
+      "index": 14,
+      "title": "湖北恩施：两家火锅店共建窝点涉嫌加工回收油，3人已被刑拘",
+      "summary": "湖北恩施两家火锅店共建窝点加工回收油，3人已被刑事拘留",
+      "text": "湖北恩施两家火锅店共建窝点加工回收油，3人已被刑事拘留",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796050922.844,
+      "pub_display": "11-30 23:02"
+    },
+    {
+      "index": 15,
+      "title": "12名师范生入职三个月被通知“不能聘用”，贵州安顺市通报",
+      "summary": "贵州安顺12名师范生入职三个月被通知不能聘用，当地已通报",
+      "text": "贵州安顺12名师范生入职三个月被通知不能聘用，当地已通报",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796056721.905,
+      "pub_display": "12-01 00:38"
+    },
+    {
+      "index": 16,
+      "title": "中国超110个国家气象站刷新11月下旬最高气温历史极值",
+      "summary": "中国超110个国家气象站刷新11月下旬最高气温历史极值",
+      "text": "中国超110个国家气象站刷新11月下旬最高气温历史极值",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740297.shtml",
+      "section": "general",
+      "pub_time": 1796017298.0,
+      "pub_display": "11-30 13:41"
+    },
+    {
+      "index": 17,
+      "title": "今天起，购票人可为乘车人开具火车票电子发票",
+      "summary": "今天起，购票人可为乘车人开具火车票电子发票",
+      "text": "今天起，购票人可为乘车人开具火车票电子发票",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/034/833.htm",
+      "section": "general",
+      "pub_time": 1796063764.0,
+      "pub_display": "12-01 02:36"
+    },
+    {
+      "index": 18,
+      "title": "*ST西旅发布重整草案：拟10股转增14.6股，“引入具备硬科技产业实力的产业投资人”",
+      "summary": "",
+      "text": "*ST西旅发布重整草案：拟10股转增14.6股，“引入具备硬科技产业实力的产业投资人”",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796094969.04,
+      "pub_display": "12-01 11:16"
+    }
+  ]
+}
