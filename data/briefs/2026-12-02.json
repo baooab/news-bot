@@ -1,18 +1,18 @@
 {
   "series": "科技资讯",
-  "headline": "国产算力替代落到预算，混元Hy4单日调用破百万亿",
+  "headline": "国产算力替代进预算，腾讯阿里字节转单国产芯片",
   "date": "2026-12-02",
   "date_display": "2026年12月02日 星期三 农历十月廿四",
   "weekday": "星期三",
   "lunar": "农历十月廿四",
-  "overview": "本期主线是国产算力替代从口号落到预算与调用量：腾讯混元 Hy4 单日 Tokens 破 100 万亿，腾讯、阿里、字节被曝把 2027 年部分英伟达采购预算转向国产芯片。另一面，ASML 明年出货 89 台 EUV、在华保有量为零，设备端的差距仍是硬约束。",
-  "generated_at": "2026-12-02 19:27:19",
+  "overview": "本期主线是算力与存储的国产替代被同时按下加速键：腾讯、阿里、字节被曝将2027年部分英伟达采购预算转向国产芯片，韩国工程院承认存储领先只剩两到三年。另一面，ASML的314台EUV无一进入中国大陆，设备端的差距仍在原地。",
+  "generated_at": "2026-12-02 22:07:50",
   "count": 18,
   "tech_quota": 12,
   "general_quota": 6,
   "sources": [
+    "36氪",
     "IT之家",
-    "Solidot",
     "中新网",
     "凤凰科技",
     "澎湃"
@@ -20,20 +20,9 @@
   "items": [
     {
       "index": 1,
-      "title": "腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿",
-      "summary": "腾讯混元 Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿，国产大模型调用规模再上一级",
-      "text": "腾讯混元 Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿，国产大模型调用规模再上一级",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/914.htm",
-      "section": "tech",
-      "pub_time": 1796178967.0,
-      "pub_display": "12-02 10:36"
-    },
-    {
-      "index": 2,
       "title": "消息称腾讯、阿里巴巴、字节跳动将 2027 年用于英伟达芯片的部分采购预算转向国产芯片",
-      "summary": "消息称腾讯、阿里、字节将 2027 年部分英伟达芯片采购预算转向国产芯片，替代进入预算层面",
-      "text": "消息称腾讯、阿里、字节将 2027 年部分英伟达芯片采购预算转向国产芯片，替代进入预算层面",
+      "summary": "消息称腾讯、阿里、字节将2027年部分英伟达芯片采购预算转向国产芯片，国产算力替代进入预算层面",
+      "text": "消息称腾讯、阿里、字节将2027年部分英伟达芯片采购预算转向国产芯片，国产算力替代进入预算层面",
       "source": "IT之家",
       "link": "https://www.ithome.com/1/035/829.htm",
       "section": "tech",
@@ -41,21 +30,21 @@
       "pub_display": "12-02 10:07"
     },
     {
-      "index": 3,
-      "title": "沐曦杨建：国产 GPU 最终只能活下来三家公司，竞争早已不止于单卡性能",
-      "summary": "沐曦杨建判断国产 GPU 最终只能活下三家，竞争已不止于单卡性能",
-      "text": "沐曦杨建判断国产 GPU 最终只能活下三家，竞争已不止于单卡性能",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/815.htm",
+      "index": 2,
+      "title": "韩国存储半导体领先幅度只剩两到三年，中国正快速追赶",
+      "summary": "韩国工程院称该国存储半导体领先幅度只剩两到三年，中国正快速追赶",
+      "text": "韩国工程院称该国存储半导体领先幅度只剩两到三年，中国正快速追赶",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yX8hroGqHm",
       "section": "tech",
-      "pub_time": 1796175322.0,
-      "pub_display": "12-02 09:35"
+      "pub_time": 1796211077.0,
+      "pub_display": "12-02 19:31"
     },
     {
-      "index": 4,
+      "index": 3,
       "title": "ASML CEO富凯：全球314台EUV光刻机无一在中国大陆",
-      "summary": "ASML CEO 富凯称全球 314 台 EUV 光刻机无一在中国大陆，先进制程设备差距量化",
-      "text": "ASML CEO 富凯称全球 314 台 EUV 光刻机无一在中国大陆，先进制程设备差距量化",
+      "summary": "ASML CEO富凯称全球314台EUV光刻机无一在中国大陆，先进制程设备差距仍在",
+      "text": "ASML CEO富凯称全球314台EUV光刻机无一在中国大陆，先进制程设备差距仍在",
       "source": "凤凰科技",
       "link": "https://tech.ifeng.com/c/8yX1Qrm6tTt",
       "section": "tech",
@@ -63,7 +52,7 @@
       "pub_display": "12-02 17:45"
     },
     {
-      "index": 5,
+      "index": 4,
       "title": "EUV光刻机爆发：ASML明年出货89台",
       "summary": "EUV光刻机爆发：ASML明年出货89台",
       "text": "EUV光刻机爆发：ASML明年出货89台",
@@ -74,10 +63,21 @@
       "pub_display": "12-02 19:05"
     },
     {
+      "index": 5,
+      "title": "五大上市NAND闪存制造商2026Q3相关营收环比增长25.2%",
+      "summary": "五大NAND闪存制造商2026年Q3相关营收环比增长25.2%，存储景气度延续",
+      "text": "五大NAND闪存制造商2026年Q3相关营收环比增长25.2%，存储景气度延续",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yWuaxqXUyj",
+      "section": "tech",
+      "pub_time": 1796199571.0,
+      "pub_display": "12-02 16:19"
+    },
+    {
       "index": 6,
       "title": "韩国 2026 年 11 月半导体出口额达 629.8 亿美元，首次突破 600 亿美元大关",
-      "summary": "韩国 11 月半导体出口额达 629.8 亿美元，首次突破 600 亿美元大关",
-      "text": "韩国 11 月半导体出口额达 629.8 亿美元，首次突破 600 亿美元大关",
+      "summary": "韩国11月半导体出口额629.8亿美元，首次突破600亿美元大关",
+      "text": "韩国11月半导体出口额629.8亿美元，首次突破600亿美元大关",
       "source": "IT之家",
       "link": "https://www.ithome.com/1/035/904.htm",
       "section": "tech",
@@ -86,42 +86,20 @@
     },
     {
       "index": 7,
-      "title": "TrendForce 数据：五大上市 NAND 闪存制造商 2026Q3 相关营收环比增长 25.2%",
-      "summary": "TrendForce：五大上市 NAND 厂商 2026Q3 相关营收环比增长 25.2%，存储涨价周期延续",
-      "text": "TrendForce：五大上市 NAND 厂商 2026Q3 相关营收环比增长 25.2%，存储涨价周期延续",
+      "title": "腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿",
+      "summary": "腾讯混元 Hy4系列模型单日 Tokens调用量首次突破100万亿",
+      "text": "腾讯混元 Hy4系列模型单日 Tokens调用量首次突破100万亿",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/775.htm",
+      "link": "https://www.ithome.com/1/035/914.htm",
       "section": "tech",
-      "pub_time": 1796170771.0,
-      "pub_display": "12-02 08:19"
+      "pub_time": 1796178967.0,
+      "pub_display": "12-02 10:36"
     },
     {
       "index": 8,
-      "title": "AMD 预测 2027 年消费者业务下滑，正好优先保障服务器内存供应",
-      "summary": "AMD 预测 2027 年消费者业务下滑，将优先保障服务器内存供应",
-      "text": "AMD 预测 2027 年消费者业务下滑，将优先保障服务器内存供应",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/783.htm",
-      "section": "tech",
-      "pub_time": 1796172885.0,
-      "pub_display": "12-02 08:54"
-    },
-    {
-      "index": 9,
-      "title": "阿里云升级 AgentCore 并推出多款新工具，每单交付耗时降低约 75%",
-      "summary": "阿里云升级 AgentCore 并推出多款新工具，每单交付耗时降低约 75%",
-      "text": "阿里云升级 AgentCore 并推出多款新工具，每单交付耗时降低约 75%",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/801.htm",
-      "section": "tech",
-      "pub_time": 1796173923.0,
-      "pub_display": "12-02 09:12"
-    },
-    {
-      "index": 10,
       "title": "阿里许晓斌：目前阿里部分团队九成以上的代码已由 AI 生成",
-      "summary": "阿里许晓斌称部分团队九成以上代码已由 AI 生成，研发流程被重构",
-      "text": "阿里许晓斌称部分团队九成以上代码已由 AI 生成，研发流程被重构",
+      "summary": "阿里许晓斌称部分团队九成以上代码已由AI生成，研发流程被AI重写",
+      "text": "阿里许晓斌称部分团队九成以上代码已由AI生成，研发流程被AI重写",
       "source": "IT之家",
       "link": "https://www.ithome.com/1/035/819.htm",
       "section": "tech",
@@ -129,54 +107,65 @@
       "pub_display": "12-02 09:57"
     },
     {
-      "index": 11,
-      "title": "小米发布具身领域首个通用具身多视角生成与编辑模型 Xiaomi-Robotics-U1",
-      "summary": "小米发布具身领域首个通用多视角生成与编辑模型 Xiaomi-Robotics-U1",
-      "text": "小米发布具身领域首个通用多视角生成与编辑模型 Xiaomi-Robotics-U1",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/837.htm",
+      "index": 9,
+      "title": "“初级工程师才是现在最惨的！” 98% 代码已由 AI 代写，Simon Willison 挑明残酷真相：程序员在新时代更累了，数学界更惨",
+      "summary": "Simon Willison称98%代码已由AI代写，初级工程师处境最艰难",
+      "text": "Simon Willison称98%代码已由AI代写，初级工程师处境最艰难",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4094454943580681",
       "section": "tech",
-      "pub_time": 1796177404.0,
-      "pub_display": "12-02 10:10"
+      "pub_time": 1796186446.457,
+      "pub_display": "12-02 12:40"
+    },
+    {
+      "index": 10,
+      "title": "JetBrains 宣布启动自愿离职计划，缩减团队规模、适应 AI 时代变化",
+      "summary": "JetBrains启动自愿离职计划，缩减团队规模以适应AI时代变化",
+      "text": "JetBrains启动自愿离职计划，缩减团队规模以适应AI时代变化",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/035/957.htm",
+      "section": "tech",
+      "pub_time": 1796183181.0,
+      "pub_display": "12-02 11:46"
+    },
+    {
+      "index": 11,
+      "title": "消息称快手开启新一轮大裁员：涉主站、商业化等多部门，比例或达 20%",
+      "summary": "消息称快手开启新一轮裁员，涉主站、商业化等多部门，比例或达20%",
+      "text": "消息称快手开启新一轮裁员，涉主站、商业化等多部门，比例或达20%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/035/970.htm",
+      "section": "tech",
+      "pub_time": 1796184001.0,
+      "pub_display": "12-02 12:00"
     },
     {
       "index": 12,
-      "title": "英伟达 CEO 黄仁勋出席美众议院闭门听证会，再度呼吁支持发展开源 AI 模型",
-      "summary": "黄仁勋出席美众议院闭门听证会，再度呼吁支持发展开源 AI 模型",
-      "text": "黄仁勋出席美众议院闭门听证会，再度呼吁支持发展开源 AI 模型",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/738.htm",
+      "title": "独家｜字节剪映系换帅：支颖出任负责人，张楠卸任",
+      "summary": "独家｜字节剪映系换帅：支颖出任负责人，张楠卸任",
+      "text": "独家｜字节剪映系换帅：支颖出任负责人，张楠卸任",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4094470921847554",
       "section": "tech",
-      "pub_time": 1796169475.0,
-      "pub_display": "12-02 07:57"
+      "pub_time": 1796179414.714,
+      "pub_display": "12-02 10:43"
     },
     {
       "index": 13,
-      "title": "广东立法：避免将手机或其他智能终端产品随意交由学龄前儿童使用",
-      "summary": "广东立法：避免将手机或其他智能终端产品随意交由学龄前儿童使用",
-      "text": "广东立法：避免将手机或其他智能终端产品随意交由学龄前儿童使用",
+      "title": "杭州一电车起火初步了解系人为所致，涉事男子已被采取强制措施",
+      "summary": "杭州一电车起火初步了解系人为所致，涉事男子已被采取强制措施",
+      "text": "杭州一电车起火初步了解系人为所致，涉事男子已被采取强制措施",
       "source": "IT之家",
-      "link": "https://www.ithome.com/1/035/805.htm",
+      "link": "https://www.ithome.com/1/035/996.htm",
       "section": "general",
-      "pub_time": 1796174787.0,
-      "pub_display": "12-02 09:26"
+      "pub_time": 1796189291.0,
+      "pub_display": "12-02 13:28"
     },
     {
       "index": 14,
-      "title": "前11个月全国二手房交易网签面积同比增长11.7%",
-      "summary": "前 11 个月全国二手房交易网签面积同比增长 11.7%",
-      "text": "前 11 个月全国二手房交易网签面积同比增长 11.7%",
-      "source": "澎湃",
-      "link": "",
-      "section": "general",
-      "pub_time": 1796209517.457,
-      "pub_display": "12-02 19:05"
-    },
-    {
-      "index": 15,
       "title": "云南镇雄“女子因家暴诉离婚被驳回”案再审开庭，丈夫此前深夜持刀入室重伤岳父母",
-      "summary": "云南镇雄“女子因家暴诉离婚被驳回”案再审开庭，丈夫此前持刀重伤岳父母",
-      "text": "云南镇雄“女子因家暴诉离婚被驳回”案再审开庭，丈夫此前持刀重伤岳父母",
+      "summary": "云南镇雄女子因家暴诉离婚被驳回案再审开庭，丈夫此前深夜持刀入室重伤岳父母",
+      "text": "云南镇雄女子因家暴诉离婚被驳回案再审开庭，丈夫此前深夜持刀入室重伤岳父母",
       "source": "澎湃",
       "link": "",
       "section": "general",
@@ -184,37 +173,48 @@
       "pub_display": "12-02 12:26"
     },
     {
-      "index": 16,
-      "title": "银川出台安全生产举报奖励新规 最高可奖30万元",
-      "summary": "银川出台安全生产举报奖励新规，最高可奖 30 万元",
-      "text": "银川出台安全生产举报奖励新规，最高可奖 30 万元",
-      "source": "中新网",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741514.shtml",
+      "index": 15,
+      "title": "实测货拉拉“运赃”漏洞：下单全程不用露面，上锁的车照样运",
+      "summary": "实测货拉拉“运赃”漏洞：下单全程不用露面，上锁的车照样运",
+      "text": "实测货拉拉“运赃”漏洞：下单全程不用露面，上锁的车照样运",
+      "source": "澎湃",
+      "link": "",
       "section": "general",
-      "pub_time": 1796178444.0,
-      "pub_display": "12-02 10:27"
+      "pub_time": 1796131069.507,
+      "pub_display": "12-01 21:17"
+    },
+    {
+      "index": 16,
+      "title": "广电总局部署微短剧专项治理，切实解决低俗化等问题",
+      "summary": "广电总局部署微短剧专项治理，重点解决低俗化等问题",
+      "text": "广电总局部署微短剧专项治理，重点解决低俗化等问题",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796140686.334,
+      "pub_display": "12-01 23:58"
     },
     {
       "index": 17,
+      "title": "贵州公开招募487名退休医务人员服务基层",
+      "summary": "贵州公开招募487名退休医务人员服务基层",
+      "text": "贵州公开招募487名退休医务人员服务基层",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741575.shtml",
+      "section": "general",
+      "pub_time": 1796182564.0,
+      "pub_display": "12-02 11:36"
+    },
+    {
+      "index": 18,
       "title": "宁夏将为1.26万户特殊困难老年人安装“一键通”应急呼救设备",
-      "summary": "宁夏将为 1.26 万户特殊困难老年人安装“一键通”应急呼救设备",
-      "text": "宁夏将为 1.26 万户特殊困难老年人安装“一键通”应急呼救设备",
+      "summary": "宁夏将为1.26万户特殊困难老年人安装“一键通”应急呼救设备",
+      "text": "宁夏将为1.26万户特殊困难老年人安装“一键通”应急呼救设备",
       "source": "中新网",
       "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741553.shtml",
       "section": "general",
       "pub_time": 1796181407.0,
       "pub_display": "12-02 11:16"
-    },
-    {
-      "index": 18,
-      "title": "11 月成为有记录以来首个升温突破 2℃ 的月份",
-      "summary": "11 月成为有记录以来首个升温突破 2℃ 的月份",
-      "text": "11 月成为有记录以来首个升温突破 2℃ 的月份",
-      "source": "Solidot",
-      "link": "https://www.solidot.org/story?sid=86052",
-      "section": "general",
-      "pub_time": 1796175302.0,
-      "pub_display": "12-02 09:35"
     }
   ]
 }
