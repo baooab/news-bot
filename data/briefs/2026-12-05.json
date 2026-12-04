@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "英伟达遭窃650GB数据，芯片股单日跌逾8%",
+  "date": "2026-12-05",
+  "date_display": "2026年12月05日 星期六 农历十月廿七",
+  "weekday": "星期六",
+  "lunar": "农历十月廿七",
+  "overview": "本期主线是算力扩张的代价集中浮现：英伟达疑遭黑客窃取 650GB 数据、股价单日跌超 9% 并推迟 10-Q 财报，芯片股集体跌逾 8%。另一面，台积电 A14 工艺与长江存储出货量增长 50% 仍在推进，扩张与风险同时上台面。",
+  "generated_at": "2026-12-05 05:16:37",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "英伟达疑遭黑客入侵，INC Ransom 自称已窃取到 650GB 数据",
+      "summary": "英伟达疑遭 INC Ransom 黑客组织入侵，后者自称窃取 650GB 数据，芯片巨头供应链安全再受关注",
+      "text": "英伟达疑遭 INC Ransom 黑客组织入侵，后者自称窃取 650GB 数据，芯片巨头供应链安全再受关注",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/281.htm",
+      "section": "tech",
+      "pub_time": 1796362810.0,
+      "pub_display": "12-04 13:40"
+    },
+    {
+      "index": 2,
+      "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
+      "summary": "英伟达美股跌超 9%，公司预计推迟提交季度 10-Q 财报，黑客事件与抛售潮叠加",
+      "text": "英伟达美股跌超 9%，公司预计推迟提交季度 10-Q 财报，黑客事件与抛售潮叠加",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/312.htm",
+      "section": "tech",
+      "pub_time": 1796370891.0,
+      "pub_display": "12-04 15:54"
+    },
+    {
+      "index": 3,
+      "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
+      "summary": "美股芯片股集体重挫，英伟达、AMD、博通、英特尔单日跌幅均超 8%",
+      "text": "美股芯片股集体重挫，英伟达、AMD、博通、英特尔单日跌幅均超 8%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/313.htm",
+      "section": "tech",
+      "pub_time": 1796371165.0,
+      "pub_display": "12-04 15:59"
+    },
+    {
+      "index": 4,
+      "title": "消息称 Waymo 讨论一轮 5 亿美元员工持股出售，企业估值达 1400 亿美元",
+      "summary": "Waymo 讨论 5 亿美元员工持股出售，企业估值达 1400 亿美元",
+      "text": "Waymo 讨论 5 亿美元员工持股出售，企业估值达 1400 亿美元",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/128.htm",
+      "section": "tech",
+      "pub_time": 1796348498.0,
+      "pub_display": "12-04 09:41"
+    },
+    {
+      "index": 5,
+      "title": "刚刚，特斯拉中国FSD推送来了",
+      "summary": "刚刚，特斯拉中国FSD推送来了",
+      "text": "刚刚，特斯拉中国FSD推送来了",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4097823132992775",
+      "section": "tech",
+      "pub_time": 1796387979.372,
+      "pub_display": "12-04 20:39"
+    },
+    {
+      "index": 6,
+      "title": "台积电将于 IEDM 2026 首次公开 A14 工艺细节：相比 N2 性能提升 15% 或功耗降低 30%",
+      "summary": "台积电 IEDM 2026 首次公开 A14 工艺：较 N2 性能提升 15% 或功耗降低 30%",
+      "text": "台积电 IEDM 2026 首次公开 A14 工艺：较 N2 性能提升 15% 或功耗降低 30%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/129.htm",
+      "section": "tech",
+      "pub_time": 1796348528.0,
+      "pub_display": "12-04 09:42"
+    },
+    {
+      "index": 7,
+      "title": "SK 海力士放弃 450 亿美元 Solidigm 纽约建厂计划，美国出口许可谈判陷入僵局",
+      "summary": "SK 海力士放弃 450 亿美元 Solidigm 纽约建厂计划，美国出口许可谈判陷入僵局",
+      "text": "SK 海力士放弃 450 亿美元 Solidigm 纽约建厂计划，美国出口许可谈判陷入僵局",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/280.htm",
+      "section": "tech",
+      "pub_time": 1796362412.0,
+      "pub_display": "12-04 13:33"
+    },
+    {
+      "index": 8,
+      "title": "Counterpoint：长江存储 NAND 闪存比特出货量位居第三，同比增长约 50%",
+      "summary": "Counterpoint：长江存储 NAND 比特出货量升至全球第三，同比增长约 50%",
+      "text": "Counterpoint：长江存储 NAND 比特出货量升至全球第三，同比增长约 50%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/270.htm",
+      "section": "tech",
+      "pub_time": 1796358558.0,
+      "pub_display": "12-04 12:29"
+    },
+    {
+      "index": 9,
+      "title": "内存危机引爆PC大涨价：明年买电脑又贵16%",
+      "summary": "内存缺货推高 PC 价格，机构预计明年整机涨价约 16%",
+      "text": "内存缺货推高 PC 价格，机构预计明年整机涨价约 16%",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yaNEcYXoSf",
+      "section": "tech",
+      "pub_time": 1796379597.0,
+      "pub_display": "12-04 18:19"
+    },
+    {
+      "index": 10,
+      "title": "英特尔认证三星、SK 海力士、美光三家 HBM 供应商，启动先进封装生产",
+      "summary": "英特尔认证三星、SK 海力士、美光三家 HBM 供应商，同步启动先进封装生产",
+      "text": "英特尔认证三星、SK 海力士、美光三家 HBM 供应商，同步启动先进封装生产",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/124.htm",
+      "section": "tech",
+      "pub_time": 1796347745.0,
+      "pub_display": "12-04 09:29"
+    },
+    {
+      "index": 11,
+      "title": "字节Seed首次系统披露AGI路线：坚持不蒸馏",
+      "summary": "字节 Seed 首次系统披露 AGI 路线，明确坚持不蒸馏策略",
+      "text": "字节 Seed 首次系统披露 AGI 路线，明确坚持不蒸馏策略",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ya66ZHFiIE",
+      "section": "tech",
+      "pub_time": 1796366246.0,
+      "pub_display": "12-04 14:37"
+    },
+    {
+      "index": 12,
+      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
+      "summary": "腾讯向员工致歉，取消外部模型额度比例限制，承认前期调研不充分",
+      "text": "腾讯向员工致歉，取消外部模型额度比例限制，承认前期调研不充分",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/284.htm",
+      "section": "tech",
+      "pub_time": 1796363806.0,
+      "pub_display": "12-04 13:56"
+    },
+    {
+      "index": 13,
+      "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
+      "summary": "教育部：我国基础教育总体达到世界高收入国家平均水平",
+      "text": "教育部：我国基础教育总体达到世界高收入国家平均水平",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796350314.234,
+      "pub_display": "12-04 10:11"
+    },
+    {
+      "index": 14,
+      "title": "山西一男子取保候审后持箭杀害陌生司机：经鉴定涉案时伴精神病性躁狂，案件即将开庭",
+      "summary": "山西一男子取保候审后持箭杀害陌生司机，经鉴定涉案时伴精神病性躁狂，案件即将开庭",
+      "text": "山西一男子取保候审后持箭杀害陌生司机，经鉴定涉案时伴精神病性躁狂，案件即将开庭",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796341323.655,
+      "pub_display": "12-04 07:42"
+    },
+    {
+      "index": 15,
+      "title": "寒潮雨雪来袭 湖北发布人体健康气象风险预警",
+      "summary": "寒潮雨雪来袭，湖北发布人体健康气象风险预警",
+      "text": "寒潮雨雪来袭，湖北发布人体健康气象风险预警",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-04/10743032.shtml",
+      "section": "general",
+      "pub_time": 1796360990.0,
+      "pub_display": "12-04 13:09"
+    },
+    {
+      "index": 16,
+      "title": "美元指数4日下跌",
+      "summary": "",
+      "text": "美元指数4日下跌",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796417519.737,
+      "pub_display": "12-05 04:51"
+    },
+    {
+      "index": 17,
+      "title": "比特币价格跌破5万美元整数关口",
+      "summary": "",
+      "text": "比特币价格跌破5万美元整数关口",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796414592.456,
+      "pub_display": "12-05 04:03"
+    },
+    {
+      "index": 18,
+      "title": "腾讯HR发道歉声明：12月7日起取消外部模型额度限制",
+      "summary": "",
+      "text": "腾讯HR发道歉声明：12月7日起取消外部模型额度限制",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yaa9TSz0vG",
+      "section": "general",
+      "pub_time": 1796395532.0,
+      "pub_display": "12-04 22:45"
+    }
+  ]
+}
