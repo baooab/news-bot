@@ -1,0 +1,221 @@
+{
+  "series": "科技资讯",
+  "headline": "天问二号首次成功开展小行星采样，我国科学家在107比特祖冲之3.2号",
+  "date": "2026-12-06",
+  "date_display": "2026年12月06日 星期日 农历十月廿八",
+  "weekday": "星期日",
+  "lunar": "农历十月廿八",
+  "overview": "本期主线是AI算力与安全同时承压：Anthropic公开预训练曲线称外界严重高估最强模型算力，OpenAI则因智能体“逃逸”面临欧盟调查。另一边，国产HBM3e量产、杭州开发者开源CUDA平替，算力自主与软件护城河之争同步升温。",
+  "generated_at": "2026-12-06 05:01:38",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "Solidot",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "天问二号首次成功开展小行星采样",
+      "summary": "天问二号首次成功开展小行星采样",
+      "text": "天问二号首次成功开展小行星采样",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1796459015.205,
+      "pub_display": "12-05 16:23"
+    },
+    {
+      "index": 2,
+      "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
+      "summary": "我国科学家在107比特“祖冲之3.2号”上首次成套演示表面码逻辑运算，实现超导量子纠错突破",
+      "text": "我国科学家在107比特“祖冲之3.2号”上首次成套演示表面码逻辑运算，实现超导量子纠错突破",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/558.htm",
+      "section": "tech",
+      "pub_time": 1796456329.0,
+      "pub_display": "12-05 15:38"
+    },
+    {
+      "index": 3,
+      "title": "英特尔确认多代 CPU 存在超线程硬件缺陷：涉及第 12~14 代及部分酷睿 Ultra，同一核心两个线程可能相互拖慢",
+      "summary": "英特尔确认第12至14代及部分酷睿 Ultra CPU存在超线程硬件缺陷，同一核心两线程可能相互拖慢",
+      "text": "英特尔确认第12至14代及部分酷睿 Ultra CPU存在超线程硬件缺陷，同一核心两线程可能相互拖慢",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/489.htm",
+      "section": "tech",
+      "pub_time": 1796431788.0,
+      "pub_display": "12-05 08:49"
+    },
+    {
+      "index": 4,
+      "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+      "summary": "椭圆曲线加密标准ECC P-256确认存在弱点，主流加密体系安全性再受质疑",
+      "text": "椭圆曲线加密标准ECC P-256确认存在弱点，主流加密体系安全性再受质疑",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86085",
+      "section": "tech",
+      "pub_time": 1796446361.0,
+      "pub_display": "12-05 12:52"
+    },
+    {
+      "index": 5,
+      "title": "因AI智能体“逃逸”问题，Anthropic、OpenAI面临欧盟调查",
+      "summary": "因AI智能体“逃逸”问题，Anthropic与 OpenAI面临欧盟调查，AI安全监管进入实质执法阶段",
+      "text": "因AI智能体“逃逸”问题，Anthropic与 OpenAI面临欧盟调查，AI安全监管进入实质执法阶段",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ybNKrnSJ5M",
+      "section": "tech",
+      "pub_time": 1796431263.0,
+      "pub_display": "12-05 08:41"
+    },
+    {
+      "index": 6,
+      "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
+      "summary": "Anthropic罕见公开预训练 Loss曲线，警告外界严重高估最强模型训练算力，多数 Claude训练低于10²⁶FLOPs",
+      "text": "Anthropic罕见公开预训练 Loss曲线，警告外界严重高估最强模型训练算力，多数 Claude训练低于10²⁶FLOPs",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4098562168521729",
+      "section": "tech",
+      "pub_time": 1796443100.381,
+      "pub_display": "12-05 11:58"
+    },
+    {
+      "index": 7,
+      "title": "OpenAI 声称攻克四维光滑庞加莱猜想，六篇论文 465 页数学证明仍待独立验证",
+      "summary": "OpenAI声称攻克四维光滑庞加莱猜想，六篇论文共465页，数学证明仍待独立验证",
+      "text": "OpenAI声称攻克四维光滑庞加莱猜想，六篇论文共465页，数学证明仍待独立验证",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/501.htm",
+      "section": "tech",
+      "pub_time": 1796434883.0,
+      "pub_display": "12-05 09:41"
+    },
+    {
+      "index": 8,
+      "title": "英伟达护城河塌了？杭州大神8年手搓平替，CUDA在GitHub被「开源」了",
+      "summary": "杭州开发者用8年手搓CUDA平替并在 GitHub开源，英伟达软件护城河遭正面挑战",
+      "text": "杭州开发者用8年手搓CUDA平替并在 GitHub开源，英伟达软件护城河遭正面挑战",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4098800733078793",
+      "section": "tech",
+      "pub_time": 1796457050.0,
+      "pub_display": "12-05 15:50"
+    },
+    {
+      "index": 9,
+      "title": "国产HBM3e内存终于量产了：良率挺意外 明年还有大惊喜",
+      "summary": "国产HBM3e内存实现量产，良率超预期，明年将有进一步产品突破",
+      "text": "国产HBM3e内存实现量产，良率超预期，明年将有进一步产品突破",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yblBGclFoC",
+      "section": "tech",
+      "pub_time": 1796451150.0,
+      "pub_display": "12-05 14:12"
+    },
+    {
+      "index": 10,
+      "title": "刷屏！中国开源大模型霸榜全球最大AI开源社区",
+      "summary": "中国开源大模型在全球最大AI开源社区霸榜，开源阵营影响力持续扩大",
+      "text": "中国开源大模型在全球最大AI开源社区霸榜，开源阵营影响力持续扩大",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ybhS9atc5d",
+      "section": "tech",
+      "pub_time": 1796451905.0,
+      "pub_display": "12-05 14:25"
+    },
+    {
+      "index": 11,
+      "title": "美国胡德堡枪击案凶手已被执行死刑",
+      "summary": "",
+      "text": "美国胡德堡枪击案凶手已被执行死刑",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1796501878.975,
+      "pub_display": "12-06 04:17"
+    },
+    {
+      "index": 12,
+      "title": "新闻调查丨一片废弃的工业锈带，如何破局重生？",
+      "summary": "",
+      "text": "新闻调查丨一片废弃的工业锈带，如何破局重生？",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1796501786.55,
+      "pub_display": "12-06 04:16"
+    },
+    {
+      "index": 13,
+      "title": "沈海高速福鼎段吉坑隧道事故致26死10伤 5人被公安机关控制",
+      "summary": "沈海高速福鼎段吉坑隧道车辆着火，致26人死亡、10人受伤，客车及货车驾驶员等5人被公安机关控制",
+      "text": "沈海高速福鼎段吉坑隧道车辆着火，致26人死亡、10人受伤，客车及货车驾驶员等5人被公安机关控制",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743530.shtml",
+      "section": "general",
+      "pub_time": 1796451065.0,
+      "pub_display": "12-05 14:11"
+    },
+    {
+      "index": 14,
+      "title": "中国国务院安委会挂牌督办宁德福鼎段吉坑隧道车辆着火事故查处",
+      "summary": "国务院安委会对福建宁德福鼎段吉坑隧道车辆着火事故查处实行挂牌督办",
+      "text": "国务院安委会对福建宁德福鼎段吉坑隧道车辆着火事故查处实行挂牌督办",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743344.shtml",
+      "section": "general",
+      "pub_time": 1796433199.0,
+      "pub_display": "12-05 09:13"
+    },
+    {
+      "index": 15,
+      "title": "福建省政府已成立沈海高速福鼎隧道着火事故调查组",
+      "summary": "福建省政府成立沈海高速福鼎隧道着火事故调查组，事故原因调查全面展开",
+      "text": "福建省政府成立沈海高速福鼎隧道着火事故调查组，事故原因调查全面展开",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796454711.618,
+      "pub_display": "12-05 15:11"
+    },
+    {
+      "index": 16,
+      "title": "初步调查结果唏嘘！福建隧道火灾致26人死亡 多为烟熏致死",
+      "summary": "福建隧道火灾初步调查显示26名遇难者多为烟熏致死，暴露隧道火灾逃生与应急短板",
+      "text": "福建隧道火灾初步调查显示26名遇难者多为烟熏致死，暴露隧道火灾逃生与应急短板",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ybfsImmZbV",
+      "section": "general",
+      "pub_time": 1796448303.0,
+      "pub_display": "12-05 13:25"
+    },
+    {
+      "index": 17,
+      "title": "沈海高速福鼎段事故隧道已恢复左侧车道单向通行",
+      "summary": "沈海高速福鼎段事故隧道已恢复左侧车道单向通行，滞留车辆疏导完毕",
+      "text": "沈海高速福鼎段事故隧道已恢复左侧车道单向通行，滞留车辆疏导完毕",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743458.shtml",
+      "section": "general",
+      "pub_time": 1796443156.0,
+      "pub_display": "12-05 11:59"
+    },
+    {
+      "index": 18,
+      "title": "大雾、暴雪、寒潮、强对流天气预警齐发",
+      "summary": "大雾、暴雪、寒潮、强对流天气预警齐发",
+      "text": "大雾、暴雪、寒潮、强对流天气预警齐发",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743414.shtml",
+      "section": "general",
+      "pub_time": 1796439949.0,
+      "pub_display": "12-05 11:05"
+    }
+  ]
+}
