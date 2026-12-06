@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "算力定价权松动，英伟达GPU价格首次环比下跌",
+  "date": "2026-12-07",
+  "date_display": "2026年12月07日 星期一 农历十月廿九",
+  "weekday": "星期一",
+  "lunar": "农历十月廿九",
+  "overview": "本期主线是算力与存储的定价权正在松动：英伟达顶尖 GPU 价格首次环比下跌、租赁价暴跌 40%，SK 海力士砍掉 24GB 移动内存，而腾讯、阿里、字节据称把 2027 年部分英伟达预算转向国产芯片。扩张的代价同时摆上台面——纽约州 High NA EUV 光刻中心启动，存储超级周期被判断将在 2027 年分化。",
+  "generated_at": "2026-12-07 05:00:44",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "字节跳动回应国产芯片采用进度",
+      "summary": "字节跳动回应国产芯片采用进度",
+      "text": "字节跳动回应国产芯片采用进度",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ydEPNaB3dt",
+      "section": "tech",
+      "pub_time": 1796532375.0,
+      "pub_display": "12-06 12:46"
+    },
+    {
+      "index": 2,
+      "title": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？",
+      "summary": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？",
+      "text": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ydW57WVokF",
+      "section": "tech",
+      "pub_time": 1796547275.0,
+      "pub_display": "12-06 16:54"
+    },
+    {
+      "index": 3,
+      "title": "黄仁勋披露英伟达投资细节：每年评估50至100家公司",
+      "summary": "黄仁勋披露英伟达投资细节：每年评估50至100家公司",
+      "text": "黄仁勋披露英伟达投资细节：每年评估50至100家公司",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ydCQLjdNWW",
+      "section": "tech",
+      "pub_time": 1796525932.0,
+      "pub_display": "12-06 10:58"
+    },
+    {
+      "index": 4,
+      "title": "美国纽约州 High NA EUV 光刻中心正式启动研发活动",
+      "summary": "美国纽约州 High NA EUV 光刻中心正式启动研发活动，先进制程竞赛再添基础设施",
+      "text": "美国纽约州 High NA EUV 光刻中心正式启动研发活动，先进制程竞赛再添基础设施",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/774.htm",
+      "section": "tech",
+      "pub_time": 1796535561.0,
+      "pub_display": "12-06 13:39"
+    },
+    {
+      "index": 5,
+      "title": "消息称 SK 海力士明年不再生产 24GB LPDDR5X 移动端内存，手机厂商将 12~16GB 作为主流配置",
+      "summary": "SK 海力士明年不再生产 24GB LPDDR5X 移动内存，手机厂商将 12~16GB 作为主流配置",
+      "text": "SK 海力士明年不再生产 24GB LPDDR5X 移动内存，手机厂商将 12~16GB 作为主流配置",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/716.htm",
+      "section": "tech",
+      "pub_time": 1796519616.0,
+      "pub_display": "12-06 09:13"
+    },
+    {
+      "index": 6,
+      "title": "存储产业的超级周期将在2027年分化",
+      "summary": "存储产业的超级周期将在2027年分化",
+      "text": "存储产业的超级周期将在2027年分化",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4100463706281601",
+      "section": "tech",
+      "pub_time": 1796545210.56,
+      "pub_display": "12-06 16:20"
+    },
+    {
+      "index": 7,
+      "title": "从台积电手中抢单的最好时机，来了？",
+      "summary": "从台积电手中抢单的最好时机，来了？",
+      "text": "从台积电手中抢单的最好时机，来了？",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4100150306718728",
+      "section": "tech",
+      "pub_time": 1796529013.0,
+      "pub_display": "12-06 11:50"
+    },
+    {
+      "index": 8,
+      "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
+      "summary": "小鹏预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段，员工规模已超 3.5 万人",
+      "text": "小鹏预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段，员工规模已超 3.5 万人",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/777.htm",
+      "section": "tech",
+      "pub_time": 1796536668.0,
+      "pub_display": "12-06 13:57"
+    },
+    {
+      "index": 9,
+      "title": "小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质",
+      "summary": "小鹏悠游 Robotaxi 本月正式对公众开放，已获 L4 级自动驾驶示范运营资质",
+      "text": "小鹏悠游 Robotaxi 本月正式对公众开放，已获 L4 级自动驾驶示范运营资质",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/713.htm",
+      "section": "tech",
+      "pub_time": 1796518838.0,
+      "pub_display": "12-06 09:00"
+    },
+    {
+      "index": 10,
+      "title": "中国最北闪充站：比亚迪漠河闪充站投运，近 -30℃ 极寒环境下 12 分钟电量从 20% 充至 97%",
+      "summary": "比亚迪漠河闪充站投运，近 -30℃ 极寒下 12 分钟电量从 20% 充至 97%",
+      "text": "比亚迪漠河闪充站投运，近 -30℃ 极寒下 12 分钟电量从 20% 充至 97%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/037/757.htm",
+      "section": "tech",
+      "pub_time": 1796527555.0,
+      "pub_display": "12-06 11:25"
+    },
+    {
+      "index": 11,
+      "title": "谷歌Antigravity周活跃用户突破500万：为用户重置Gemini额度",
+      "summary": "谷歌 Antigravity 周活跃用户突破 500 万，官方为用户重置 Gemini 额度",
+      "text": "谷歌 Antigravity 周活跃用户突破 500 万，官方为用户重置 Gemini 额度",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ydTDLlLqNb",
+      "section": "tech",
+      "pub_time": 1796540496.0,
+      "pub_display": "12-06 15:01"
+    },
+    {
+      "index": 12,
+      "title": "28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产",
+      "summary": "谷歌用 AI 重新检验人类数学遗产，横跨 20 年 28000 篇论文、2300 年数学史",
+      "text": "谷歌用 AI 重新检验人类数学遗产，横跨 20 年 28000 篇论文、2300 年数学史",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4100198635734275",
+      "section": "tech",
+      "pub_time": 1796531894.0,
+      "pub_display": "12-06 12:38"
+    },
+    {
+      "index": 13,
+      "title": "吉坑隧道事故致26死，涉事客运公司成立一年半已被罚29次",
+      "summary": "吉坑隧道事故致 26 死，涉事客运公司成立一年半已被罚 29 次",
+      "text": "吉坑隧道事故致 26 死，涉事客运公司成立一年半已被罚 29 次",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796544598.728,
+      "pub_display": "12-06 16:09"
+    },
+    {
+      "index": 14,
+      "title": "福建省委书记：深刻汲取沈海高速福鼎段隧道着火事故教训，从严从实抓好安全生产",
+      "summary": "福建省委书记就沈海高速福鼎段隧道着火事故表态，要求从严从实抓好安全生产",
+      "text": "福建省委书记就沈海高速福鼎段隧道着火事故表态，要求从严从实抓好安全生产",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796513961.254,
+      "pub_display": "12-06 07:39"
+    },
+    {
+      "index": 15,
+      "title": "工业废渣被违规流转，全国多地连夜开展调查",
+      "summary": "央视曝光工业废渣违规掺入砂石料用于道路工程，全国多地连夜开展调查",
+      "text": "央视曝光工业废渣违规掺入砂石料用于道路工程，全国多地连夜开展调查",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796572526.916,
+      "pub_display": "12-06 23:55"
+    },
+    {
+      "index": 16,
+      "title": "国务院安委会办公室对福建泉州、山西太原开展安全生产约谈",
+      "summary": "国务院安委会办公室对福建泉州、山西太原开展安全生产约谈",
+      "text": "国务院安委会办公室对福建泉州、山西太原开展安全生产约谈",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796531620.811,
+      "pub_display": "12-06 12:33"
+    },
+    {
+      "index": 17,
+      "title": "品虎网布局工控工业品数字化服务，打造交易与企业服务一体化平台",
+      "summary": "品虎网布局工控工业品数字化服务，打造交易与企业服务一体化平台",
+      "text": "品虎网布局工控工业品数字化服务，打造交易与企业服务一体化平台",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4094846845797129",
+      "section": "general",
+      "pub_time": 1796560985.0,
+      "pub_display": "12-06 20:43"
+    },
+    {
+      "index": 18,
+      "title": "北京地铁22号线开通冲刺 河北燕郊至北京城市副中心约11分钟",
+      "summary": "北京地铁 22 号线开通冲刺，河北燕郊至北京城市副中心约 11 分钟",
+      "text": "北京地铁 22 号线开通冲刺，河北燕郊至北京城市副中心约 11 分钟",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-06/10743897.shtml",
+      "section": "general",
+      "pub_time": 1796533384.0,
+      "pub_display": "12-06 13:03"
+    }
+  ]
+}
