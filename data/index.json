@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-08 23:12:03",
-  "total": 149,
+  "updated_at": "2026-12-09 07:51:16",
+  "total": 150,
   "briefs": [
+    {
+      "date": "2026-12-09",
+      "display": "2026年12月09日 星期三",
+      "series": "科技资讯",
+      "headline": "AI安全攻防战开打，OpenAI微软联手化解.NET危机",
+      "count": 18,
+      "tech_quota": 12,
+      "general_quota": 6,
+      "sources": [
+        "36氪",
+        "IT之家",
+        "Solidot",
+        "中新网",
+        "凤凰科技",
+        "澎湃",
+        "雷峰网"
+      ]
+    },
     {
       "date": "2026-12-08",
       "display": "2026年12月08日 星期二",
