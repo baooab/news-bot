@@ -1,0 +1,222 @@
+{
+  "series": "科技资讯",
+  "headline": "OpenAI与Anthropic罕见，密码学的战场",
+  "date": "2026-12-08",
+  "date_display": "2026年12月08日 星期二 农历十月三十",
+  "weekday": "星期二",
+  "lunar": "农历十月三十",
+  "overview": "本期主线是AI把密码学推入换轨期：OpenAI与Anthropic联合确认攻破底层算法并封存成果，P-256证书2027年停用。同期中国模型在大规模强化学习与数学开放问题上取得突破，能力竞赛之外，可信与迁移成本正成为新战场。",
+  "generated_at": "2026-12-08 10:41:49",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "Solidot",
+    "中新网",
+    "凤凰科技",
+    "澎湃",
+    "雷峰网"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+      "summary": "OpenAI与 Anthropic罕见联合确认攻破密码学底层，研究成果已封存，给出后量子转移6个月大限",
+      "text": "OpenAI与 Anthropic罕见联合确认攻破密码学底层，研究成果已封存，给出后量子转移6个月大限",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4101835091543300",
+      "section": "tech",
+      "pub_time": 1796630689.211,
+      "pub_display": "12-07 16:04"
+    },
+    {
+      "index": 2,
+      "title": "密码学的战场，正在移出数学",
+      "summary": "密码学的战场，正在移出数学",
+      "text": "密码学的战场，正在移出数学",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4101520621901446",
+      "section": "tech",
+      "pub_time": 1796614607.443,
+      "pub_display": "12-07 11:36"
+    },
+    {
+      "index": 3,
+      "title": "2027年起P-256 CA证书被停用，部分网站将弹全屏警告",
+      "summary": "2027年起P-256 CA证书停用，部分网站将弹全屏警告，HTTPS信任链面临换血",
+      "text": "2027年起P-256 CA证书停用，部分网站将弹全屏警告，HTTPS信任链面临换血",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yf78a16IrT",
+      "section": "tech",
+      "pub_time": 1796687055.0,
+      "pub_display": "12-08 07:44"
+    },
+    {
+      "index": 4,
+      "title": "曝 SK 海力士研究在 HBM 基底芯片中集成计算功能，分担 GPU 运算压力",
+      "summary": "SK海力士研究在HBM基底芯片中集成计算功能，分担GPU运算压力",
+      "text": "SK海力士研究在HBM基底芯片中集成计算功能，分担GPU运算压力",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/038/327.htm",
+      "section": "tech",
+      "pub_time": 1796658821.0,
+      "pub_display": "12-07 23:53"
+    },
+    {
+      "index": 5,
+      "title": "CounterPoint 报告 2026Q3 全球手机芯片格局：联发科 28% 稳居第一，华为海思同比翻倍至 6%",
+      "summary": "CounterPoint：2026Q3全球手机芯片联发科以28%居首，华为海思同比翻倍至6%",
+      "text": "CounterPoint：2026Q3全球手机芯片联发科以28%居首，华为海思同比翻倍至6%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/038/354.htm",
+      "section": "tech",
+      "pub_time": 1796664838.0,
+      "pub_display": "12-08 01:33"
+    },
+    {
+      "index": 6,
+      "title": "中国模型的大规模 RL 终于跑通了",
+      "summary": "中国模型的大规模强化学习终于跑通，训练侧工程瓶颈出现突破",
+      "text": "中国模型的大规模强化学习终于跑通，训练侧工程瓶颈出现突破",
+      "source": "雷峰网",
+      "link": "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html",
+      "section": "tech",
+      "pub_time": 1796579940.0,
+      "pub_display": "12-07 01:59"
+    },
+    {
+      "index": 7,
+      "title": "腾讯用开放权重模型解决 65 道数学开放问题",
+      "summary": "腾讯用开放权重模型解决65道数学开放问题，开源模型推理能力再获验证",
+      "text": "腾讯用开放权重模型解决65道数学开放问题，开源模型推理能力再获验证",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86095",
+      "section": "tech",
+      "pub_time": 1796598316.0,
+      "pub_display": "12-07 07:05"
+    },
+    {
+      "index": 8,
+      "title": "阿里发布HappyWan视频生成模型，支持45秒直出与局部编辑",
+      "summary": "阿里发布 HappyWan视频生成模型，支持45秒直出与局部编辑",
+      "text": "阿里发布 HappyWan视频生成模型，支持45秒直出与局部编辑",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yf78a16IrQ",
+      "section": "tech",
+      "pub_time": 1796662618.0,
+      "pub_display": "12-08 00:56"
+    },
+    {
+      "index": 9,
+      "title": "扣子官宣品牌升级为“TRAE轻量版”",
+      "summary": "扣子官宣品牌升级为TRAE轻量版，字节AI编程产品线重新整合",
+      "text": "扣子官宣品牌升级为TRAE轻量版，字节AI编程产品线重新整合",
+      "source": "雷峰网",
+      "link": "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html",
+      "section": "tech",
+      "pub_time": 1796610120.0,
+      "pub_display": "12-07 10:22"
+    },
+    {
+      "index": 10,
+      "title": "微软发布 Sico-GUI 本地 AI 模型：基于阿里千问 3.5，可自主操作安卓应用",
+      "summary": "微软发布 Sico-GUI本地AI模型，基于阿里千问3.5，可自主操作安卓应用",
+      "text": "微软发布 Sico-GUI本地AI模型，基于阿里千问3.5，可自主操作安卓应用",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/038/385.htm",
+      "section": "tech",
+      "pub_time": 1796666720.0,
+      "pub_display": "12-08 02:05"
+    },
+    {
+      "index": 11,
+      "title": "AMD 收购机器人仿真技术企业 Robotec.ai",
+      "summary": "AMD收购机器人仿真技术企业 Robotec.ai，补齐具身智能仿真工具链",
+      "text": "AMD收购机器人仿真技术企业 Robotec.ai，补齐具身智能仿真工具链",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/038/386.htm",
+      "section": "tech",
+      "pub_time": 1796666902.0,
+      "pub_display": "12-08 02:08"
+    },
+    {
+      "index": 12,
+      "title": "深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%｜硬氪首发",
+      "summary": "深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%",
+      "text": "深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4085007142038147",
+      "section": "tech",
+      "pub_time": 1796624892.939,
+      "pub_display": "12-07 14:28"
+    },
+    {
+      "index": 13,
+      "title": "明年 5 月起，英国将全面实施 16 岁以下青少年社媒禁令",
+      "summary": "英国明年5月起全面实施16岁以下青少年社媒禁令",
+      "text": "英国明年5月起全面实施16岁以下青少年社媒禁令",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/038/336.htm",
+      "section": "general",
+      "pub_time": 1796661369.0,
+      "pub_display": "12-08 00:36"
+    },
+    {
+      "index": 14,
+      "title": "医保个人账户跨省共济全面支持跨省就医购药使用",
+      "summary": "医保个人账户跨省共济全面支持跨省就医购药使用",
+      "text": "医保个人账户跨省共济全面支持跨省就医购药使用",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796616146.713,
+      "pub_display": "12-07 12:02"
+    },
+    {
+      "index": 15,
+      "title": "抗寒潮、迎降雪、保供暖 黑龙江用电负荷创历史同期新高",
+      "summary": "抗寒潮迎降雪保供暖，黑龙江用电负荷创历史同期新高",
+      "text": "抗寒潮迎降雪保供暖，黑龙江用电负荷创历史同期新高",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744526.shtml",
+      "section": "general",
+      "pub_time": 1796621234.0,
+      "pub_display": "12-07 13:27"
+    },
+    {
+      "index": 16,
+      "title": "国家发展改革委：强化2027年春运运力安排等准备工作",
+      "summary": "国家发展改革委强化2027年春运运力安排等准备工作",
+      "text": "国家发展改革委强化2027年春运运力安排等准备工作",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744491.shtml",
+      "section": "general",
+      "pub_time": 1796619444.0,
+      "pub_display": "12-07 12:57"
+    },
+    {
+      "index": 17,
+      "title": "强冷空气南下 广东气温大幅下降并伴有强对流",
+      "summary": "强冷空气南下，广东气温大幅下降并伴有强对流",
+      "text": "强冷空气南下，广东气温大幅下降并伴有强对流",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744414.shtml",
+      "section": "general",
+      "pub_time": 1796612990.0,
+      "pub_display": "12-07 11:09"
+    },
+    {
+      "index": 18,
+      "title": "长三角多地刷新 12 月最高气温纪录",
+      "summary": "长三角多地刷新12月最高气温纪录，冷暖异常同现",
+      "text": "长三角多地刷新12月最高气温纪录，冷暖异常同现",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86092",
+      "section": "general",
+      "pub_time": 1796589781.0,
+      "pub_display": "12-07 04:43"
+    }
+  ]
+}
