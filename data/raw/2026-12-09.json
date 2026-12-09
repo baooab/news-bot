@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09 22:25:35",
+  "generated_at": "2026-12-09 22:28:08",
   "total": 269,
   "source_count": {
     "澎湃": 34,
@@ -206,16 +206,16 @@
         "pub_display": "12-09 17:25"
       },
       {
+        "title": "著名作曲家谷建芬发起维权：经典作品被侵权，部分内容被AI化",
+        "link": "",
+        "pub_time": 1796826329.482,
+        "pub_display": "12-09 22:25"
+      },
+      {
         "title": "海航控股战略布局低空经济领域，将优先推进景区文旅场景落地",
         "link": "",
         "pub_time": 1796825857.535,
         "pub_display": "12-09 22:17"
-      },
-      {
-        "title": "罗成已任重庆市人民政府党组成员",
-        "link": "",
-        "pub_time": 1796825241.463,
-        "pub_display": "12-09 22:07"
       }
     ],
     "中新网": [
@@ -395,6 +395,36 @@
       }
     ],
     "IT之家": [
+      {
+        "title": "HTC 宣布 12 月 31 日关闭官方 BL 解锁服务，15 岁的 HTCdev 将停止运营",
+        "link": "https://www.ithome.com/1/039/529.htm",
+        "pub_time": 1796796937.0,
+        "pub_display": "12-09 14:15"
+      },
+      {
+        "title": "谷歌推出企业版 Gemini 智能体：支持 OpenAI、Anthropic 模型，可自动选择底层 AI",
+        "link": "https://www.ithome.com/1/039/527.htm",
+        "pub_time": 1796796492.0,
+        "pub_display": "12-09 14:08"
+      },
+      {
+        "title": "被微软 XBOX 剥离五个月后，《午夜以南》游戏 IP 将由奥巴马夫妇的公司改编为电视剧",
+        "link": "https://www.ithome.com/1/039/526.htm",
+        "pub_time": 1796796177.0,
+        "pub_display": "12-09 14:02"
+      },
+      {
+        "title": "华擎 Z790 主板 BIOS 更新微码至 0x138：为英特尔 Raptor Lake Next-S 新处理器提供优化支持",
+        "link": "https://www.ithome.com/1/039/525.htm",
+        "pub_time": 1796796170.0,
+        "pub_display": "12-09 14:02"
+      },
+      {
+        "title": "近 70 部电影定档：2026 年贺岁档票房破 5 亿，《复仇者联盟 5》《泥面人》《魔法秘境》暂列前三",
+        "link": "https://www.ithome.com/1/039/524.htm",
+        "pub_time": 1796796031.0,
+        "pub_display": "12-09 14:00"
+      },
       {
         "title": "法拉第未来申请纳斯达克听证会：12 月 15 日审议最高 80 合 1 反向拆股，贾跃亭工资按加州最低标准执行",
         "link": "https://www.ithome.com/1/039/521.htm",
@@ -724,36 +754,6 @@
         "link": "https://www.ithome.com/1/039/329.htm",
         "pub_time": 1796779147.0,
         "pub_display": "12-09 09:19"
-      },
-      {
-        "title": "怪兽大片《哥斯拉大战金刚 3：超新星之战》首支预告发布，北美明年 3 月 26 日上映",
-        "link": "https://www.ithome.com/1/039/328.htm",
-        "pub_time": 1796779056.0,
-        "pub_display": "12-09 09:17"
-      },
-      {
-        "title": "英伟达：OEM 厂商可推出更大尺寸的 RTX Spark 桌面电脑",
-        "link": "https://www.ithome.com/1/039/326.htm",
-        "pub_time": 1796778585.0,
-        "pub_display": "12-09 09:09"
-      },
-      {
-        "title": "五菱荣光金卡纯电系列车型上市：权益价 7.38 万元起，续航 310km 起",
-        "link": "https://www.ithome.com/1/039/325.htm",
-        "pub_time": 1796778486.0,
-        "pub_display": "12-09 09:08"
-      },
-      {
-        "title": "网络主播把普通商品吹成神药遭封号反起诉平台，法院驳回全部诉讼请求",
-        "link": "https://www.ithome.com/1/039/324.htm",
-        "pub_time": 1796778181.0,
-        "pub_display": "12-09 09:03"
-      },
-      {
-        "title": "比亚迪杜国忠：天神之眼 A、B、C 软件及功能均随车标配，不收额外费用",
-        "link": "https://www.ithome.com/1/039/323.htm",
-        "pub_time": 1796778135.0,
-        "pub_display": "12-09 09:02"
       }
     ],
     "36氪": [
@@ -1330,14 +1330,14 @@
         "pub_display": "12-09 14:59"
       },
       {
-        "title": "澳大利亚人口第一大州禁止在公立学校使用智能眼镜",
-        "link": "https://tech.ifeng.com/c/8yiQTWiWECl",
+        "title": "微软史密斯示警：下一代AI模型正滑向人类无法控制的深渊",
+        "link": "https://tech.ifeng.com/c/8yiQTWiWECm",
         "pub_time": 1796798965.0,
         "pub_display": "12-09 14:49"
       },
       {
-        "title": "微软史密斯示警：下一代AI模型正滑向人类无法控制的深渊",
-        "link": "https://tech.ifeng.com/c/8yiQTWiWECm",
+        "title": "澳大利亚人口第一大州禁止在公立学校使用智能眼镜",
+        "link": "https://tech.ifeng.com/c/8yiQTWiWECl",
         "pub_time": 1796798965.0,
         "pub_display": "12-09 14:49"
       },
