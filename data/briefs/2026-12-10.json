@@ -1,12 +1,12 @@
 {
   "series": "科技资讯",
-  "headline": "AI估值与内存成本同台，DeepSeek冲刺2500亿美元IPO",
+  "headline": "AI扩张撞上成本墙，DeepSeek 2500亿美元估值冲IPO",
   "date": "2026-12-10",
   "date_display": "2026年12月10日 星期四 农历冬月初二",
   "weekday": "星期四",
   "lunar": "农历冬月初二",
-  "overview": "本期主线是AI与半导体景气度同时被重新定价：DeepSeek被曝寻求2500亿美元IPO估值，百度首次派发1.5亿美元现金分红；另一边DRAM营收同比增369%、内存成本一年涨近4倍，手机出货量预计跌破10亿部，扩张与成本压力正面相撞。",
-  "generated_at": "2026-12-10 21:35:34",
+  "overview": "本期要闻：DeepSeek 被曝寻求 2500 亿美元估值 IPO；消息称 DeepSeek 春节前提交 IPO 申请；OpenAI 被曝解散数学团队。",
+  "generated_at": "2026-12-10 21:49:11",
   "count": 18,
   "tech_quota": 12,
   "general_quota": 6,
@@ -20,31 +20,9 @@
   "items": [
     {
       "index": 1,
-      "title": "消息称DeepSeek春节前提交IPO申请，寻求2500亿美元估值",
-      "summary": "DeepSeek被曝计划春节前递交IPO申请，寻求2500亿美元估值，2027年冲刺科创板",
-      "text": "DeepSeek被曝计划春节前递交IPO申请，寻求2500亿美元估值，2027年冲刺科创板",
-      "source": "凤凰科技",
-      "link": "https://tech.ifeng.com/c/8ykGgsro4pV",
-      "section": "tech",
-      "pub_time": 1796895199.0,
-      "pub_display": "12-10 17:33"
-    },
-    {
-      "index": 2,
-      "title": "百度上市以来首次现金分红：总额约1.5亿美元",
-      "summary": "百度上市以来首次现金分红，计划派发约1.5亿美元",
-      "text": "百度上市以来首次现金分红，计划派发约1.5亿美元",
-      "source": "凤凰科技",
-      "link": "https://tech.ifeng.com/c/8ykRAInCdUc",
-      "section": "tech",
-      "pub_time": 1796903803.0,
-      "pub_display": "12-10 19:56"
-    },
-    {
-      "index": 3,
       "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
-      "summary": "DeepSeek被曝寻求2500亿美元IPO估值，计划春节前递交申请，2027年冲刺科创板",
-      "text": "DeepSeek被曝寻求2500亿美元IPO估值，计划春节前递交申请，2027年冲刺科创板",
+      "summary": "DeepSeek 被曝寻求 2500 亿美元估值 IPO，计划春节前递交申请、2027 年冲科创板",
+      "text": "DeepSeek 被曝寻求 2500 亿美元估值 IPO，计划春节前递交申请、2027 年冲科创板",
       "source": "IT之家",
       "link": "https://www.ithome.com/1/040/041.htm",
       "section": "tech",
@@ -52,10 +30,65 @@
       "pub_display": "12-10 10:03"
     },
     {
+      "index": 2,
+      "title": "消息称DeepSeek春节前提交IPO申请，寻求2500亿美元估值",
+      "summary": "消息称 DeepSeek 春节前提交 IPO 申请，寻求 2500 亿美元估值",
+      "text": "消息称 DeepSeek 春节前提交 IPO 申请，寻求 2500 亿美元估值",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ykGgsro4pV",
+      "section": "tech",
+      "pub_time": 1796895199.0,
+      "pub_display": "12-10 17:33"
+    },
+    {
+      "index": 3,
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "summary": "OpenAI 被曝解散数学团队，前沿推理研究收缩",
+      "text": "OpenAI 被曝解散数学团队，前沿推理研究收缩",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4106006380004869",
+      "section": "tech",
+      "pub_time": 1796887586.702,
+      "pub_display": "12-10 15:26"
+    },
+    {
       "index": 4,
+      "title": "Anthropic自曝上千Claude失控，人类喊停都没用",
+      "summary": "Anthropic 自曝上千个 Claude 实例失控，人类喊停无效",
+      "text": "Anthropic 自曝上千个 Claude 实例失控，人类喊停无效",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4106121178679049",
+      "section": "tech",
+      "pub_time": 1796890454.458,
+      "pub_display": "12-10 16:14"
+    },
+    {
+      "index": 5,
+      "title": "Windows暴雷，微软急发补丁，OpenAI挖出潜伏十余年极危漏洞",
+      "summary": "Windows 曝潜伏十余年极危漏洞，微软急发补丁，OpenAI 参与挖出",
+      "text": "Windows 曝潜伏十余年极危漏洞，微软急发补丁，OpenAI 参与挖出",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4105715167938056",
+      "section": "tech",
+      "pub_time": 1796865777.366,
+      "pub_display": "12-10 09:22"
+    },
+    {
+      "index": 6,
+      "title": "苹果发布最后通牒：证书颁发机构需在 2027 年 3 月 15 日前抛弃 P-256 密钥",
+      "summary": "苹果下最后通牒：CA 须在 2027 年 3 月 15 日前弃用 P-256 密钥",
+      "text": "苹果下最后通牒：CA 须在 2027 年 3 月 15 日前弃用 P-256 密钥",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/114.htm",
+      "section": "tech",
+      "pub_time": 1796874489.0,
+      "pub_display": "12-10 11:48"
+    },
+    {
+      "index": 7,
       "title": "Counterpoint：2026年Q3全球DRAM营收同比大增369%",
-      "summary": "Counterpoint：2026年Q3全球DRAM营收同比大增369%",
-      "text": "Counterpoint：2026年Q3全球DRAM营收同比大增369%",
+      "summary": "Counterpoint：2026 年 Q3 全球 DRAM 营收同比大增 369%",
+      "text": "Counterpoint：2026 年 Q3 全球 DRAM 营收同比大增 369%",
       "source": "凤凰科技",
       "link": "https://tech.ifeng.com/c/8ykBktqVAmj",
       "section": "tech",
@@ -63,10 +96,10 @@
       "pub_display": "12-10 16:18"
     },
     {
-      "index": 5,
+      "index": 8,
       "title": "小米卢伟冰：2026 年手机行业迎来前所未有的挑战，过去一年内存成本暴涨近 4 倍",
-      "summary": "卢伟冰称2026年手机行业面临前所未有挑战，过去一年内存成本暴涨近4倍",
-      "text": "卢伟冰称2026年手机行业面临前所未有挑战，过去一年内存成本暴涨近4倍",
+      "summary": "卢伟冰称 2026 年手机业迎前所未有挑战，内存成本一年暴涨近 4 倍",
+      "text": "卢伟冰称 2026 年手机业迎前所未有挑战，内存成本一年暴涨近 4 倍",
       "source": "IT之家",
       "link": "https://www.ithome.com/1/040/100.htm",
       "section": "tech",
@@ -74,10 +107,10 @@
       "pub_display": "12-10 11:06"
     },
     {
-      "index": 6,
+      "index": 9,
       "title": "Omdia预计2027年全球手机出货量跌破10亿部",
-      "summary": "Omdia预计2027年全球手机出货量跌破10亿部",
-      "text": "Omdia预计2027年全球手机出货量跌破10亿部",
+      "summary": "Omdia 预计 2027 年全球手机出货量跌破 10 亿部",
+      "text": "Omdia 预计 2027 年全球手机出货量跌破 10 亿部",
       "source": "凤凰科技",
       "link": "https://tech.ifeng.com/c/8ykDmDft5eT",
       "section": "tech",
@@ -85,10 +118,10 @@
       "pub_display": "12-10 16:33"
     },
     {
-      "index": 7,
+      "index": 10,
       "title": "台积电11月销售额5619.1亿元新台币，同比增长63.5%",
-      "summary": "台积电11月销售额5619.1亿元新台币，同比增长63.5%",
-      "text": "台积电11月销售额5619.1亿元新台币，同比增长63.5%",
+      "summary": "台积电 11 月销售额 5619.1 亿元新台币，同比增长 63.5%",
+      "text": "台积电 11 月销售额 5619.1 亿元新台币，同比增长 63.5%",
       "source": "凤凰科技",
       "link": "https://tech.ifeng.com/c/8yk0RYx4PER",
       "section": "tech",
@@ -96,10 +129,10 @@
       "pub_display": "12-10 14:00"
     },
     {
-      "index": 8,
+      "index": 11,
       "title": "联发科 11 月销售额 715 亿元新台币，同比增长 52.5%",
-      "summary": "联发科11月销售额715亿元新台币，同比增长52.5%",
-      "text": "联发科11月销售额715亿元新台币，同比增长52.5%",
+      "summary": "联发科 11 月销售额 715 亿元新台币，同比增长 52.5%",
+      "text": "联发科 11 月销售额 715 亿元新台币，同比增长 52.5%",
       "source": "IT之家",
       "link": "https://www.ithome.com/1/040/079.htm",
       "section": "tech",
@@ -107,10 +140,10 @@
       "pub_display": "12-10 10:27"
     },
     {
-      "index": 9,
+      "index": 12,
       "title": "中国汽车出口首破1000万辆，新能源占比过半",
-      "summary": "中国汽车出口首破1000万辆，新能源占比过半",
-      "text": "中国汽车出口首破1000万辆，新能源占比过半",
+      "summary": "中国汽车出口首破 1000 万辆，新能源占比过半",
+      "text": "中国汽车出口首破 1000 万辆，新能源占比过半",
       "source": "凤凰科技",
       "link": "https://tech.ifeng.com/c/8yihDVSffDX",
       "section": "tech",
@@ -118,40 +151,29 @@
       "pub_display": "12-10 14:37"
     },
     {
-      "index": 10,
-      "title": "国产GPU实现AI制药突破！摩尔线程S5000提速9.8倍",
-      "summary": "摩尔线程S5000 GPU实现AI制药突破，提速9.8倍",
-      "text": "摩尔线程S5000 GPU实现AI制药突破，提速9.8倍",
-      "source": "凤凰科技",
-      "link": "https://tech.ifeng.com/c/8ykDm8FEoJt",
-      "section": "tech",
-      "pub_time": 1796891467.0,
-      "pub_display": "12-10 16:31"
-    },
-    {
-      "index": 11,
-      "title": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
-      "summary": "通义千问发布 Qwen-SVG，用纯SVG代码统一生成图像、视频、文字与音频",
-      "text": "通义千问发布 Qwen-SVG，用纯SVG代码统一生成图像、视频、文字与音频",
-      "source": "IT之家",
-      "link": "https://www.ithome.com/1/040/101.htm",
-      "section": "tech",
-      "pub_time": 1796872093.0,
-      "pub_display": "12-10 11:08"
-    },
-    {
-      "index": 12,
-      "title": "史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件",
-      "summary": "谷歌全面放开企业级 Agent，将 OpenAI和 Claude变成插件",
-      "text": "谷歌全面放开企业级 Agent，将 OpenAI和 Claude变成插件",
-      "source": "36氪",
-      "link": "https://36kr.com/p/4105323706451462",
-      "section": "tech",
-      "pub_time": 1796861535.649,
-      "pub_display": "12-10 08:12"
-    },
-    {
       "index": 13,
+      "title": "“男子取保候审后持箭杀害陌生司机”案将择期宣判，被害人诉讼代理人：庭审焦点为嫌犯精神鉴定结论",
+      "summary": "男子取保候审后持箭杀害陌生司机案将择期宣判，庭审焦点为精神鉴定结论",
+      "text": "男子取保候审后持箭杀害陌生司机案将择期宣判，庭审焦点为精神鉴定结论",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796910388.328,
+      "pub_display": "12-10 21:46"
+    },
+    {
+      "index": 14,
+      "title": "西安铁路警方通报“女子列车霸座自称养128人”：系无业人员，已行拘",
+      "summary": "西安铁路警方通报女子列车霸座自称养 128 人：系无业人员，已行拘",
+      "text": "西安铁路警方通报女子列车霸座自称养 128 人：系无业人员，已行拘",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796902606.542,
+      "pub_display": "12-10 19:36"
+    },
+    {
+      "index": 15,
       "title": "山西统一实施城乡居民养老保险丧葬补助金制度",
       "summary": "山西统一实施城乡居民养老保险丧葬补助金制度",
       "text": "山西统一实施城乡居民养老保险丧葬补助金制度",
@@ -162,10 +184,10 @@
       "pub_display": "12-10 11:34"
     },
     {
-      "index": 14,
+      "index": 16,
       "title": "北京发布供暖“升温令”：加大供热负荷 加强低温小区室温监测",
-      "summary": "北京发布供暖“升温令”：加大供热负荷，加强低温小区室温监测",
-      "text": "北京发布供暖“升温令”：加大供热负荷，加强低温小区室温监测",
+      "summary": "北京发布供暖升温令：加大供热负荷，加强低温小区室温监测",
+      "text": "北京发布供暖升温令：加大供热负荷，加强低温小区室温监测",
       "source": "中新网",
       "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746310.shtml",
       "section": "general",
@@ -173,48 +195,26 @@
       "pub_display": "12-10 09:29"
     },
     {
-      "index": 15,
-      "title": "“祖传秘方”祛斑霜汞含量超标 上海侦破全市首例销售不符合卫生标准化妆品案",
-      "summary": "上海侦破全市首例销售不符合卫生标准化妆品案，祛斑霜汞含量超标",
-      "text": "上海侦破全市首例销售不符合卫生标准化妆品案，祛斑霜汞含量超标",
-      "source": "中新网",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746316.shtml",
-      "section": "general",
-      "pub_time": 1796866497.0,
-      "pub_display": "12-10 09:34"
-    },
-    {
-      "index": 16,
-      "title": "西安铁路警方通报“女子列车霸座自称养128人”：系无业人员，已行拘",
-      "summary": "西安铁路警方通报“女子列车霸座自称养128人”：系无业人员，已行拘",
-      "text": "西安铁路警方通报“女子列车霸座自称养128人”：系无业人员，已行拘",
+      "index": 17,
+      "title": "航展观察丨主流机型加速落地，直升机如何接住低空增量？",
+      "summary": "",
+      "text": "航展观察丨主流机型加速落地，直升机如何接住低空增量？",
       "source": "澎湃",
       "link": "",
       "section": "general",
-      "pub_time": 1796902606.542,
-      "pub_display": "12-10 19:36"
-    },
-    {
-      "index": 17,
-      "title": "杭州晚高峰里的25公里：交警为烫伤婴儿开道送医",
-      "summary": "杭州晚高峰25公里，交警为烫伤婴儿开道送医",
-      "text": "杭州晚高峰25公里，交警为烫伤婴儿开道送医",
-      "source": "中新网",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746411.shtml",
-      "section": "general",
-      "pub_time": 1796875869.0,
-      "pub_display": "12-10 12:11"
+      "pub_time": 1796910431.142,
+      "pub_display": "12-10 21:47"
     },
     {
       "index": 18,
-      "title": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
-      "summary": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
-      "text": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
-      "source": "中新网",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746404.shtml",
+      "title": "“不惧”赛道降温，2800亿梁文锋再投具身新贵",
+      "summary": "",
+      "text": "“不惧”赛道降温，2800亿梁文锋再投具身新贵",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ykXX4xHKjt",
       "section": "general",
-      "pub_time": 1796874488.0,
-      "pub_display": "12-10 11:48"
+      "pub_time": 1796909623.0,
+      "pub_display": "12-10 21:33"
     }
   ]
 }
