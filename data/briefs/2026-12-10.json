@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "存储芯片连跌8周，博通AI收入暴涨245%",
+  "date": "2026-12-10",
+  "date_display": "2026年12月10日 星期四 农历冬月初二",
+  "weekday": "星期四",
+  "lunar": "农历冬月初二",
+  "overview": "本期主线是AI算力与存储的超级周期首次出现裂痕：DDR4连跌8周、手机存储合约价近两年首跌，而博通AI芯片收入暴涨245%、英伟达却因遭三部门调查推迟交表。一边是需求见顶信号，一边是格局重排，AI竞争正从堆算力转向拼系统与成本。",
+  "generated_at": "2026-12-10 11:49:36",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "英伟达补交 10-Q 季度报告，披露正接受美国 SEC、司法部与商务部调查",
+      "summary": "英伟达补交10-Q季报，披露正接受SEC、司法部与商务部三方调查，股价此前跌超9%",
+      "text": "英伟达补交10-Q季报，披露正接受SEC、司法部与商务部三方调查，股价此前跌超9%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/039/614.htm",
+      "section": "tech",
+      "pub_time": 1796837074.0,
+      "pub_display": "12-10 01:24"
+    },
+    {
+      "index": 2,
+      "title": "博通第四季度营收大增97%：AI芯片收入暴涨245%",
+      "summary": "博通第四季度营收大增97%，AI芯片收入暴涨245%，陈福阳称正快速抢占英伟达份额",
+      "text": "博通第四季度营收大增97%，AI芯片收入暴涨245%，陈福阳称正快速抢占英伟达份额",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yjf1rKYxV5",
+      "section": "tech",
+      "pub_time": 1796863855.0,
+      "pub_display": "12-10 08:50"
+    },
+    {
+      "index": 3,
+      "title": "彭博社：手机存储芯片合约价近两年首跌，AI 内存“超级周期”裂痕渐显",
+      "summary": "彭博社：手机存储芯片合约价近两年首跌，AI内存超级周期裂痕渐显",
+      "text": "彭博社：手机存储芯片合约价近两年首跌，AI内存超级周期裂痕渐显",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/039/668.htm",
+      "section": "tech",
+      "pub_time": 1796843407.0,
+      "pub_display": "12-10 03:10"
+    },
+    {
+      "index": 4,
+      "title": "暴涨一年多终于崩了！DDR4连跌8周跌幅达10.5%",
+      "summary": "DDR4内存连跌8周跌幅达10.5%，暴涨一年多的存储行情开始回调",
+      "text": "DDR4内存连跌8周跌幅达10.5%，暴涨一年多的存储行情开始回调",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ygm2zburs9",
+      "section": "tech",
+      "pub_time": 1796808057.0,
+      "pub_display": "12-09 17:20"
+    },
+    {
+      "index": 5,
+      "title": "英伟达信贷支持迟迟未落实，Nscale 暂停为 Anthropic 建设大型数据中心",
+      "summary": "英伟达信贷支持迟迟未落实，Nscale暂停为 Anthropic建设大型数据中心",
+      "text": "英伟达信贷支持迟迟未落实，Nscale暂停为 Anthropic建设大型数据中心",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/039/593.htm",
+      "section": "tech",
+      "pub_time": 1796832505.0,
+      "pub_display": "12-10 00:08"
+    },
+    {
+      "index": 6,
+      "title": "12个月，人类“烧掉”3130万亿Token",
+      "summary": "12个月，人类“烧掉”3130万亿 Token",
+      "text": "12个月，人类“烧掉”3130万亿 Token",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4104465125771016",
+      "section": "tech",
+      "pub_time": 1796789021.097,
+      "pub_display": "12-09 12:03"
+    },
+    {
+      "index": 7,
+      "title": "只差5个百分点，中国大模型杀进美国最赚钱的腹地，这次不是价格战",
+      "summary": "中国大模型调用份额距美国仅差5个百分点，杀进最赚钱腹地且不靠价格战",
+      "text": "中国大模型调用份额距美国仅差5个百分点，杀进最赚钱腹地且不靠价格战",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4104857795512064",
+      "section": "tech",
+      "pub_time": 1796818244.648,
+      "pub_display": "12-09 20:10"
+    },
+    {
+      "index": 8,
+      "title": "AI进入系统战：阿里合线，字节收权",
+      "summary": "阿里合线、字节收权，AI竞争从单点产品转向系统战与组织整合",
+      "text": "阿里合线、字节收权，AI竞争从单点产品转向系统战与组织整合",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4104919313422211",
+      "section": "tech",
+      "pub_time": 1796820602.923,
+      "pub_display": "12-09 20:50"
+    },
+    {
+      "index": 9,
+      "title": "史上首次，谷歌全面放开企业级Agent，把 OpenAI 和 Claude 变成插件",
+      "summary": "谷歌全面放开企业级 Agent，可直接调用 OpenAI与 Claude模型作为插件",
+      "text": "谷歌全面放开企业级 Agent，可直接调用 OpenAI与 Claude模型作为插件",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4105323706451462",
+      "section": "tech",
+      "pub_time": 1796861535.649,
+      "pub_display": "12-10 08:12"
+    },
+    {
+      "index": 10,
+      "title": "谷歌推出可定制“AI同事”minis：拥有独立邮箱，可持续开展工作",
+      "summary": "谷歌推出可定制AI同事 minis，拥有独立邮箱可持续开展工作",
+      "text": "谷歌推出可定制AI同事 minis，拥有独立邮箱可持续开展工作",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yjUzfSEvfF",
+      "section": "tech",
+      "pub_time": 1796856250.0,
+      "pub_display": "12-10 06:44"
+    },
+    {
+      "index": 11,
+      "title": "英伟达和OpenAI联手，想让你的AI也能“携号转网”",
+      "summary": "英伟达与 OpenAI联手推动AI智能体上下文互通，让AI也能携号转网",
+      "text": "英伟达与 OpenAI联手推动AI智能体上下文互通，让AI也能携号转网",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4104650146711044",
+      "section": "tech",
+      "pub_time": 1796803452.999,
+      "pub_display": "12-09 16:04"
+    },
+    {
+      "index": 12,
+      "title": "Anthropic 联手 OpenAI 编写 WAG 标准，为 AI 智能体配“专属工作证”",
+      "summary": "Anthropic联手 OpenAI编写WAG标准，为AI智能体配专属工作证",
+      "text": "Anthropic联手 OpenAI编写WAG标准，为AI智能体配专属工作证",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/039/665.htm",
+      "section": "tech",
+      "pub_time": 1796842411.0,
+      "pub_display": "12-10 02:53"
+    },
+    {
+      "index": 13,
+      "title": "崇太长江隧道贯通：高铁过江不减速，未来约两分钟即可下穿长江",
+      "summary": "崇太长江隧道贯通，世界最大直径高铁盾构机领航号完成掘进，高铁过江不减速",
+      "text": "崇太长江隧道贯通，世界最大直径高铁盾构机领航号完成掘进，高铁过江不减速",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/039/622.htm",
+      "section": "general",
+      "pub_time": 1796838587.0,
+      "pub_display": "12-10 01:49"
+    },
+    {
+      "index": 14,
+      "title": "网络攻击致美国 17 州失业救济系统瘫痪，引发死者申领救济金乱象",
+      "summary": "网络攻击致美国17州失业救济系统瘫痪，7州门户下线并出现死者申领乱象",
+      "text": "网络攻击致美国17州失业救济系统瘫痪，7州门户下线并出现死者申领乱象",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/039/659.htm",
+      "section": "general",
+      "pub_time": 1796841001.0,
+      "pub_display": "12-10 02:30"
+    },
+    {
+      "index": 15,
+      "title": "中央气象台：广东福建等地有较强降雨 12日起中东部将有低温雨雪冰冻天气",
+      "summary": "中央气象台：广东福建等地有较强降雨，12日起中东部将有低温雨雪冰冻天气",
+      "text": "中央气象台：广东福建等地有较强降雨，12日起中东部将有低温雨雪冰冻天气",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-10/10745904.shtml",
+      "section": "general",
+      "pub_time": 1796834600.0,
+      "pub_display": "12-10 00:43"
+    },
+    {
+      "index": 16,
+      "title": "内蒙古东北部迎今冬首轮强极寒天气 最低气温达零下42.9℃",
+      "summary": "内蒙古东北部迎今冬首轮强极寒，最低气温达零下42.9℃",
+      "text": "内蒙古东北部迎今冬首轮强极寒，最低气温达零下42.9℃",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745797.shtml",
+      "section": "general",
+      "pub_time": 1796793977.0,
+      "pub_display": "12-09 13:26"
+    },
+    {
+      "index": 17,
+      "title": "1至11月全国职工医保个人账户省内家庭共济574.78亿元",
+      "summary": "1至11月全国职工医保个人账户省内家庭共济574.78亿元",
+      "text": "1至11月全国职工医保个人账户省内家庭共济574.78亿元",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796868096.106,
+      "pub_display": "12-10 10:01"
+    },
+    {
+      "index": 18,
+      "title": "广东医保个人账户支付设白名单，智能穿戴设备列入不予支付范围",
+      "summary": "广东医保个人账户支付设白名单，智能穿戴设备列入不予支付范围",
+      "text": "广东医保个人账户支付设白名单，智能穿戴设备列入不予支付范围",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/039/676.htm",
+      "section": "general",
+      "pub_time": 1796844230.0,
+      "pub_display": "12-10 03:23"
+    }
+  ]
+}
