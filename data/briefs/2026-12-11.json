@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "AI扩张撞上债务墙，英伟达回吐万亿市值",
+  "date": "2026-12-11",
+  "date_display": "2026年12月11日 星期五 农历冬月初三",
+  "weekday": "星期五",
+  "lunar": "农历冬月初三",
+  "overview": "本期主线是AI扩张第一次撞上成本与安全的硬墙：英伟达市值回吐近1万亿美元、马斯克称AI数据中心债务危机已至，Anthropic则因模型能自主完成研发而推迟下一代训练。与此同时，中国在7nm芯片检测、氧化镓6英寸流片与6G核心网架构上连下三城。",
+  "generated_at": "2026-12-11 14:17:15",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "IT之家",
+    "Solidot",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "Anthropic上调AI风险评估：模型已能自主完成部分研发工作，下一代模型推迟训练",
+      "summary": "Anthropic上调AI风险评估：模型已能自主完成部分研发工作，下一代模型推迟训练",
+      "text": "Anthropic上调AI风险评估：模型已能自主完成部分研发工作，下一代模型推迟训练",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ylUqtVYgH0",
+      "section": "tech",
+      "pub_time": 1796960278.0,
+      "pub_display": "12-11 11:37"
+    },
+    {
+      "index": 2,
+      "title": "黄仁勋承认安全问题判断失误，将强化全链路AI芯片追踪",
+      "summary": "黄仁勋承认安全问题判断失误，将强化全链路AI芯片追踪",
+      "text": "黄仁勋承认安全问题判断失误，将强化全链路AI芯片追踪",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yihDVSffDx",
+      "section": "tech",
+      "pub_time": 1796949653.0,
+      "pub_display": "12-11 08:40"
+    },
+    {
+      "index": 3,
+      "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
+      "summary": "英伟达AI商业模式大调整，从卖芯片转向保留系统所有权收租金",
+      "text": "英伟达AI商业模式大调整，从卖芯片转向保留系统所有权收租金",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/421.htm",
+      "section": "tech",
+      "pub_time": 1796939420.0,
+      "pub_display": "12-11 05:50"
+    },
+    {
+      "index": 4,
+      "title": "英国云服务商项目融资受阻，马斯克称AI数据中心债务危机“已经来了”",
+      "summary": "英国云服务商项目融资受阻，马斯克称AI数据中心债务危机已经来了",
+      "text": "英国云服务商项目融资受阻，马斯克称AI数据中心债务危机已经来了",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1796958260.31,
+      "pub_display": "12-11 11:04"
+    },
+    {
+      "index": 5,
+      "title": "英伟达股价承压：黄仁勋回归行情落幕，近 1 万亿美元市值涨幅已回吐",
+      "summary": "英伟达股价承压，近1万亿美元市值涨幅已回吐",
+      "text": "英伟达股价承压，近1万亿美元市值涨幅已回吐",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/418.htm",
+      "section": "tech",
+      "pub_time": 1796938609.0,
+      "pub_display": "12-11 05:36"
+    },
+    {
+      "index": 6,
+      "title": "ASML就MATCH法案警告美国：或加速中国国产替代",
+      "summary": "ASML就MATCH法案警告美国：限制或加速中国国产替代",
+      "text": "ASML就MATCH法案警告美国：限制或加速中国国产替代",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ylTwZf2uX2",
+      "section": "tech",
+      "pub_time": 1796956991.0,
+      "pub_display": "12-11 10:43"
+    },
+    {
+      "index": 7,
+      "title": "中国突破7nm及以下芯片检测技术，无需拆解看清内部结构",
+      "summary": "中国突破7nm及以下芯片检测技术，无需拆解看清内部结构",
+      "text": "中国突破7nm及以下芯片检测技术，无需拆解看清内部结构",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yldnbwHhMh",
+      "section": "tech",
+      "pub_time": 1796962081.0,
+      "pub_display": "12-11 12:08"
+    },
+    {
+      "index": 8,
+      "title": "全球首次：镓仁半导体联合华润微走通氧化镓 6 英寸量产线流片",
+      "summary": "镓仁半导体联合华润微走通氧化镓6英寸量产线流片，为全球首次",
+      "text": "镓仁半导体联合华润微走通氧化镓6英寸量产线流片，为全球首次",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/279.htm",
+      "section": "tech",
+      "pub_time": 1796926698.0,
+      "pub_display": "12-11 02:18"
+    },
+    {
+      "index": 9,
+      "title": "6G 标准最新进展：中国主导的核心网新架构获国际认可",
+      "summary": "6G标准最新进展：中国主导的核心网新架构获国际认可",
+      "text": "6G标准最新进展：中国主导的核心网新架构获国际认可",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/336.htm",
+      "section": "tech",
+      "pub_time": 1796929137.0,
+      "pub_display": "12-11 02:58"
+    },
+    {
+      "index": 10,
+      "title": "我国成功发射高分七号 02 星，将与高分七号卫星实现双星组网观测",
+      "summary": "我国成功发射高分七号02星，将与高分七号实现双星组网观测",
+      "text": "我国成功发射高分七号02星，将与高分七号实现双星组网观测",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/357.htm",
+      "section": "tech",
+      "pub_time": 1796931429.0,
+      "pub_display": "12-11 03:37"
+    },
+    {
+      "index": 11,
+      "title": "快舟航天：全国首个大尺寸碳陶喷管真空型液氧甲烷发动机顺利完成长程试车考核",
+      "summary": "快舟航天：全国首个大尺寸碳陶喷管真空型液氧甲烷发动机顺利完成长程试车考核",
+      "text": "快舟航天：全国首个大尺寸碳陶喷管真空型液氧甲烷发动机顺利完成长程试车考核",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/422.htm",
+      "section": "tech",
+      "pub_time": 1796939671.0,
+      "pub_display": "12-11 05:54"
+    },
+    {
+      "index": 12,
+      "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+      "summary": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+      "text": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86130",
+      "section": "tech",
+      "pub_time": 1796855376.0,
+      "pub_display": "12-10 06:29"
+    },
+    {
+      "index": 13,
+      "title": "宁波一厂房火灾已致3死33伤，相关企业涉事人员被控制",
+      "summary": "宁波一厂房火灾已致3死33伤，相关企业涉事人员被控制",
+      "text": "宁波一厂房火灾已致3死33伤，相关企业涉事人员被控制",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796964074.88,
+      "pub_display": "12-11 12:41"
+    },
+    {
+      "index": 14,
+      "title": "中央气象台：12日起中东部将有低温雨雪冰冻天气",
+      "summary": "中央气象台：12日起中东部将有低温雨雪冰冻天气",
+      "text": "中央气象台：12日起中东部将有低温雨雪冰冻天气",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746638.shtml",
+      "section": "general",
+      "pub_time": 1796920788.0,
+      "pub_display": "12-11 00:39"
+    },
+    {
+      "index": 15,
+      "title": "西藏阿里地区改则县发生3.9级地震 震源深度10千米",
+      "summary": "西藏阿里地区改则县发生3.9级地震，震源深度10千米",
+      "text": "西藏阿里地区改则县发生3.9级地震，震源深度10千米",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746612.shtml",
+      "section": "general",
+      "pub_time": 1796910959.0,
+      "pub_display": "12-10 21:55"
+    },
+    {
+      "index": 16,
+      "title": "长江湖北段新添双层过江通道 鄂州长江大桥通车运营",
+      "summary": "长江湖北段新添双层过江通道，鄂州长江大桥通车运营",
+      "text": "长江湖北段新添双层过江通道，鄂州长江大桥通车运营",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746657.shtml",
+      "section": "general",
+      "pub_time": 1796923300.0,
+      "pub_display": "12-11 01:21"
+    },
+    {
+      "index": 17,
+      "title": "澎湃回声｜甘肃一镇政府被指拖欠44万余元米面款，澎湃报道四小时后已全部偿还",
+      "summary": "甘肃一镇政府被指拖欠44万余元米面款，澎湃报道四小时后已全部偿还",
+      "text": "甘肃一镇政府被指拖欠44万余元米面款，澎湃报道四小时后已全部偿还",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796910882.35,
+      "pub_display": "12-10 21:54"
+    },
+    {
+      "index": 18,
+      "title": "超60万报名人次竞争国网2万个岗位：一门把“考进国网”标价的机构生意",
+      "summary": "超60万报名人次竞争国网2万个岗位，考进国网被机构标价",
+      "text": "超60万报名人次竞争国网2万个岗位，考进国网被机构标价",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1796910821.552,
+      "pub_display": "12-10 21:53"
+    }
+  ]
+}
