@@ -1,0 +1,221 @@
+{
+  "series": "科技资讯",
+  "headline": "OpenAI发布GPT-6.3，OpenAI跑分表首次标注AI单任务",
+  "date": "2026-12-12",
+  "date_display": "2026年12月12日 星期六 农历冬月初四",
+  "weekday": "星期六",
+  "lunar": "农历冬月初四",
+  "overview": "本期主线是AI竞争从拼能力转向拼成本与可信度：OpenAI发布GPT-6.3 Astra并首次在跑分表标注单任务成本，华为昇腾发货破百万、营收有望首破万亿。另一面是安全代价集中暴露——三星云办公系统与美网络司令部内网先后被攻破。",
+  "generated_at": "2026-12-12 14:15:17",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃",
+    "雷峰网"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "OpenAI发布GPT-6.3 Astra！首次原生理解音视频",
+      "summary": "OpenAI发布GPT-6.3 Astra！首次原生理解音视频",
+      "text": "OpenAI发布GPT-6.3 Astra！首次原生理解音视频",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ymrnD9tIjG",
+      "section": "tech",
+      "pub_time": 1797030193.0,
+      "pub_display": "12-12 07:03"
+    },
+    {
+      "index": 2,
+      "title": "OpenAI 开始算“性价比”：GPT-6.3 Astra 跑分表首次标注 AI 单任务成本",
+      "summary": "OpenAI跑分表首次标注AI单任务成本，GPT-6.3 Astra把性价比摆上台面",
+      "text": "OpenAI跑分表首次标注AI单任务成本，GPT-6.3 Astra把性价比摆上台面",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/832.htm",
+      "section": "tech",
+      "pub_time": 1797013280.0,
+      "pub_display": "12-12 02:21"
+    },
+    {
+      "index": 3,
+      "title": "历史最高值！华为今年营收有望首破万亿元，徐直军称昇腾发货已超百万",
+      "summary": "华为今年营收有望首破万亿元，徐直军称昇腾发货量已超百万",
+      "text": "华为今年营收有望首破万亿元，徐直军称昇腾发货量已超百万",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/831.htm",
+      "section": "tech",
+      "pub_time": 1797013191.0,
+      "pub_display": "12-12 02:19"
+    },
+    {
+      "index": 4,
+      "title": "马来西亚拒配合美国卡中国脖子：英伟达先进芯片想卖谁卖谁",
+      "summary": "马来西亚拒配合美国芯片管制，称英伟达先进芯片卖给谁由自己决定",
+      "text": "马来西亚拒配合美国芯片管制，称英伟达先进芯片卖给谁由自己决定",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ynFAaOtyen",
+      "section": "tech",
+      "pub_time": 1797044261.0,
+      "pub_display": "12-12 10:57"
+    },
+    {
+      "index": 5,
+      "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
+      "summary": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
+      "text": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或达1.67万亿元；百度集团将分红1.5亿美元丨雷峰早报",
+      "source": "雷峰网",
+      "link": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
+      "section": "tech",
+      "pub_time": 1796922900.0,
+      "pub_display": "12-11 01:15"
+    },
+    {
+      "index": 6,
+      "title": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场",
+      "summary": "一份联合声明砸掉2000亿美元市值，量子计算开始搅动资本市场",
+      "text": "一份联合声明砸掉2000亿美元市值，量子计算开始搅动资本市场",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yn9kdgduiI",
+      "section": "tech",
+      "pub_time": 1797045120.0,
+      "pub_display": "12-12 11:12"
+    },
+    {
+      "index": 7,
+      "title": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
+      "summary": "复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁，抗量子迁移提速",
+      "text": "复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁，抗量子迁移提速",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4107719853491970",
+      "section": "tech",
+      "pub_time": 1796992174.618,
+      "pub_display": "12-11 20:29"
+    },
+    {
+      "index": 8,
+      "title": "全球芯片涨价潮再起，AI正在改写半导体价格体系",
+      "summary": "全球芯片涨价潮再起，AI需求正在改写半导体价格体系",
+      "text": "全球芯片涨价潮再起，AI需求正在改写半导体价格体系",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4107580832519812",
+      "section": "tech",
+      "pub_time": 1796984424.094,
+      "pub_display": "12-11 18:20"
+    },
+    {
+      "index": 9,
+      "title": "三星云办公系统被“跳板”攻击，数千份内部 Office 文件疑遭泄露",
+      "summary": "三星云办公系统遭跳板攻击，数千份内部 Office文件疑遭泄露",
+      "text": "三星云办公系统遭跳板攻击，数千份内部 Office文件疑遭泄露",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/823.htm",
+      "section": "tech",
+      "pub_time": 1797010728.0,
+      "pub_display": "12-12 01:38"
+    },
+    {
+      "index": 10,
+      "title": "美网络司令部内网遭入侵，五角大楼下令隔离软件开发系统",
+      "summary": "美网络司令部内网遭入侵，五角大楼下令隔离软件开发系统",
+      "text": "美网络司令部内网遭入侵，五角大楼下令隔离软件开发系统",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ymDjDPUK8o",
+      "section": "tech",
+      "pub_time": 1796995725.0,
+      "pub_display": "12-11 21:28"
+    },
+    {
+      "index": 11,
+      "title": "欧洲三家航司遭网络攻击，瑞安航空、威兹航空、Jet2 超 57.5 万名乘客个人资料被盗",
+      "summary": "瑞安、威兹、Jet2三家欧洲航司遭网络攻击，超57.5万名乘客资料被盗",
+      "text": "瑞安、威兹、Jet2三家欧洲航司遭网络攻击，超57.5万名乘客资料被盗",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/829.htm",
+      "section": "tech",
+      "pub_time": 1797012675.0,
+      "pub_display": "12-12 02:11"
+    },
+    {
+      "index": 12,
+      "title": "宇树开源RobotSkills技能库：一句话让机器人学会绘画、下棋",
+      "summary": "宇树开源 RobotSkills技能库，一句话让机器人学会绘画、下棋",
+      "text": "宇树开源 RobotSkills技能库，一句话让机器人学会绘画、下棋",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ym9ye0eWv6",
+      "section": "tech",
+      "pub_time": 1796994228.0,
+      "pub_display": "12-11 21:03"
+    },
+    {
+      "index": 13,
+      "title": "国家医保局：截至11月底，共追回医保基金312亿元",
+      "summary": "国家医保局：截至11月底全国共追回医保基金312亿元",
+      "text": "国家医保局：截至11月底全国共追回医保基金312亿元",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797039331.505,
+      "pub_display": "12-12 09:35"
+    },
+    {
+      "index": 14,
+      "title": "国家医保局：职工医保个账有望买商保产品",
+      "summary": "国家医保局：职工医保个人账户有望用于购买商业保险产品",
+      "text": "国家医保局：职工医保个人账户有望用于购买商业保险产品",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797039471.633,
+      "pub_display": "12-12 09:37"
+    },
+    {
+      "index": 15,
+      "title": "山西公布民生领域价格违法典型案例：运城一医院重复、超标收费超400万元",
+      "summary": "山西公布民生价格违法典型案例，运城一医院重复超标收费超400万元",
+      "text": "山西公布民生价格违法典型案例，运城一医院重复超标收费超400万元",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797050545.137,
+      "pub_display": "12-12 12:42"
+    },
+    {
+      "index": 16,
+      "title": "哈尔滨通报宰销濒死猪肉事件：相关责任人已被控制",
+      "summary": "哈尔滨通报宰销濒死猪肉事件，相关责任人已被控制",
+      "text": "哈尔滨通报宰销濒死猪肉事件，相关责任人已被控制",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797050526.452,
+      "pub_display": "12-12 12:42"
+    },
+    {
+      "index": 17,
+      "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
+      "summary": "中国气象局启动暴雪、低温、冰冻重大气象灾害Ⅲ级应急响应",
+      "text": "中国气象局启动暴雪、低温、冰冻重大气象灾害Ⅲ级应急响应",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747339.shtml",
+      "section": "general",
+      "pub_time": 1797018575.0,
+      "pub_display": "12-12 03:49"
+    },
+    {
+      "index": 18,
+      "title": "广珠（澳）高铁鹤洲至横琴段正式开工，加速澳门接入全国高铁网络",
+      "summary": "广珠（澳）高铁鹤洲至横琴段开工，加速澳门接入全国高铁网络",
+      "text": "广珠（澳）高铁鹤洲至横琴段开工，加速澳门接入全国高铁网络",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/040/893.htm",
+      "section": "general",
+      "pub_time": 1797023188.0,
+      "pub_display": "12-12 05:06"
+    }
+  ]
+}
