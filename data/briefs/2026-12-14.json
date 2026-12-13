@@ -1,0 +1,219 @@
+{
+  "series": "科技资讯",
+  "headline": "MiniMax宣布M Plan订阅上，中国信通院",
+  "date": "2026-12-14",
+  "date_display": "2026年12月14日 星期一 农历冬月初六",
+  "weekday": "星期一",
+  "lunar": "农历冬月初六",
+  "overview": "本期主线是 AI 算力扩张撞上成本与需求天花板：MiniMax 订阅接入 DeepSeek Flash 可省 72-77% 推理成本，而 11 月国内手机出货量同比跌 30.7%、日本相机在华出货近腰斩。一边是存储芯片需求被看强、三星 3000 亿韩元洽投 Rebellions，一边是消费电子出货收缩，冷暖同框。",
+  "generated_at": "2026-12-14 00:29:59",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+      "summary": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+      "text": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/188.htm",
+      "section": "tech",
+      "pub_time": 1797122053.0,
+      "pub_display": "12-13 08:34"
+    },
+    {
+      "index": 2,
+      "title": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%",
+      "summary": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%",
+      "text": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/187.htm",
+      "section": "tech",
+      "pub_time": 1797120972.0,
+      "pub_display": "12-13 08:16"
+    },
+    {
+      "index": 3,
+      "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+      "summary": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+      "text": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/182.htm",
+      "section": "tech",
+      "pub_time": 1797119812.0,
+      "pub_display": "12-13 07:56"
+    },
+    {
+      "index": 4,
+      "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+      "summary": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，合作或扩展至股权层面",
+      "text": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，合作或扩展至股权层面",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/175.htm",
+      "section": "tech",
+      "pub_time": 1797118302.0,
+      "pub_display": "12-13 07:31"
+    },
+    {
+      "index": 5,
+      "title": "国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量",
+      "summary": "国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量",
+      "text": "国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/211.htm",
+      "section": "tech",
+      "pub_time": 1797125670.0,
+      "pub_display": "12-13 09:34"
+    },
+    {
+      "index": 6,
+      "title": "NASA 发布罗曼望远镜银河中心全景：100 亿像素收录超 3 亿颗恒星",
+      "summary": "NASA 发布罗曼望远镜银河中心全景：100 亿像素收录超 3 亿颗恒星",
+      "text": "NASA 发布罗曼望远镜银河中心全景：100 亿像素收录超 3 亿颗恒星",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/237.htm",
+      "section": "tech",
+      "pub_time": 1797135548.0,
+      "pub_display": "12-13 12:19"
+    },
+    {
+      "index": 7,
+      "title": "中广核浙江三澳核电项目2号机组首次并网发电",
+      "summary": "中广核浙江三澳核电项目2号机组首次并网发电",
+      "text": "中广核浙江三澳核电项目2号机组首次并网发电",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747929.shtml",
+      "section": "tech",
+      "pub_time": 1797133072.0,
+      "pub_display": "12-13 11:37"
+    },
+    {
+      "index": 8,
+      "title": "我国牵头制定煤层气可采性评价国际标准发布，填补全球空白",
+      "summary": "我国牵头制定煤层气可采性评价国际标准发布，填补全球空白",
+      "text": "我国牵头制定煤层气可采性评价国际标准发布，填补全球空白",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/252.htm",
+      "section": "tech",
+      "pub_time": 1797143311.0,
+      "pub_display": "12-13 14:28"
+    },
+    {
+      "index": 9,
+      "title": "可用于睡眠呼吸暂停预筛查，中国科学院开发出柔性呼吸监测平台",
+      "summary": "中国科学院开发出柔性呼吸监测平台，可用于睡眠呼吸暂停预筛查",
+      "text": "中国科学院开发出柔性呼吸监测平台，可用于睡眠呼吸暂停预筛查",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/247.htm",
+      "section": "tech",
+      "pub_time": 1797139059.0,
+      "pub_display": "12-13 13:17"
+    },
+    {
+      "index": 10,
+      "title": "国产自研大型水陆两栖飞机：AG600“鲲龙”开展 -30℃ 发动机结冰试验",
+      "summary": "国产自研大型水陆两栖飞机 AG600“鲲龙”开展 -30℃ 发动机结冰试验",
+      "text": "国产自研大型水陆两栖飞机 AG600“鲲龙”开展 -30℃ 发动机结冰试验",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/181.htm",
+      "section": "tech",
+      "pub_time": 1797119588.0,
+      "pub_display": "12-13 07:53"
+    },
+    {
+      "index": 11,
+      "title": "出货量近乎腰斩，日本相机在中国市场 10 月同比暴跌 49%",
+      "summary": "日本相机在中国市场 10 月出货量同比暴跌 49%，近乎腰斩",
+      "text": "日本相机在中国市场 10 月出货量同比暴跌 49%，近乎腰斩",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/243.htm",
+      "section": "tech",
+      "pub_time": 1797137621.0,
+      "pub_display": "12-13 12:53"
+    },
+    {
+      "index": 12,
+      "title": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
+      "summary": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
+      "text": "追觅扫地机器人前三季度出货量、销售额均位居欧洲第一",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yopy6WUzj5",
+      "section": "tech",
+      "pub_time": 1797132909.0,
+      "pub_display": "12-13 11:35"
+    },
+    {
+      "index": 13,
+      "title": "多部门会商：本轮雨雪冰冻天气影响范围广、持续时间长，具有一定极端性",
+      "summary": "多部门会商：本轮雨雪冰冻天气影响范围广、持续时间长，具有一定极端性",
+      "text": "多部门会商：本轮雨雪冰冻天气影响范围广、持续时间长，具有一定极端性",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797163159.608,
+      "pub_display": "12-13 19:59"
+    },
+    {
+      "index": 14,
+      "title": "湖北降雪范围扩大强度增强 多家景区暂停开放",
+      "summary": "湖北降雪范围扩大强度增强，多家景区暂停开放",
+      "text": "湖北降雪范围扩大强度增强，多家景区暂停开放",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747893.shtml",
+      "section": "general",
+      "pub_time": 1797126775.0,
+      "pub_display": "12-13 09:52"
+    },
+    {
+      "index": 15,
+      "title": "湖北武汉：应对低温雨雪冰冻 学校实行弹性上下学必要时可停课",
+      "summary": "湖北武汉应对低温雨雪冰冻，学校实行弹性上下学必要时可停课",
+      "text": "湖北武汉应对低温雨雪冰冻，学校实行弹性上下学必要时可停课",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747875.shtml",
+      "section": "general",
+      "pub_time": 1797124731.0,
+      "pub_display": "12-13 09:18"
+    },
+    {
+      "index": 16,
+      "title": "河南将连迎三轮雨雪天气 1.36万名应急力量严阵以待除雪保通",
+      "summary": "河南将连迎三轮雨雪天气，1.36 万名应急力量严阵以待除雪保通",
+      "text": "河南将连迎三轮雨雪天气，1.36 万名应急力量严阵以待除雪保通",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747834.shtml",
+      "section": "general",
+      "pub_time": 1797119848.0,
+      "pub_display": "12-13 07:57"
+    },
+    {
+      "index": 17,
+      "title": "违规销售成瘾性处方药，苏州市同里镇涉事药店被立案调查",
+      "summary": "苏州同里镇涉事药店违规销售成瘾性处方药，已被立案调查",
+      "text": "苏州同里镇涉事药店违规销售成瘾性处方药，已被立案调查",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797175758.325,
+      "pub_display": "12-13 23:29"
+    },
+    {
+      "index": 18,
+      "title": "顺风车司机猥亵女乘客被行拘6日，平台已永久封禁其实名关联账号",
+      "summary": "顺风车司机猥亵女乘客被行拘 6 日，平台已永久封禁其实名关联账号",
+      "text": "顺风车司机猥亵女乘客被行拘 6 日，平台已永久封禁其实名关联账号",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797132806.458,
+      "pub_display": "12-13 11:33"
+    }
+  ]
+}
