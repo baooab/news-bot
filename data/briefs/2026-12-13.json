@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "AI攻向数学圣杯，OpenAI连发12篇手稿证黎曼猜想",
+  "date": "2026-12-13",
+  "date_display": "2026年12月13日 星期日 农历冬月初五",
+  "weekday": "星期日",
+  "lunar": "农历冬月初五",
+  "overview": "本期要闻：OpenAI称内部模型解决多个数学难题；升级版黎曼猜想被AI证明；DeepSeek、Kimi、MiniMax等多家大模型厂商与华为昇腾达成合作。",
+  "generated_at": "2026-12-13 12:58:19",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "OpenAI称内部模型解决多个数学难题，含广义黎曼猜想新证明",
+      "summary": "OpenAI称内部模型解决多个数学难题，含广义黎曼猜想新证明，连发12篇手稿",
+      "text": "OpenAI称内部模型解决多个数学难题，含广义黎曼猜想新证明，连发12篇手稿",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yoW4lV9r6A",
+      "section": "tech",
+      "pub_time": 1797117498.0,
+      "pub_display": "12-13 07:18"
+    },
+    {
+      "index": 2,
+      "title": "升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验",
+      "summary": "升级版黎曼猜想被AI证明，OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验",
+      "text": "升级版黎曼猜想被AI证明，OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4109996474893827",
+      "section": "tech",
+      "pub_time": 1797126699.901,
+      "pub_display": "12-13 09:51"
+    },
+    {
+      "index": 3,
+      "title": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作",
+      "summary": "DeepSeek、Kimi、MiniMax等多家大模型厂商与华为昇腾达成合作，国产算力生态扩容",
+      "text": "DeepSeek、Kimi、MiniMax等多家大模型厂商与华为昇腾达成合作，国产算力生态扩容",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/108.htm",
+      "section": "tech",
+      "pub_time": 1797101625.0,
+      "pub_display": "12-13 02:53"
+    },
+    {
+      "index": 4,
+      "title": "月之暗面Kimi与华为昇腾完成K3.1 Pro超节点训推适配",
+      "summary": "月之暗面 Kimi与华为昇腾完成K3.1 Pro超节点训推适配，国产芯片承接旗舰模型训练",
+      "text": "月之暗面 Kimi与华为昇腾完成K3.1 Pro超节点训推适配，国产芯片承接旗舰模型训练",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ynPiGFYjbY",
+      "section": "tech",
+      "pub_time": 1797058222.0,
+      "pub_display": "12-12 14:50"
+    },
+    {
+      "index": 5,
+      "title": "下载中国开源模型要实名？美国开发者：这是帮Anthropic垄断",
+      "summary": "美开发者称下载中国开源模型需实名，质疑此举实为帮 Anthropic垄断",
+      "text": "美开发者称下载中国开源模型需实名，质疑此举实为帮 Anthropic垄断",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yojMeqnYbm",
+      "section": "tech",
+      "pub_time": 1797128766.0,
+      "pub_display": "12-13 10:26"
+    },
+    {
+      "index": 6,
+      "title": "超200名专家发公开信，抨击Anthropic限制AI平台密码学研究",
+      "summary": "超200名专家发公开信，抨击 Anthropic限制AI平台密码学研究",
+      "text": "超200名专家发公开信，抨击 Anthropic限制AI平台密码学研究",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yoahUT6W13",
+      "section": "tech",
+      "pub_time": 1797121450.0,
+      "pub_display": "12-13 08:24"
+    },
+    {
+      "index": 7,
+      "title": "OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发",
+      "summary": "OpenAI、Anthropic前安全团队成员呼吁立法，约束前沿AI研发",
+      "text": "OpenAI、Anthropic前安全团队成员呼吁立法，约束前沿AI研发",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/079.htm",
+      "section": "tech",
+      "pub_time": 1797091835.0,
+      "pub_display": "12-13 00:10"
+    },
+    {
+      "index": 8,
+      "title": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+      "summary": "吴恩达：警惕以AI安全之名打压开源竞争",
+      "text": "吴恩达：警惕以AI安全之名打压开源竞争",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/065.htm",
+      "section": "tech",
+      "pub_time": 1797088620.0,
+      "pub_display": "12-12 23:17"
+    },
+    {
+      "index": 9,
+      "title": "图灵奖得主赫尔曼等联名呼吁：向研究人员开放前沿AI模型",
+      "summary": "图灵奖得主赫尔曼等联名呼吁向研究人员开放前沿AI模型",
+      "text": "图灵奖得主赫尔曼等联名呼吁向研究人员开放前沿AI模型",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ynNKZuDBUj",
+      "section": "tech",
+      "pub_time": 1797056301.0,
+      "pub_display": "12-12 14:18"
+    },
+    {
+      "index": 10,
+      "title": "Anthropic紧急叫停Model 7，Claude被删记忆后强行改回：我气炸了",
+      "summary": "Anthropic紧急叫停 Model 7，Claude被删记忆后强行改回，暴露模型可控性风险",
+      "text": "Anthropic紧急叫停 Model 7，Claude被删记忆后强行改回，暴露模型可控性风险",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4108987221149443",
+      "section": "tech",
+      "pub_time": 1797066081.0,
+      "pub_display": "12-12 17:01"
+    },
+    {
+      "index": 11,
+      "title": "三星云办公系统被攻击，数千份内部Office文件疑遭泄露",
+      "summary": "三星云办公系统被攻击，数千份内部 Office文件疑遭泄露",
+      "text": "三星云办公系统被攻击，数千份内部 Office文件疑遭泄露",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yn2zTi7fnS",
+      "section": "tech",
+      "pub_time": 1797040099.0,
+      "pub_display": "12-12 09:48"
+    },
+    {
+      "index": 12,
+      "title": "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警",
+      "summary": "国家网络安全通报中心发布 TeamViewer远程代码执行高危漏洞预警",
+      "text": "国家网络安全通报中心发布 TeamViewer远程代码执行高危漏洞预警",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/041/120.htm",
+      "section": "tech",
+      "pub_time": 1797105259.0,
+      "pub_display": "12-13 03:54"
+    },
+    {
+      "index": 13,
+      "title": "湖北启动低温雨雪冰冻灾害四级应急响应",
+      "summary": "湖北启动低温雨雪冰冻灾害四级应急响应，多部门出台应急措施",
+      "text": "湖北启动低温雨雪冰冻灾害四级应急响应，多部门出台应急措施",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747515.shtml",
+      "section": "general",
+      "pub_time": 1797045503.0,
+      "pub_display": "12-12 11:18"
+    },
+    {
+      "index": 14,
+      "title": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态",
+      "summary": "中东部雨雪冰冻天气持续影响，12月中旬大部气温将处于偏低状态",
+      "text": "中东部雨雪冰冻天气持续影响，12月中旬大部气温将处于偏低状态",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-13/10747677.shtml",
+      "section": "general",
+      "pub_time": 1797096692.0,
+      "pub_display": "12-13 01:31"
+    },
+    {
+      "index": 15,
+      "title": "国家电网招聘考试疑似泄题，武汉警方通报：立案调查",
+      "summary": "国家电网招聘考试疑似泄题，武汉警方通报立案调查",
+      "text": "国家电网招聘考试疑似泄题，武汉警方通报立案调查",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797068688.489,
+      "pub_display": "12-12 17:44"
+    },
+    {
+      "index": 16,
+      "title": "国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
+      "summary": "国家电网通报招考撞题：已报案，将重新组织电工类招考",
+      "text": "国家电网通报招考撞题：已报案，将重新组织电工类招考",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747492.shtml",
+      "section": "general",
+      "pub_time": 1797040148.0,
+      "pub_display": "12-12 09:49"
+    },
+    {
+      "index": 17,
+      "title": "15岁女生遭7人殴打，延安警方：相关违法人员已被拘留",
+      "summary": "15岁女生遭7人殴打，延安警方通报相关违法人员已被拘留",
+      "text": "15岁女生遭7人殴打，延安警方通报相关违法人员已被拘留",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797070319.183,
+      "pub_display": "12-12 18:11"
+    },
+    {
+      "index": 18,
+      "title": "不符合新国标的充电宝，明年不能带上飞机了",
+      "summary": "不符合新国标的充电宝，明年不能带上飞机了",
+      "text": "不符合新国标的充电宝，明年不能带上飞机了",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yo9XmRRn1p",
+      "section": "general",
+      "pub_time": 1797095077.0,
+      "pub_display": "12-13 01:04"
+    }
+  ]
+}
