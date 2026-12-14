@@ -1,16 +1,17 @@
 {
-  "updated_at": "2026-12-14 00:29:59",
+  "updated_at": "2026-12-14 12:02:32",
   "total": 155,
   "briefs": [
     {
       "date": "2026-12-14",
       "display": "2026年12月14日 星期一",
       "series": "科技资讯",
-      "headline": "MiniMax宣布M Plan订阅上，中国信通院",
+      "headline": "微软云服务全球多地故障超八小时，谷歌官宣TensorFlow不再增加",
       "count": 18,
       "tech_quota": 12,
       "general_quota": 6,
       "sources": [
+        "36氪",
         "IT之家",
         "中新网",
         "凤凰科技",
