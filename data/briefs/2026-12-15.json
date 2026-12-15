@@ -1,0 +1,221 @@
+{
+  "series": "科技资讯",
+  "headline": "OpenAI宣布不追求完全RSI，中科曙光发布scaleX系列超节点",
+  "date": "2026-12-15",
+  "date_display": "2026年12月15日 星期二 农历冬月初七",
+  "weekday": "星期二",
+  "lunar": "农历冬月初七",
+  "overview": "本期主线是AI算力与路线之争同时摆上台面：OpenAI宣布不追求完全RSI，DeepSeek同日宣布迈向国产RSI，中科曙光则发布单柜192卡互联的scaleX超节点对标英伟达NVL72。一边是谷歌Gemini个人智能体免费上线，一边是海光信息董事长历军警告未来3至5年中国可用算力或极度紧张。",
+  "generated_at": "2026-12-15 18:25:12",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "Solidot",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "OpenAI 宣布不追求完全 RSI，同日 DeepSeek 高调宣布迈向国产 RSI",
+      "summary": "OpenAI宣布不追求完全RSI，同日 DeepSeek高调宣布迈向国产RSI，路线分歧公开化",
+      "text": "OpenAI宣布不追求完全RSI，同日 DeepSeek高调宣布迈向国产RSI，路线分歧公开化",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/286.htm",
+      "section": "tech",
+      "pub_time": 1797298395.0,
+      "pub_display": "12-15 09:33"
+    },
+    {
+      "index": 2,
+      "title": "OpenAI宣布不追求完全RSI，DeepSeek高调宣布迈向国产RSI",
+      "summary": "OpenAI宣布不追求完全RSI，DeepSeek同日高调宣布迈向国产RSI，两条路线正面分歧",
+      "text": "OpenAI宣布不追求完全RSI，DeepSeek同日高调宣布迈向国产RSI，两条路线正面分歧",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ysZsFNCglL",
+      "section": "tech",
+      "pub_time": 1797327320.0,
+      "pub_display": "12-15 17:35"
+    },
+    {
+      "index": 3,
+      "title": "中科曙光发布新一代 scaleX 系列超节点：单柜最高 192 卡互联，性能对标英伟达 NVL72",
+      "summary": "中科曙光发布 scaleX系列超节点，单柜最高192卡互联，性能对标英伟达NVL72",
+      "text": "中科曙光发布 scaleX系列超节点，单柜最高192卡互联，性能对标英伟达NVL72",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/116.htm",
+      "section": "tech",
+      "pub_time": 1797290254.0,
+      "pub_display": "12-15 07:17"
+    },
+    {
+      "index": 4,
+      "title": "弥补了短板，还刷新了纪录，中国新一代全国产超节点发布",
+      "summary": "中国新一代全国产超节点发布，弥补短板并刷新纪录，国产算力集群对标国际旗舰",
+      "text": "中国新一代全国产超节点发布，弥补短板并刷新纪录，国产算力集群对标国际旗舰",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ysU6W2xMna",
+      "section": "tech",
+      "pub_time": 1797323071.0,
+      "pub_display": "12-15 16:24"
+    },
+    {
+      "index": 5,
+      "title": "海光信息董事长历军：未来3至5年中国可用算力或极度紧张",
+      "summary": "海光信息董事长历军：未来3至5年中国可用算力或极度紧张",
+      "text": "海光信息董事长历军：未来3至5年中国可用算力或极度紧张",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ysH6n1MC3D",
+      "section": "tech",
+      "pub_time": 1797312467.0,
+      "pub_display": "12-15 13:27"
+    },
+    {
+      "index": 6,
+      "title": "谷歌0元硬刚OpenAI，Gemini个人智能体免费上线",
+      "summary": "谷歌0元硬刚 OpenAI，Gemini个人智能体免费上线",
+      "text": "谷歌0元硬刚 OpenAI，Gemini个人智能体免费上线",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4112695271638529",
+      "section": "tech",
+      "pub_time": 1797293001.175,
+      "pub_display": "12-15 08:03"
+    },
+    {
+      "index": 7,
+      "title": "动动嘴就能让AI操作电脑！OpenAI上线新工具，比GPT快26倍，但更烧额度",
+      "summary": "OpenAI上线操控电脑新工具，速度比GPT快26倍，但更烧额度",
+      "text": "OpenAI上线操控电脑新工具，速度比GPT快26倍，但更烧额度",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1797324876.58,
+      "pub_display": "12-15 16:54"
+    },
+    {
+      "index": 8,
+      "title": "Anthropic签15年长约锁定悉尼数据中心：价值19亿美元",
+      "summary": "Anthropic签15年长约锁定悉尼数据中心，价值19亿美元",
+      "text": "Anthropic签15年长约锁定悉尼数据中心，价值19亿美元",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ysS3CVrvB4",
+      "section": "tech",
+      "pub_time": 1797321263.0,
+      "pub_display": "12-15 15:54"
+    },
+    {
+      "index": 9,
+      "title": "英特尔遭勒索！黑客下达最后期限：12月21日前支付赎金",
+      "summary": "英特尔遭勒索组织点名，限期12月21日前支付赎金，目前尚无入侵证据",
+      "text": "英特尔遭勒索组织点名，限期12月21日前支付赎金，目前尚无入侵证据",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ysDWx5NG72",
+      "section": "tech",
+      "pub_time": 1797307968.0,
+      "pub_display": "12-15 12:12"
+    },
+    {
+      "index": 10,
+      "title": "针对微软 IIS 漏洞的攻击在扩大",
+      "summary": "针对微软IIS漏洞的攻击在扩大，受影响服务器范围持续增加",
+      "text": "针对微软IIS漏洞的攻击在扩大，受影响服务器范围持续增加",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86170",
+      "section": "tech",
+      "pub_time": 1797296546.0,
+      "pub_display": "12-15 09:02"
+    },
+    {
+      "index": 11,
+      "title": "iPhone“地震预警”来了：苹果 iOS 27.3 新增中国公共预警系统的警报推送，含地震、台风等",
+      "summary": "苹果iOS 27.3新增中国公共预警系统警报推送，含地震、台风等",
+      "text": "苹果iOS 27.3新增中国公共预警系统警报推送，含地震、台风等",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/204.htm",
+      "section": "tech",
+      "pub_time": 1797294640.0,
+      "pub_display": "12-15 08:30"
+    },
+    {
+      "index": 12,
+      "title": "脉脉报告：前10个月新发AI岗位同比增长173.1%",
+      "summary": "脉脉报告：前10个月新发AI岗位同比增长173.1%",
+      "text": "脉脉报告：前10个月新发AI岗位同比增长173.1%",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ysa7adqj4V",
+      "section": "tech",
+      "pub_time": 1797328259.0,
+      "pub_display": "12-15 17:50"
+    },
+    {
+      "index": 13,
+      "title": "因暴雪，武汉市教育局宣布：12月16日再停课一天",
+      "summary": "因暴雪，武汉市教育局宣布12月16日再停课一天",
+      "text": "因暴雪，武汉市教育局宣布12月16日再停课一天",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797322819.532,
+      "pub_display": "12-15 16:20"
+    },
+    {
+      "index": 14,
+      "title": "暴雪天气持续 武汉通知幼儿园小学初中继续停课",
+      "summary": "暴雪天气持续，武汉通知幼儿园、小学、初中继续停课",
+      "text": "暴雪天气持续，武汉通知幼儿园、小学、初中继续停课",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749127.shtml",
+      "section": "general",
+      "pub_time": 1797299211.0,
+      "pub_display": "12-15 09:46"
+    },
+    {
+      "index": 15,
+      "title": "中央气象台冰冻暴雪低温三预警齐发",
+      "summary": "中央气象台冰冻、暴雪、低温三预警齐发",
+      "text": "中央气象台冰冻、暴雪、低温三预警齐发",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797290443.525,
+      "pub_display": "12-15 07:20"
+    },
+    {
+      "index": 16,
+      "title": "浙江衢州黄井坑隧道发生车祸，致2死6伤",
+      "summary": "浙江衢州黄井坑隧道发生车祸，致2死6伤",
+      "text": "浙江衢州黄井坑隧道发生车祸，致2死6伤",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797328466.86,
+      "pub_display": "12-15 17:54"
+    },
+    {
+      "index": 17,
+      "title": "7起烟花爆竹全链条“打非治违”典型案例公布",
+      "summary": "7起烟花爆竹全链条“打非治违”典型案例公布",
+      "text": "7起烟花爆竹全链条“打非治违”典型案例公布",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749083.shtml",
+      "section": "general",
+      "pub_time": 1797297738.0,
+      "pub_display": "12-15 09:22"
+    },
+    {
+      "index": 18,
+      "title": "受雨雪天气影响 陕西商洛商州区学校停课",
+      "summary": "受雨雪天气影响，陕西商洛商州区学校停课",
+      "text": "受雨雪天气影响，陕西商洛商州区学校停课",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749069.shtml",
+      "section": "general",
+      "pub_time": 1797295304.0,
+      "pub_display": "12-15 08:41"
+    }
+  ]
+}
