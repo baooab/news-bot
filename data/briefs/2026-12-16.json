@@ -1,0 +1,219 @@
+{
+  "series": "科技资讯",
+  "headline": "OpenAI自研芯片能效超英伟达17倍，英伟达市值蒸发2.9万亿美元",
+  "date": "2026-12-16",
+  "date_display": "2026年12月16日 星期三 农历冬月初八",
+  "weekday": "星期三",
+  "lunar": "农历冬月初八",
+  "overview": "本期主线是AI算力格局松动：OpenAI自研芯片Jalapeño推理能效达英伟达旗舰17倍，英伟达市值49个交易日蒸发2.9万亿美元。字节ARR超500亿元、豆包日均调用400万亿Tokens，算力成本与自研替代成为竞争焦点。",
+  "generated_at": "2026-12-16 14:12:49",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "17 倍能效：OpenAI 首款自研芯片 Jalapeño 交出 AI 推理答卷，硬刚英伟达 Vera Rubin NVL72",
+      "summary": "OpenAI首款自研芯片 Jalapeño完成AI推理测试，能效最高达英伟达 Vera Rubin NVL72的17倍",
+      "text": "OpenAI首款自研芯片 Jalapeño完成AI推理测试，能效最高达英伟达 Vera Rubin NVL72的17倍",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/607.htm",
+      "section": "tech",
+      "pub_time": 1797359519.0,
+      "pub_display": "12-16 02:31"
+    },
+    {
+      "index": 2,
+      "title": "OpenAI自研AI芯片首次参加智能体推理测试，能效最高达英伟达最新旗舰17倍",
+      "summary": "OpenAI自研AI芯片首次参加智能体推理测试，能效最高达英伟达最新旗舰17倍",
+      "text": "OpenAI自研AI芯片首次参加智能体推理测试，能效最高达英伟达最新旗舰17倍",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ytOPglACdS",
+      "section": "tech",
+      "pub_time": 1797373314.0,
+      "pub_display": "12-16 06:21"
+    },
+    {
+      "index": 3,
+      "title": "英伟达股价 49 个交易日自历史高位腰斩，市值蒸发 2.9 万亿美元",
+      "summary": "英伟达股价49个交易日自历史高位腰斩，市值蒸发2.9万亿美元",
+      "text": "英伟达股价49个交易日自历史高位腰斩，市值蒸发2.9万亿美元",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/615.htm",
+      "section": "tech",
+      "pub_time": 1797360669.0,
+      "pub_display": "12-16 02:51"
+    },
+    {
+      "index": 4,
+      "title": "字节大模型业务ARR超500亿元，豆包日均调用量400万亿Tokens",
+      "summary": "字节大模型业务ARR超500亿元，豆包日均调用量400万亿 Tokens",
+      "text": "字节大模型业务ARR超500亿元，豆包日均调用量400万亿 Tokens",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ytwyCnLFdH",
+      "section": "tech",
+      "pub_time": 1797400055.0,
+      "pub_display": "12-16 13:47"
+    },
+    {
+      "index": 5,
+      "title": "字节跳动 CEO 梁汝波谈视频生成模型算力：复用旧芯片，Token 消耗仅占 1.4%",
+      "summary": "梁汝波披露字节视频生成模型复用五年前旧芯片，Token消耗仅占1.4%",
+      "text": "梁汝波披露字节视频生成模型复用五年前旧芯片，Token消耗仅占1.4%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/620.htm",
+      "section": "tech",
+      "pub_time": 1797361778.0,
+      "pub_display": "12-16 03:09"
+    },
+    {
+      "index": 6,
+      "title": "4.3 万个！Anthropic 内部 AI 智能体数量达员工数 8 倍",
+      "summary": "Anthropic内部AI智能体数量达4.3万个，为员工数的8倍",
+      "text": "Anthropic内部AI智能体数量达4.3万个，为员工数的8倍",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/572.htm",
+      "section": "tech",
+      "pub_time": 1797357205.0,
+      "pub_display": "12-16 01:53"
+    },
+    {
+      "index": 7,
+      "title": "彭博社：微软 AI 助手 Copilot 周活用户突破 8000 万，较去年同期翻番",
+      "summary": "微软AI助手 Copilot周活用户突破8000万，较去年同期翻番",
+      "text": "微软AI助手 Copilot周活用户突破8000万，较去年同期翻番",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/561.htm",
+      "section": "tech",
+      "pub_time": 1797355051.0,
+      "pub_display": "12-16 01:17"
+    },
+    {
+      "index": 8,
+      "title": "谷歌发布新一代AI决策模型Gemini Decision 2",
+      "summary": "谷歌发布新一代AI决策模型 Gemini Decision 2",
+      "text": "谷歌发布新一代AI决策模型 Gemini Decision 2",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ytQo4u8AFD",
+      "section": "tech",
+      "pub_time": 1797375281.0,
+      "pub_display": "12-16 06:54"
+    },
+    {
+      "index": 9,
+      "title": "字节跳动发布Seedance 2.6：强化视频编辑与延长能力",
+      "summary": "字节跳动发布 Seedance 2.6视频生成模型，强化视频编辑与延长能力",
+      "text": "字节跳动发布 Seedance 2.6视频生成模型，强化视频编辑与延长能力",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ytySLyfP8F",
+      "section": "tech",
+      "pub_time": 1797400412.0,
+      "pub_display": "12-16 13:53"
+    },
+    {
+      "index": 10,
+      "title": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
+      "summary": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
+      "text": "字节跳动发布豆包世界模型 Seed-World 1.0 Preview，支持单图构建可交互场景",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/670.htm",
+      "section": "tech",
+      "pub_time": 1797367202.0,
+      "pub_display": "12-16 04:40"
+    },
+    {
+      "index": 11,
+      "title": "小鹏成立香港研发中心，瞄准机器人与通用智能两大方向",
+      "summary": "小鹏成立香港研发中心，瞄准机器人与通用智能两大方向",
+      "text": "小鹏成立香港研发中心，瞄准机器人与通用智能两大方向",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ytkmoXQ4YH",
+      "section": "tech",
+      "pub_time": 1797389214.0,
+      "pub_display": "12-16 10:46"
+    },
+    {
+      "index": 12,
+      "title": "国家统计局：11 月新能源乘用车零售渗透率首破 70%",
+      "summary": "国家统计局：11月新能源乘用车零售渗透率首次突破70%",
+      "text": "国家统计局：11月新能源乘用车零售渗透率首次突破70%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/042/612.htm",
+      "section": "tech",
+      "pub_time": 1797360171.0,
+      "pub_display": "12-16 02:42"
+    },
+    {
+      "index": 13,
+      "title": "江西抚州交通事故致6死 警方通报：排除酒驾毒驾嫌疑",
+      "summary": "江西抚州发生交通事故致6死，警方通报排除酒驾毒驾嫌疑",
+      "text": "江西抚州发生交通事故致6死，警方通报排除酒驾毒驾嫌疑",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749564.shtml",
+      "section": "general",
+      "pub_time": 1797364947.0,
+      "pub_display": "12-16 04:02"
+    },
+    {
+      "index": 14,
+      "title": "因暴雪，武汉市教育局宣布：12月16日再停课一天",
+      "summary": "因暴雪，武汉市教育局宣布12月16日再停课一天",
+      "text": "因暴雪，武汉市教育局宣布12月16日再停课一天",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797322819.532,
+      "pub_display": "12-15 16:20"
+    },
+    {
+      "index": 15,
+      "title": "《复联5》全球相继上映，口碑双双创系列新低",
+      "summary": "",
+      "text": "《复联5》全球相继上映，口碑双双创系列新低",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797401287.126,
+      "pub_display": "12-16 14:08"
+    },
+    {
+      "index": 16,
+      "title": "特朗普关税压力下，加拿大墨西哥巴西启动三边合作框架",
+      "summary": "",
+      "text": "特朗普关税压力下，加拿大墨西哥巴西启动三边合作框架",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797400838.628,
+      "pub_display": "12-16 14:00"
+    },
+    {
+      "index": 17,
+      "title": "字节推出Seed3D 3.0：支持多视图生成与3D部件拆分",
+      "summary": "",
+      "text": "字节推出Seed3D 3.0：支持多视图生成与3D部件拆分",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ytx6VqmLcM",
+      "section": "general",
+      "pub_time": 1797399621.0,
+      "pub_display": "12-16 13:40"
+    },
+    {
+      "index": 18,
+      "title": "AI加速推动的后量子密码时代：一场等不到“枪响”的赛跑",
+      "summary": "",
+      "text": "AI加速推动的后量子密码时代：一场等不到“枪响”的赛跑",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8ytve5KN8PR",
+      "section": "general",
+      "pub_time": 1797398919.0,
+      "pub_display": "12-16 13:28"
+    }
+  ]
+}
