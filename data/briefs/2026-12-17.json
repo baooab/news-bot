@@ -1,0 +1,221 @@
+{
+  "series": "科技资讯",
+  "headline": "OpenAI用自家AI造芯片，推理性能碾压英伟达17倍",
+  "date": "2026-12-17",
+  "date_display": "2026年12月17日 星期四 农历冬月初九",
+  "weekday": "星期四",
+  "lunar": "农历冬月初九",
+  "overview": "本期主线是AI算力与芯片的攻防同时升级：OpenAI用自家AI设计芯片、推理性能最高碾压英伟达17倍，同日谷歌发布Gemini Titanium网络安全模型。但存储端已现反转——服务器DDR5内存现货价较峰值跌近四成，而荣耀CEO李健称全行业仍在硬扛涨价。",
+  "generated_at": "2026-12-17 05:27:20",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "Solidot",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍",
+      "summary": "OpenAI用自家AI设计辣椒芯片，最高性能碾压英伟达17倍，自研芯片路线再进一步",
+      "text": "OpenAI用自家AI设计辣椒芯片，最高性能碾压英伟达17倍，自研芯片路线再进一步",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4114118685591047",
+      "section": "tech",
+      "pub_time": 1797380129.639,
+      "pub_display": "12-16 08:15"
+    },
+    {
+      "index": 2,
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达，GPT参与研发",
+      "summary": "OpenAI自研芯片推理性能超过英伟达，GPT参与芯片研发，AI开始设计AI硬件",
+      "text": "OpenAI自研芯片推理性能超过英伟达，GPT参与芯片研发，AI开始设计AI硬件",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4114219717805571",
+      "section": "tech",
+      "pub_time": 1797385018.431,
+      "pub_display": "12-16 09:36"
+    },
+    {
+      "index": 3,
+      "title": "OpenAI Skydive刚发就被逆向，GitHub光速6.3k星",
+      "summary": "OpenAI Skydive发布即被逆向，GitHub光速获6.3k星，AI操控电脑能力引发开源复现潮",
+      "text": "OpenAI Skydive发布即被逆向，GitHub光速获6.3k星，AI操控电脑能力引发开源复现潮",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4114212328785665",
+      "section": "tech",
+      "pub_time": 1797385034.903,
+      "pub_display": "12-16 09:37"
+    },
+    {
+      "index": 4,
+      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+      "summary": "谷歌发布 Gemini Titanium网络安全模型，Chrome漏洞发现量达竞品5倍，实行定向审查准入",
+      "text": "谷歌发布 Gemini Titanium网络安全模型，Chrome漏洞发现量达竞品5倍，实行定向审查准入",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/183.htm",
+      "section": "tech",
+      "pub_time": 1797408962.0,
+      "pub_display": "12-16 16:16"
+    },
+    {
+      "index": 5,
+      "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
+      "summary": "2026年朝鲜黑客窃取加密货币价值高达74亿美元，创历史新高",
+      "text": "2026年朝鲜黑客窃取加密货币价值高达74亿美元，创历史新高",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86185",
+      "section": "tech",
+      "pub_time": 1797393519.0,
+      "pub_display": "12-16 11:58"
+    },
+    {
+      "index": 6,
+      "title": "Meta 联合多国执法机构打击缅甸诈骗园区，删除超 24.5 万个 Facebook 和 Instagram 账号",
+      "summary": "Meta联合多国执法机构打击缅甸诈骗园区，删除超24.5万个 Facebook和 Instagram账号",
+      "text": "Meta联合多国执法机构打击缅甸诈骗园区，删除超24.5万个 Facebook和 Instagram账号",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/140.htm",
+      "section": "tech",
+      "pub_time": 1797397013.0,
+      "pub_display": "12-16 12:56"
+    },
+    {
+      "index": 7,
+      "title": "韩国多个出入境服务网站遭黑客攻击，约 1.2 万名外国人的个人信息外泄",
+      "summary": "韩国多个出入境服务网站遭黑客攻击，约1.2万名外国人个人信息外泄",
+      "text": "韩国多个出入境服务网站遭黑客攻击，约1.2万名外国人个人信息外泄",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/150.htm",
+      "section": "tech",
+      "pub_time": 1797400004.0,
+      "pub_display": "12-16 13:46"
+    },
+    {
+      "index": 8,
+      "title": "美光 5X00 系列 SSD 被曝固件漏洞：通电运行约 7.5 年后速度可能降至 1 MB/s",
+      "summary": "美光5X00系列SSD曝固件漏洞，通电运行约7.5年后速度可能降至1MB/s",
+      "text": "美光5X00系列SSD曝固件漏洞，通电运行约7.5年后速度可能降至1MB/s",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/154.htm",
+      "section": "tech",
+      "pub_time": 1797401764.0,
+      "pub_display": "12-16 14:16"
+    },
+    {
+      "index": 9,
+      "title": "服务器 DDR5 内存现货价格较峰值下跌近四成，但 PC 玩家仍在等待更便宜的内存",
+      "summary": "服务器DDR5内存现货价格较峰值下跌近四成，PC玩家仍在等待更便宜的内存",
+      "text": "服务器DDR5内存现货价格较峰值下跌近四成，PC玩家仍在等待更便宜的内存",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/151.htm",
+      "section": "tech",
+      "pub_time": 1797400804.0,
+      "pub_display": "12-16 14:00"
+    },
+    {
+      "index": 10,
+      "title": "内存涨价有多猛？荣耀CEO李健：全行业都在硬扛",
+      "summary": "荣耀CEO李健称内存涨价全行业都在硬扛，存储成本压力传导至终端厂商",
+      "text": "荣耀CEO李健称内存涨价全行业都在硬扛，存储成本压力传导至终端厂商",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yu6mzAtJsd",
+      "section": "tech",
+      "pub_time": 1797408062.0,
+      "pub_display": "12-16 16:01"
+    },
+    {
+      "index": 11,
+      "title": "部分采用混合键合：消息称美光已开发出 \"2-2-2-2\" 结构 HBM 内存样品",
+      "summary": "美光已开发出2-2-2-2结构HBM内存样品，部分采用混合键合技术",
+      "text": "美光已开发出2-2-2-2结构HBM内存样品，部分采用混合键合技术",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/142.htm",
+      "section": "tech",
+      "pub_time": 1797397997.0,
+      "pub_display": "12-16 13:13"
+    },
+    {
+      "index": 12,
+      "title": "消息称 SK 海力士加入 12 英寸光罩 / 掩膜联盟，改善 High NA EUV 生产效率",
+      "summary": "SK海力士加入12英寸光罩/掩膜联盟，改善 High NA EUV生产效率",
+      "text": "SK海力士加入12英寸光罩/掩膜联盟，改善 High NA EUV生产效率",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/043/087.htm",
+      "section": "tech",
+      "pub_time": 1797392497.0,
+      "pub_display": "12-16 11:41"
+    },
+    {
+      "index": 13,
+      "title": "复旦大学回应副教授李某论文数据造假：举报属实，依法依规严肃处理",
+      "summary": "复旦大学回应副教授李某论文数据造假：举报属实，依法依规严肃处理",
+      "text": "复旦大学回应副教授李某论文数据造假：举报属实，依法依规严肃处理",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797430825.945,
+      "pub_display": "12-16 22:20"
+    },
+    {
+      "index": 14,
+      "title": "“艺考圈房思琪案”被告人杜英哲一审被判无期，受害者达20多人",
+      "summary": "艺考圈房思琪案被告人杜英哲一审被判无期，受害者达20多人",
+      "text": "艺考圈房思琪案被告人杜英哲一审被判无期，受害者达20多人",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797417088.291,
+      "pub_display": "12-16 18:31"
+    },
+    {
+      "index": 15,
+      "title": "四川部署医疗保障“十五五”重点任务 将推动长期护理保险覆盖全部统筹区",
+      "summary": "四川部署医疗保障十五五重点任务，将推动长期护理保险覆盖全部统筹区",
+      "text": "四川部署医疗保障十五五重点任务，将推动长期护理保险覆盖全部统筹区",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749943.shtml",
+      "section": "general",
+      "pub_time": 1797392546.0,
+      "pub_display": "12-16 11:42"
+    },
+    {
+      "index": 16,
+      "title": "民航局回应“充电宝新国标”：会听取意见、预留合理过渡期",
+      "summary": "民航局回应充电宝新国标：会听取意见、预留合理过渡期",
+      "text": "民航局回应充电宝新国标：会听取意见、预留合理过渡期",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yuHeNgQ3eX",
+      "section": "general",
+      "pub_time": 1797416149.0,
+      "pub_display": "12-16 18:15"
+    },
+    {
+      "index": 17,
+      "title": "12306回应铁路小站只停靠1分钟",
+      "summary": "12306回应铁路小站只停靠1分钟：按运行图和客流安排",
+      "text": "12306回应铁路小站只停靠1分钟：按运行图和客流安排",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797384159.991,
+      "pub_display": "12-16 09:22"
+    },
+    {
+      "index": 18,
+      "title": "桂林资源雾凇引客约8000人 柳州受结冰影响多路段交通管制",
+      "summary": "桂林资源雾凇引客约8000人，柳州受结冰影响多路段交通管制",
+      "text": "桂林资源雾凇引客约8000人，柳州受结冰影响多路段交通管制",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749961.shtml",
+      "section": "general",
+      "pub_time": 1797394490.0,
+      "pub_display": "12-16 12:14"
+    }
+  ]
+}

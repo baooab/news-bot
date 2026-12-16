@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-16 23:26:06",
-  "total": 157,
+  "updated_at": "2026-12-17 05:27:20",
+  "total": 158,
   "briefs": [
+    {
+      "date": "2026-12-17",
+      "display": "2026年12月17日 星期四",
+      "series": "科技资讯",
+      "headline": "OpenAI用自家AI造芯片，推理性能碾压英伟达17倍",
+      "count": 18,
+      "tech_quota": 12,
+      "general_quota": 6,
+      "sources": [
+        "36氪",
+        "IT之家",
+        "Solidot",
+        "中新网",
+        "凤凰科技",
+        "澎湃"
+      ]
+    },
     {
       "date": "2026-12-16",
       "display": "2026年12月16日 星期三",
