@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-18 02:08:13",
-  "total": 159,
+  "updated_at": "2026-12-19 01:56:22",
+  "total": 160,
   "briefs": [
+    {
+      "date": "2026-12-19",
+      "display": "2026年12月19日 星期六",
+      "series": "科技资讯",
+      "headline": "算力扩张撞上成本墙，英伟达129亿收购Hugging Face",
+      "count": 18,
+      "tech_quota": 12,
+      "general_quota": 6,
+      "sources": [
+        "36氪",
+        "IT之家",
+        "Solidot",
+        "中新网",
+        "凤凰科技",
+        "澎湃"
+      ]
+    },
     {
       "date": "2026-12-18",
       "display": "2026年12月18日 星期五",

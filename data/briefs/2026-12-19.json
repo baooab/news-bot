@@ -1,0 +1,221 @@
+{
+  "series": "科技资讯",
+  "headline": "算力扩张撞上成本墙，英伟达129亿收购Hugging Face",
+  "date": "2026-12-19",
+  "date_display": "2026年12月19日 星期六 农历冬月十一",
+  "weekday": "星期六",
+  "lunar": "农历冬月十一",
+  "overview": "本期主线是AI算力扩张开始撞上成本与供给的墙：英伟达129亿美元收购Hugging Face，美光2027年HBM产能全部售罄，阿里、腾讯、字节同日被曝要求三星、SK海力士减量降价。一边是巨头抢芯片、锁产能，一边是买方集体压价，算力扩张的代价第一次被摆到台面上。",
+  "generated_at": "2026-12-19 01:56:22",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "Solidot",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "英伟达129亿买下Hugging Face：开发者怕的不是被封",
+      "summary": "英伟达129亿美元收购 Hugging Face，开发者担忧生态封闭",
+      "text": "英伟达129亿美元收购 Hugging Face，开发者担忧生态封闭",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4116948786071817",
+      "section": "tech",
+      "pub_time": 1797552708.081,
+      "pub_display": "12-18 08:11"
+    },
+    {
+      "index": 2,
+      "title": "芯片巨头高通，计划全球裁员",
+      "summary": "高通宣布全球裁员，消息称涉及部分中国区员工",
+      "text": "高通宣布全球裁员，消息称涉及部分中国区员工",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yxdJMy7fRp",
+      "section": "tech",
+      "pub_time": 1797590824.0,
+      "pub_display": "12-18 18:47"
+    },
+    {
+      "index": 3,
+      "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "summary": "阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "text": "阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4117124000487303",
+      "section": "tech",
+      "pub_time": 1797566865.21,
+      "pub_display": "12-18 12:07"
+    },
+    {
+      "index": 4,
+      "title": "中国三大科技巨头传要求三星、SK海力士减量降价",
+      "summary": "中国三大科技巨头传要求三星、SK海力士减量降价",
+      "text": "中国三大科技巨头传要求三星、SK海力士减量降价",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yxVIcU6ta0",
+      "section": "tech",
+      "pub_time": 1797583823.0,
+      "pub_display": "12-18 16:50"
+    },
+    {
+      "index": 5,
+      "title": "价格显著上涨：美光 2027 年 HBM 内存产能已全部售罄，价格与供货规模均已敲定",
+      "summary": "美光2027年HBM产能全部售罄，价格与供货规模已敲定",
+      "text": "美光2027年HBM产能全部售罄，价格与供货规模已敲定",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/252.htm",
+      "section": "tech",
+      "pub_time": 1797560919.0,
+      "pub_display": "12-18 10:28"
+    },
+    {
+      "index": 6,
+      "title": "Counterpoint 预测：三星电子 2026 年重夺 DRAM 市占王座，长鑫份额逼近一成",
+      "summary": "Counterpoint预测三星2026年重夺DRAM市占第一，长鑫份额逼近一成",
+      "text": "Counterpoint预测三星2026年重夺DRAM市占第一，长鑫份额逼近一成",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/249.htm",
+      "section": "tech",
+      "pub_time": 1797559923.0,
+      "pub_display": "12-18 10:12"
+    },
+    {
+      "index": 7,
+      "title": "沃尔沃宣布 14.28 亿元出售成都工厂给吉利并继续以代工方式在该厂生产，还将与吉利组建合资企业共同运营比利时根特工厂",
+      "summary": "沃尔沃14.28亿元出售成都工厂给吉利，并组建合资公司运营比利时根特工厂",
+      "text": "沃尔沃14.28亿元出售成都工厂给吉利，并组建合资公司运营比利时根特工厂",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/263.htm",
+      "section": "tech",
+      "pub_time": 1797563792.0,
+      "pub_display": "12-18 11:16"
+    },
+    {
+      "index": 8,
+      "title": "OpenAI 发布重组后首份公共利益影响力报告：周活超 12 亿，90% 以上用户使用免费方案",
+      "summary": "OpenAI发布重组后首份公共利益报告：周活超12亿，90%以上用户使用免费方案",
+      "text": "OpenAI发布重组后首份公共利益报告：周活超12亿，90%以上用户使用免费方案",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/217.htm",
+      "section": "tech",
+      "pub_time": 1797558418.0,
+      "pub_display": "12-18 09:46"
+    },
+    {
+      "index": 9,
+      "title": "清华博士后张凯羿借助 GPT-6.3 Astra 找到椭圆曲线离散对数经典算法，37 页 AI 生成论文引发关注",
+      "summary": "清华博士后张凯羿借助GPT-6.3 Astra找到椭圆曲线离散对数经典算法，37页AI生成论文引关注",
+      "text": "清华博士后张凯羿借助GPT-6.3 Astra找到椭圆曲线离散对数经典算法，37页AI生成论文引关注",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/301.htm",
+      "section": "tech",
+      "pub_time": 1797566160.0,
+      "pub_display": "12-18 11:56"
+    },
+    {
+      "index": 10,
+      "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
+      "summary": "Anthropic公布270个生物学猜想并设最高1亿美元资助验证",
+      "text": "Anthropic公布270个生物学猜想并设最高1亿美元资助验证",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86206",
+      "section": "tech",
+      "pub_time": 1797554143.0,
+      "pub_display": "12-18 08:35"
+    },
+    {
+      "index": 11,
+      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+      "summary": "谷歌发布 Gemini Helium模型，比 Hydrogen更快更省，xhigh编程速度最快达2倍",
+      "text": "谷歌发布 Gemini Helium模型，比 Hydrogen更快更省，xhigh编程速度最快达2倍",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/345.htm",
+      "section": "tech",
+      "pub_time": 1797583578.0,
+      "pub_display": "12-18 16:46"
+    },
+    {
+      "index": 12,
+      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+      "summary": "B站基于华为昇腾NPU完成 IndexTTS 2.5语音模型原生训练",
+      "text": "B站基于华为昇腾NPU完成 IndexTTS 2.5语音模型原生训练",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/341.htm",
+      "section": "tech",
+      "pub_time": 1797578178.0,
+      "pub_display": "12-18 15:16"
+    },
+    {
+      "index": 13,
+      "title": "甘肃会宁震区：暖意“会”聚 共守安宁",
+      "summary": "甘肃会宁震区：暖意“会”聚 共守安宁",
+      "text": "甘肃会宁震区：暖意“会”聚 共守安宁",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751287.shtml",
+      "section": "general",
+      "pub_time": 1797567254.0,
+      "pub_display": "12-18 12:14"
+    },
+    {
+      "index": 14,
+      "title": "我国成功发射遥感五十号05星",
+      "summary": "",
+      "text": "我国成功发射遥感五十号05星",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797615945.48,
+      "pub_display": "12-19 01:45"
+    },
+    {
+      "index": 15,
+      "title": "马克龙：希望俄乌节日停火转为持久休战",
+      "summary": "",
+      "text": "马克龙：希望俄乌节日停火转为持久休战",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797609314.838,
+      "pub_display": "12-18 23:55"
+    },
+    {
+      "index": 16,
+      "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
+      "summary": "",
+      "text": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797604385.141,
+      "pub_display": "12-18 22:33"
+    },
+    {
+      "index": 17,
+      "title": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
+      "summary": "",
+      "text": "有意出售麦当劳中国部分股权？中信资本回应：不对市场传闻置评",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797603985.158,
+      "pub_display": "12-18 22:26"
+    },
+    {
+      "index": 18,
+      "title": "现场｜规模空前的八大山人大展：筹备七年，全球精品九成都来了",
+      "summary": "",
+      "text": "现场｜规模空前的八大山人大展：筹备七年，全球精品九成都来了",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797603224.404,
+      "pub_display": "12-18 22:13"
+    }
+  ]
+}
