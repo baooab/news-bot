@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "Anthropic开源Rattle抢AI编程入口，全年用电量破10.8万亿千瓦时",
+  "date": "2026-12-20",
+  "date_display": "2026年12月20日 星期日 农历冬月十二",
+  "weekday": "星期日",
+  "lunar": "农历冬月十二",
+  "overview": "本期主线是 AI 编程基础设施的争夺：Anthropic 开源类 Rust 语言 Rattle，目标比 Rust 快 10 倍，高通同日完成收购 aiMotive 补自动驾驶。另一边，国家能源局预计全年用电量达 10.8 万亿千瓦时，煤电占比首次跌破 50%，算力与电力的账正在被重算。",
+  "generated_at": "2026-12-20 01:24:24",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍",
+      "summary": "终结“写给人看的代码”：Anthropic开源新语言 Rattle，目标是比 Rust快10倍",
+      "text": "终结“写给人看的代码”：Anthropic开源新语言 Rattle，目标是比 Rust快10倍",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4118543804600585",
+      "section": "tech",
+      "pub_time": 1797651057.0,
+      "pub_display": "12-19 11:30"
+    },
+    {
+      "index": 2,
+      "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+      "summary": "Anthropic 开源类 Rust 语言 Rattle，附 AnTT 定理证明器和 x86 形式化模型，面向 AI 自动写代码",
+      "text": "Anthropic 开源类 Rust 语言 Rattle，附 AnTT 定理证明器和 x86 形式化模型，面向 AI 自动写代码",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/616.htm",
+      "section": "tech",
+      "pub_time": 1797663023.0,
+      "pub_display": "12-19 14:50"
+    },
+    {
+      "index": 3,
+      "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+      "summary": "高通完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+      "text": "高通完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/529.htm",
+      "section": "tech",
+      "pub_time": 1797640813.0,
+      "pub_display": "12-19 08:40"
+    },
+    {
+      "index": 4,
+      "title": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
+      "summary": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
+      "text": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/618.htm",
+      "section": "tech",
+      "pub_time": 1797663668.0,
+      "pub_display": "12-19 15:01"
+    },
+    {
+      "index": 5,
+      "title": "我国长六改火箭成功发射遥感五十号 05 星：500 公里太阳同步轨道，运载能力不低于 6.5 吨",
+      "summary": "长六改火箭成功发射遥感五十号 05 星，入 500 公里太阳同步轨道，运载能力不低于 6.5 吨",
+      "text": "长六改火箭成功发射遥感五十号 05 星，入 500 公里太阳同步轨道，运载能力不低于 6.5 吨",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/541.htm",
+      "section": "tech",
+      "pub_time": 1797643605.0,
+      "pub_display": "12-19 09:26"
+    },
+    {
+      "index": 6,
+      "title": "国家能源局：全年用电量预计达 10.8 万亿千瓦时再创新高，煤电发电量占比历史性降至 50% 以下",
+      "summary": "国家能源局：全年用电量预计达 10.8 万亿千瓦时再创新高，煤电发电量占比历史性降至 50% 以下",
+      "text": "国家能源局：全年用电量预计达 10.8 万亿千瓦时再创新高，煤电发电量占比历史性降至 50% 以下",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/611.htm",
+      "section": "tech",
+      "pub_time": 1797661515.0,
+      "pub_display": "12-19 14:25"
+    },
+    {
+      "index": 7,
+      "title": "两个月修复超2500个漏洞，微软将关键产品后量子加密升级提前两年",
+      "summary": "微软两个月修复超 2500 个漏洞，将关键产品后量子加密升级提前两年",
+      "text": "微软两个月修复超 2500 个漏洞，将关键产品后量子加密升级提前两年",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yyV2yim4M2",
+      "section": "tech",
+      "pub_time": 1797635878.0,
+      "pub_display": "12-19 07:17"
+    },
+    {
+      "index": 8,
+      "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
+      "summary": "科乐美 Style 商城遭未授权访问，最多约 224 万条注册信息或外泄，数据可追溯至 2003 年",
+      "text": "科乐美 Style 商城遭未授权访问，最多约 224 万条注册信息或外泄，数据可追溯至 2003 年",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/631.htm",
+      "section": "tech",
+      "pub_time": 1797665618.0,
+      "pub_display": "12-19 15:33"
+    },
+    {
+      "index": 9,
+      "title": "拒绝 Cookie 只是走过场？OpenDingo 实测 42% 的网站仍追踪、近半在确认前就已启动",
+      "summary": "OpenDingo 实测 42% 的网站拒绝 Cookie 后仍追踪用户，近半在用户确认前就已启动追踪",
+      "text": "OpenDingo 实测 42% 的网站拒绝 Cookie 后仍追踪用户，近半在用户确认前就已启动追踪",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/567.htm",
+      "section": "tech",
+      "pub_time": 1797647352.0,
+      "pub_display": "12-19 10:29"
+    },
+    {
+      "index": 10,
+      "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+      "summary": "北京人形发布轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+      "text": "北京人形发布轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/595.htm",
+      "section": "tech",
+      "pub_time": 1797653059.0,
+      "pub_display": "12-19 12:04"
+    },
+    {
+      "index": 11,
+      "title": "复旦大学把电池做成“面条”：吃下去就能给体内医疗设备供电，成果登 Science",
+      "summary": "复旦大学把电池做成“面条”，吞下即可为体内医疗设备供电，成果登上 Science",
+      "text": "复旦大学把电池做成“面条”，吞下即可为体内医疗设备供电，成果登上 Science",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/596.htm",
+      "section": "tech",
+      "pub_time": 1797653797.0,
+      "pub_display": "12-19 12:16"
+    },
+    {
+      "index": 12,
+      "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+      "summary": "韩国 AI for All 上线三天日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+      "text": "韩国 AI for All 上线三天日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/536.htm",
+      "section": "tech",
+      "pub_time": 1797643319.0,
+      "pub_display": "12-19 09:21"
+    },
+    {
+      "index": 13,
+      "title": "强冷空气影响广东 部分高铁列车停运",
+      "summary": "强冷空气影响广东 部分高铁列车停运",
+      "text": "强冷空气影响广东 部分高铁列车停运",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751757.shtml",
+      "section": "general",
+      "pub_time": 1797654763.0,
+      "pub_display": "12-19 12:32"
+    },
+    {
+      "index": 14,
+      "title": "雨雪冰冻天气持续 南铁启动二级应急处置积极应对",
+      "summary": "雨雪冰冻天气持续，南铁启动二级应急处置应对",
+      "text": "雨雪冰冻天气持续，南铁启动二级应急处置应对",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751756.shtml",
+      "section": "general",
+      "pub_time": 1797654473.0,
+      "pub_display": "12-19 12:27"
+    },
+    {
+      "index": 15,
+      "title": "江西加入下雪“群聊” 交通部门保障雪天安全顺畅通行",
+      "summary": "江西加入下雪“群聊”，交通部门保障雪天安全顺畅通行",
+      "text": "江西加入下雪“群聊”，交通部门保障雪天安全顺畅通行",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751710.shtml",
+      "section": "general",
+      "pub_time": 1797650028.0,
+      "pub_display": "12-19 11:13"
+    },
+    {
+      "index": 16,
+      "title": "西安赛格商场一男子坠亡，警方通报",
+      "summary": "西安赛格商场一男子坠亡，警方通报",
+      "text": "西安赛格商场一男子坠亡，警方通报",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797683641.565,
+      "pub_display": "12-19 20:34"
+    },
+    {
+      "index": 17,
+      "title": "2027年硕士研究生考试今日开考，这些新变化值得关注",
+      "summary": "2027 年硕士研究生考试今日开考，多项新变化",
+      "text": "2027 年硕士研究生考试今日开考，多项新变化",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797635042.492,
+      "pub_display": "12-19 07:04"
+    },
+    {
+      "index": 18,
+      "title": "泸州花坛藏尸案被告人陈某芬提起上诉，被害人儿子：二审即将开庭，正在赶往泸州",
+      "summary": "泸州花坛藏尸案被告人陈某芬提起上诉，被害人儿子称二审即将开庭",
+      "text": "泸州花坛藏尸案被告人陈某芬提起上诉，被害人儿子称二审即将开庭",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797664442.573,
+      "pub_display": "12-19 15:14"
+    }
+  ]
+}
