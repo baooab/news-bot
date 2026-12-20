@@ -1,0 +1,219 @@
+{
+  "series": "科技资讯",
+  "headline": "AI竞赛代价浮现，OpenAI贷款期限缩至3年",
+  "date": "2026-12-21",
+  "date_display": "2026年12月21日 星期一 农历冬月十三",
+  "weekday": "星期一",
+  "lunar": "农历冬月十三",
+  "overview": "本期主线是AI竞赛的代价与风险同时被摆上台面：OpenAI宣称证明BSD猜想核心秩命题，却也被曝贷款期限由5年缩至3年；苹果加码Siri智能体，澳大利亚内政部与Shelly Cloud同日遭黑客攻破。",
+  "generated_at": "2026-12-21 01:33:30",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "千禧难题有新进展？OpenAI宣称证明BSD猜想核心秩命题",
+      "summary": "OpenAI宣称证明BSD猜想核心秩命题，千禧难题出现新进展",
+      "text": "OpenAI宣称证明BSD猜想核心秩命题，千禧难题出现新进展",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8z0PBxZ7G4F",
+      "section": "tech",
+      "pub_time": 1797735130.0,
+      "pub_display": "12-20 10:52"
+    },
+    {
+      "index": 2,
+      "title": "OpenAI 被曝面临更严苛的融资条件，贷款期限由 5 年缩短至 3 年",
+      "summary": "OpenAI被曝融资条件收紧，贷款期限由5年缩短至3年",
+      "text": "OpenAI被曝融资条件收紧，贷款期限由5年缩短至3年",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/808.htm",
+      "section": "tech",
+      "pub_time": 1797736780.0,
+      "pub_display": "12-20 11:19"
+    },
+    {
+      "index": 3,
+      "title": "苹果研发新一代Siri AI智能体，目标服务10亿用户",
+      "summary": "苹果研发新一代 Siri AI智能体，目标服务10亿用户",
+      "text": "苹果研发新一代 Siri AI智能体，目标服务10亿用户",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8z0AR9652c6",
+      "section": "tech",
+      "pub_time": 1797721797.0,
+      "pub_display": "12-20 07:09"
+    },
+    {
+      "index": 4,
+      "title": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免",
+      "summary": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免",
+      "text": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8z0HfyUyyY6",
+      "section": "tech",
+      "pub_time": 1797728423.0,
+      "pub_display": "12-20 09:00"
+    },
+    {
+      "index": 5,
+      "title": "Shelly Cloud遭黑客攻击，账户数据库备份泄露",
+      "summary": "Shelly Cloud遭黑客攻击，账户数据库备份泄露",
+      "text": "Shelly Cloud遭黑客攻击，账户数据库备份泄露",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yx1l6Xtq2N",
+      "section": "tech",
+      "pub_time": 1797722541.0,
+      "pub_display": "12-20 07:22"
+    },
+    {
+      "index": 6,
+      "title": "知名键盘制造商 Keychron 官网下载链接遭篡改，官方紧急提醒卸载",
+      "summary": "Keychron官网下载链接遭篡改，官方紧急提醒用户卸载",
+      "text": "Keychron官网下载链接遭篡改，官方紧急提醒用户卸载",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/834.htm",
+      "section": "tech",
+      "pub_time": 1797747819.0,
+      "pub_display": "12-20 14:23"
+    },
+    {
+      "index": 7,
+      "title": "微信整治账号名称信息乱象：今年处置账号近 10 万个，涉及仿冒官方机构等",
+      "summary": "微信整治账号名称乱象，今年处置账号近10万个",
+      "text": "微信整治账号名称乱象，今年处置账号近10万个",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/771.htm",
+      "section": "tech",
+      "pub_time": 1797726030.0,
+      "pub_display": "12-20 08:20"
+    },
+    {
+      "index": 8,
+      "title": "国内首款20%浓度皮下注射人免疫球蛋白获批上市",
+      "summary": "国内首款20%浓度皮下注射人免疫球蛋白获批上市",
+      "text": "国内首款20%浓度皮下注射人免疫球蛋白获批上市",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yx1l6Xtq2T",
+      "section": "tech",
+      "pub_time": 1797724718.0,
+      "pub_display": "12-20 07:58"
+    },
+    {
+      "index": 9,
+      "title": "2025 年全行业新能源车险保费规模约 1900 亿元，占车险保费收入比重首次突破 20%",
+      "summary": "2025年新能源车险保费约1900亿元，占车险收入首破20%",
+      "text": "2025年新能源车险保费约1900亿元，占车险收入首破20%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/774.htm",
+      "section": "tech",
+      "pub_time": 1797726879.0,
+      "pub_display": "12-20 08:34"
+    },
+    {
+      "index": 10,
+      "title": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二",
+      "summary": "美国家庭AI付费占比年内翻倍，ChatGPT覆盖率超三分之二",
+      "text": "美国家庭AI付费占比年内翻倍，ChatGPT覆盖率超三分之二",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8yxWpcp7RWJ",
+      "section": "tech",
+      "pub_time": 1797730560.0,
+      "pub_display": "12-20 09:36"
+    },
+    {
+      "index": 11,
+      "title": "我国首列锂电池通用集装箱专列开行",
+      "summary": "我国首列锂电池通用集装箱专列开行",
+      "text": "我国首列锂电池通用集装箱专列开行",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752077.shtml",
+      "section": "tech",
+      "pub_time": 1797738109.0,
+      "pub_display": "12-20 11:41"
+    },
+    {
+      "index": 12,
+      "title": "国产 6000 米级电动作业级无人遥控潜水器进入研制阶段",
+      "summary": "国产6000米级电动作业级无人遥控潜水器进入研制阶段",
+      "text": "国产6000米级电动作业级无人遥控潜水器进入研制阶段",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/804.htm",
+      "section": "tech",
+      "pub_time": 1797734236.0,
+      "pub_display": "12-20 10:37"
+    },
+    {
+      "index": 13,
+      "title": "甘肃会宁震区搭建完成2200套板房",
+      "summary": "甘肃会宁震区搭建完成2200套板房，昼夜清障拓路",
+      "text": "甘肃会宁震区搭建完成2200套板房，昼夜清障拓路",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+      "section": "general",
+      "pub_time": 1797751439.0,
+      "pub_display": "12-20 15:23"
+    },
+    {
+      "index": 14,
+      "title": "两部门持续调度部署重点地区低温雨雪冰冻灾害防范应对工作",
+      "summary": "两部门持续调度部署重点地区低温雨雪冰冻灾害防范应对工作",
+      "text": "两部门持续调度部署重点地区低温雨雪冰冻灾害防范应对工作",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797772645.575,
+      "pub_display": "12-20 21:17"
+    },
+    {
+      "index": 15,
+      "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
+      "summary": "浙江56条水上客运航线因大风停航，141个涉水工程停工",
+      "text": "浙江56条水上客运航线因大风停航，141个涉水工程停工",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
+      "section": "general",
+      "pub_time": 1797743909.0,
+      "pub_display": "12-20 13:18"
+    },
+    {
+      "index": 16,
+      "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
+      "summary": "30万元拖拉机只卖19.8万元，跨省倒卖套取惠农补贴被曝光",
+      "text": "30万元拖拉机只卖19.8万元，跨省倒卖套取惠农补贴被曝光",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
+      "section": "general",
+      "pub_time": 1797741937.0,
+      "pub_display": "12-20 12:45"
+    },
+    {
+      "index": 17,
+      "title": "北京二环边“地下航站楼”主体完工，以后24分钟直达大兴机场",
+      "summary": "北京二环边地下航站楼主体完工，未来24分钟直达大兴机场",
+      "text": "北京二环边地下航站楼主体完工，未来24分钟直达大兴机场",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752016.shtml",
+      "section": "general",
+      "pub_time": 1797729262.0,
+      "pub_display": "12-20 09:14"
+    },
+    {
+      "index": 18,
+      "title": "央视解读“充电宝新规”：过渡期内乘坐境内航班仍可正常随身携带",
+      "summary": "民航局解读充电宝新规：过渡期内境内航班仍可正常携带",
+      "text": "民航局解读充电宝新规：过渡期内境内航班仍可正常携带",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/044/818.htm",
+      "section": "general",
+      "pub_time": 1797740993.0,
+      "pub_display": "12-20 12:29"
+    }
+  ]
+}
