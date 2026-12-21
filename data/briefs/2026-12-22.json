@@ -1,0 +1,221 @@
+{
+  "series": "科技资讯",
+  "headline": "AI算力美国占72%，中方回应芯片出口限制",
+  "date": "2026-12-22",
+  "date_display": "2026年12月22日 星期二 农历冬月十四",
+  "weekday": "星期二",
+  "lunar": "农历冬月十四",
+  "overview": "本期主线是AI算力与芯片管制同时收紧：全球AI算力美国占72%、中国仅10%，中方回应美方限制先进AI芯片出口。另一边，Anthropic遭英伟达、马斯克带头抵制，开源社区以「MIT+No Claude」许可证反击，800余个仓库已采用。",
+  "generated_at": "2026-12-22 05:22:23",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃",
+    "雷峰网"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "全球AI算力美国独占72%：中国仅10%，单卡性能是关键",
+      "summary": "全球AI算力美国独占72%、中国仅10%，单卡性能成差距关键",
+      "text": "全球AI算力美国独占72%、中国仅10%，单卡性能成差距关键",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8z2oVwZYiQl",
+      "section": "tech",
+      "pub_time": 1797860472.0,
+      "pub_display": "12-21 21:41"
+    },
+    {
+      "index": 2,
+      "title": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
+      "summary": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
+      "text": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4121162719547399",
+      "section": "tech",
+      "pub_time": 1797810982.468,
+      "pub_display": "12-21 07:56"
+    },
+    {
+      "index": 3,
+      "title": "中方回应美限制先进AI芯片出口",
+      "summary": "中方回应美限制先进AI芯片出口，算力管制再成焦点",
+      "text": "中方回应美限制先进AI芯片出口，算力管制再成焦点",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1797838208.131,
+      "pub_display": "12-21 15:30"
+    },
+    {
+      "index": 4,
+      "title": "Anthropic遭连夜拉黑，英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub",
+      "summary": "Anthropic遭连夜拉黑，英伟达马斯克带头抵制，MIT禁止 Claude屠榜 GitHub",
+      "text": "Anthropic遭连夜拉黑，英伟达马斯克带头抵制，MIT禁止 Claude屠榜 GitHub",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4121205029212169",
+      "section": "tech",
+      "pub_time": 1797811347.374,
+      "pub_display": "12-21 08:02"
+    },
+    {
+      "index": 5,
+      "title": "开源社区反击Anthropic，「MIT+No Claude」许可证爆火，800+仓库已采用",
+      "summary": "开源社区反击 Anthropic，「MIT+No Claude」许可证已有800+仓库采用",
+      "text": "开源社区反击 Anthropic，「MIT+No Claude」许可证已有800+仓库采用",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4120307215929608",
+      "section": "tech",
+      "pub_time": 1797810246.55,
+      "pub_display": "12-21 07:44"
+    },
+    {
+      "index": 6,
+      "title": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
+      "summary": "一场周六算力会议后，Gemini三位技术负责人相继离职",
+      "text": "一场周六算力会议后，Gemini三位技术负责人相继离职",
+      "source": "雷峰网",
+      "link": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html",
+      "section": "tech",
+      "pub_time": 1797816000.0,
+      "pub_display": "12-21 09:20"
+    },
+    {
+      "index": 7,
+      "title": "OpenAI 公布 GPT-Ada 芯片设计成果：90% 满足标准，吞吐量达参考核 5 倍",
+      "summary": "OpenAI公布GPT-Ada芯片设计成果：90%满足标准，吞吐量达参考核5倍",
+      "text": "OpenAI公布GPT-Ada芯片设计成果：90%满足标准，吞吐量达参考核5倍",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/399.htm",
+      "section": "tech",
+      "pub_time": 1797835031.0,
+      "pub_display": "12-21 14:37"
+    },
+    {
+      "index": 8,
+      "title": "奥特曼送圣诞大礼，ChatGPT接管Windows电脑，Codex额度回满",
+      "summary": "奥特曼送圣诞大礼：ChatGPT接管 Windows电脑，Codex额度回满",
+      "text": "奥特曼送圣诞大礼：ChatGPT接管 Windows电脑，Codex额度回满",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4121336880631814",
+      "section": "tech",
+      "pub_time": 1797822043.664,
+      "pub_display": "12-21 11:00"
+    },
+    {
+      "index": 9,
+      "title": "美团上线新版AI助手“小美”：可代用户下单和支付",
+      "summary": "美团上线新版AI助手「小美」，可代用户下单和支付",
+      "text": "美团上线新版AI助手「小美」，可代用户下单和支付",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8z2Db6qktcl",
+      "section": "tech",
+      "pub_time": 1797829927.0,
+      "pub_display": "12-21 13:12"
+    },
+    {
+      "index": 10,
+      "title": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "summary": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "text": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "source": "雷峰网",
+      "link": "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+      "section": "tech",
+      "pub_time": 1797813600.0,
+      "pub_display": "12-21 08:40"
+    },
+    {
+      "index": 11,
+      "title": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解",
+      "summary": "AT&T同意支付5900万美元，与43个州就两起数据泄露事件和解",
+      "text": "AT&T同意支付5900万美元，与43个州就两起数据泄露事件和解",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/414.htm",
+      "section": "tech",
+      "pub_time": 1797838915.0,
+      "pub_display": "12-21 15:41"
+    },
+    {
+      "index": 12,
+      "title": "Meta 被指下载盗版书训练 AI 时为“安娜的档案”做种，上传约 82TiB 数据",
+      "summary": "Meta被指下载盗版书训练AI时为「安娜的档案」做种，上传约82TiB数据",
+      "text": "Meta被指下载盗版书训练AI时为「安娜的档案」做种，上传约82TiB数据",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/045/410.htm",
+      "section": "tech",
+      "pub_time": 1797837408.0,
+      "pub_display": "12-21 15:16"
+    },
+    {
+      "index": 13,
+      "title": "北京警方：宜信实控人唐某等多名犯罪嫌疑人已被批捕",
+      "summary": "北京警方：宜信实控人唐某等多名犯罪嫌疑人已被批捕",
+      "text": "北京警方：宜信实控人唐某等多名犯罪嫌疑人已被批捕",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797845076.421,
+      "pub_display": "12-21 17:24"
+    },
+    {
+      "index": 14,
+      "title": "杭州接连查处涉烟花爆竹违法案件 查获1000余箱、总重超12吨",
+      "summary": "杭州接连查处涉烟花爆竹违法案件，查获1000余箱、总重超12吨",
+      "text": "杭州接连查处涉烟花爆竹违法案件，查获1000余箱、总重超12吨",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752586.shtml",
+      "section": "general",
+      "pub_time": 1797833691.0,
+      "pub_display": "12-21 14:14"
+    },
+    {
+      "index": 15,
+      "title": "寒潮减弱气温回升 京珠北高速解除管制恢复通行",
+      "summary": "寒潮减弱气温回升，京珠北高速解除管制恢复通行",
+      "text": "寒潮减弱气温回升，京珠北高速解除管制恢复通行",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752552.shtml",
+      "section": "general",
+      "pub_time": 1797834208.0,
+      "pub_display": "12-21 14:23"
+    },
+    {
+      "index": 16,
+      "title": "安理会通过决议，推荐波拉德担任联合国代理秘书长",
+      "summary": "",
+      "text": "安理会通过决议，推荐波拉德担任联合国代理秘书长",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797887308.135,
+      "pub_display": "12-22 05:08"
+    },
+    {
+      "index": 17,
+      "title": "荷兰沿海海平面上升速度加快，超过预期",
+      "summary": "",
+      "text": "荷兰沿海海平面上升速度加快，超过预期",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797886092.641,
+      "pub_display": "12-22 04:48"
+    },
+    {
+      "index": 18,
+      "title": "花5000元刷恶意差评就能逼一家店关门，黑灰产链条如何掐断",
+      "summary": "",
+      "text": "花5000元刷恶意差评就能逼一家店关门，黑灰产链条如何掐断",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1797871676.733,
+      "pub_display": "12-22 00:47"
+    }
+  ]
+}
