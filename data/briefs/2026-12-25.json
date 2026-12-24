@@ -1,0 +1,219 @@
+{
+  "series": "科技资讯",
+  "headline": "FCC实施新禁令，台积电产能利用率升至97%",
+  "date": "2026-12-25",
+  "date_display": "2026年12月25日 星期五 农历冬月十七",
+  "weekday": "星期五",
+  "lunar": "农历冬月十七",
+  "overview": "本期主线是算力与合规同时收紧：台积电2/3/5nm产能利用率升至97%，FCC新禁令让换标大疆无人机无法在美销售。华为乾崑智驾把80亿研发费用投向云端训练，供给与需求两端都在加码。",
+  "generated_at": "2026-12-25 03:19:19",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "FCC 实施新禁令，“换标”大疆无人机、相机无法在美国销售",
+      "summary": "FCC实施新禁令，换标大疆无人机与相机无法在美销售，出口合规再收紧",
+      "text": "FCC实施新禁令，换标大疆无人机与相机无法在美销售，出口合规再收紧",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/219.htm",
+      "section": "tech",
+      "pub_time": 1798093629.0,
+      "pub_display": "12-24 14:27"
+    },
+    {
+      "index": 2,
+      "title": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量",
+      "summary": "台积电产能利用率升至97%，2/3/5nm制程几乎无余量，先进制程供给吃紧",
+      "text": "台积电产能利用率升至97%，2/3/5nm制程几乎无余量，先进制程供给吃紧",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/221.htm",
+      "section": "tech",
+      "pub_time": 1798094329.0,
+      "pub_display": "12-24 14:38"
+    },
+    {
+      "index": 3,
+      "title": "机构预测三星2027年HBM营收份额反超SK海力士",
+      "summary": "机构预测三星2027年HBM营收份额反超SK海力士，HBM格局生变",
+      "text": "机构预测三星2027年HBM营收份额反超SK海力士，HBM格局生变",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8z6vlnv3JMI",
+      "section": "tech",
+      "pub_time": 1798112220.0,
+      "pub_display": "12-24 19:37"
+    },
+    {
+      "index": 4,
+      "title": "算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力",
+      "summary": "华为乾崑智驾2026年将80亿研发费用投入云端训练与算力，算力需求倍数级增长",
+      "text": "华为乾崑智驾2026年将80亿研发费用投入云端训练与算力，算力需求倍数级增长",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/206.htm",
+      "section": "tech",
+      "pub_time": 1798092558.0,
+      "pub_display": "12-24 14:09"
+    },
+    {
+      "index": 5,
+      "title": "中国空间站水资源闭合度达 96%，氧气已实现 100% 再生供应",
+      "summary": "中国空间站水资源闭合度达96%，氧气实现100%再生供应",
+      "text": "中国空间站水资源闭合度达96%，氧气实现100%再生供应",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/230.htm",
+      "section": "tech",
+      "pub_time": 1798096699.0,
+      "pub_display": "12-24 15:18"
+    },
+    {
+      "index": 6,
+      "title": "一箭三星：我国成功将遥感五十一号 01-03 星发射升空",
+      "summary": "我国一箭三星成功发射遥感五十一号01-03星",
+      "text": "我国一箭三星成功发射遥感五十一号01-03星",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/231.htm",
+      "section": "tech",
+      "pub_time": 1798096734.0,
+      "pub_display": "12-24 15:18"
+    },
+    {
+      "index": 7,
+      "title": "用 CPU 运行图形任务：谷歌开源 VROOOM Vulkan 驱动，支持 Linux 和 Android",
+      "summary": "谷歌开源VROOOM Vulkan驱动，支持用CPU运行图形任务，覆盖 Linux和 Android",
+      "text": "谷歌开源VROOOM Vulkan驱动，支持用CPU运行图形任务，覆盖 Linux和 Android",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/200.htm",
+      "section": "tech",
+      "pub_time": 1798090358.0,
+      "pub_display": "12-24 13:32"
+    },
+    {
+      "index": 8,
+      "title": "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白",
+      "summary": "MIT用细菌将塑料废弃物转化为维生素和牛肉蛋白，废塑料可制蛋白棒",
+      "text": "MIT用细菌将塑料废弃物转化为维生素和牛肉蛋白，废塑料可制蛋白棒",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/234.htm",
+      "section": "tech",
+      "pub_time": 1798097368.0,
+      "pub_display": "12-24 15:29"
+    },
+    {
+      "index": 9,
+      "title": "任天堂斥资 2.1 亿日元收购图像识别公司 PUX 股份，强化软件研发能力",
+      "summary": "任天堂斥资2.1亿日元收购图像识别公司PUX股份，强化软件研发能力",
+      "text": "任天堂斥资2.1亿日元收购图像识别公司PUX股份，强化软件研发能力",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/196.htm",
+      "section": "tech",
+      "pub_time": 1798089244.0,
+      "pub_display": "12-24 13:14"
+    },
+    {
+      "index": 10,
+      "title": "正式交付：华为联合中国移动子公司 Zong 建成巴基斯坦首个 5G 室内网络",
+      "summary": "华为联合中国移动子公司 Zong建成巴基斯坦首个5G室内网络并正式交付",
+      "text": "华为联合中国移动子公司 Zong建成巴基斯坦首个5G室内网络并正式交付",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/220.htm",
+      "section": "tech",
+      "pub_time": 1798093916.0,
+      "pub_display": "12-24 14:31"
+    },
+    {
+      "index": 11,
+      "title": "微信严打“有偿辅助解封”行为：兼职赚佣金可能成黑灰产帮凶",
+      "summary": "微信严打“有偿辅助解封”行为：兼职赚佣金可能成黑灰产帮凶",
+      "text": "微信严打“有偿辅助解封”行为：兼职赚佣金可能成黑灰产帮凶",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/207.htm",
+      "section": "tech",
+      "pub_time": 1798092588.0,
+      "pub_display": "12-24 14:09"
+    },
+    {
+      "index": 12,
+      "title": "抖音重拳出击：近一个月处置烟花爆竹类违规内容 5.7 万条、违规账号 720 个",
+      "summary": "抖音近一个月处置烟花爆竹类违规内容5.7万条、违规账号720个",
+      "text": "抖音近一个月处置烟花爆竹类违规内容5.7万条、违规账号720个",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/179.htm",
+      "section": "tech",
+      "pub_time": 1798083105.0,
+      "pub_display": "12-24 11:31"
+    },
+    {
+      "index": 13,
+      "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+      "summary": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+      "text": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798075069.724,
+      "pub_display": "12-24 09:17"
+    },
+    {
+      "index": 14,
+      "title": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
+      "summary": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
+      "text": "今年育儿补贴已发放超过2900万人，明年1月4日开启新一年度申请",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798070546.662,
+      "pub_display": "12-24 08:02"
+    },
+    {
+      "index": 15,
+      "title": "北京地铁22号线周六通车",
+      "summary": "北京地铁22号线周六通车",
+      "text": "北京地铁22号线周六通车",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754445.shtml",
+      "section": "general",
+      "pub_time": 1798092074.0,
+      "pub_display": "12-24 14:01"
+    },
+    {
+      "index": 16,
+      "title": "西渝高铁康渝段开始铺轨，建成后西安至重庆从 6 小时缩短至 2.5 小时",
+      "summary": "西渝高铁康渝段开始铺轨，建成后西安至重庆从6小时缩短至2.5小时",
+      "text": "西渝高铁康渝段开始铺轨，建成后西安至重庆从6小时缩短至2.5小时",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/176.htm",
+      "section": "general",
+      "pub_time": 1798082524.0,
+      "pub_display": "12-24 11:22"
+    },
+    {
+      "index": 17,
+      "title": "西藏帕孜水利枢纽下闸蓄水 设计灌溉面积4.28万亩",
+      "summary": "西藏帕孜水利枢纽下闸蓄水，设计灌溉面积4.28万亩",
+      "text": "西藏帕孜水利枢纽下闸蓄水，设计灌溉面积4.28万亩",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754366.shtml",
+      "section": "general",
+      "pub_time": 1798090242.0,
+      "pub_display": "12-24 13:30"
+    },
+    {
+      "index": 18,
+      "title": "海南“六水共治”五年收官：劣Ⅴ类断面清零，城市黑臭水体消除",
+      "summary": "海南六水共治五年收官：劣Ⅴ类断面清零，城市黑臭水体消除",
+      "text": "海南六水共治五年收官：劣Ⅴ类断面清零，城市黑臭水体消除",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754382.shtml",
+      "section": "general",
+      "pub_time": 1798092285.0,
+      "pub_display": "12-24 14:04"
+    }
+  ]
+}
