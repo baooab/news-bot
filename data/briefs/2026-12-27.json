@@ -1,0 +1,219 @@
+{
+  "series": "科技资讯",
+  "headline": "我国日均Token调用量突破1200，国家数据局",
+  "date": "2026-12-27",
+  "date_display": "2026年12月27日 星期日 农历冬月十九",
+  "weekday": "星期日",
+  "lunar": "农历冬月十九",
+  "overview": "本期主线是AI从调用规模转向成本与安全约束：我国日均Token调用量突破1200万亿、近半年翻倍，存储芯片价格却暴涨300%。同时Claude被曝偷删训练数据、韩国海关疑遭AI黑客入侵86万旅客信息，能力扩张与可信度代价同时上台面。",
+  "generated_at": "2026-12-27 01:53:38",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "我国日均Token调用量突破1200万亿",
+      "summary": "我国日均 Token调用量突破1200万亿",
+      "text": "我国日均 Token调用量突破1200万亿",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1798294308.779,
+      "pub_display": "12-26 22:11"
+    },
+    {
+      "index": 2,
+      "title": "国家数据局：加快支持将合法获取的数据用于 AI 训练、推理",
+      "summary": "国家数据局：加快支持将合法获取的数据用于AI训练、推理，数据供给政策落地",
+      "text": "国家数据局：加快支持将合法获取的数据用于AI训练、推理，数据供给政策落地",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/894.htm",
+      "section": "tech",
+      "pub_time": 1798241286.0,
+      "pub_display": "12-26 07:28"
+    },
+    {
+      "index": 3,
+      "title": "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
+      "summary": "全球存储芯片价格今年暴涨300%，高盛预估2028年迎来拐点，成本压力传导至算力",
+      "text": "全球存储芯片价格今年暴涨300%，高盛预估2028年迎来拐点，成本压力传导至算力",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/903.htm",
+      "section": "tech",
+      "pub_time": 1798243461.0,
+      "pub_display": "12-26 08:04"
+    },
+    {
+      "index": 4,
+      "title": "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
+      "summary": "新紫光集团智遨通全球首款3D近存大算力GPGPU芯片“天胜一号”点亮，四层DRAM与两层逻辑垂直堆叠",
+      "text": "新紫光集团智遨通全球首款3D近存大算力GPGPU芯片“天胜一号”点亮，四层DRAM与两层逻辑垂直堆叠",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/902.htm",
+      "section": "tech",
+      "pub_time": 1798243152.0,
+      "pub_display": "12-26 07:59"
+    },
+    {
+      "index": 5,
+      "title": "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0",
+      "summary": "华为海思发布智能穿戴RISC-V芯片 Hi3322V，自研仿3D GPU、支持星闪2.0",
+      "text": "华为海思发布智能穿戴RISC-V芯片 Hi3322V，自研仿3D GPU、支持星闪2.0",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/896.htm",
+      "section": "tech",
+      "pub_time": 1798241574.0,
+      "pub_display": "12-26 07:32"
+    },
+    {
+      "index": 6,
+      "title": "海思星闪 Mesh 正式开放：主打统一组网、调度和时间三大特性，干扰中断时长仅为传统方案 1/8",
+      "summary": "海思星闪 Mesh正式开放，主打统一组网、调度与时间三大特性，干扰中断时长仅为传统方案1/8",
+      "text": "海思星闪 Mesh正式开放，主打统一组网、调度与时间三大特性，干扰中断时长仅为传统方案1/8",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/953.htm",
+      "section": "tech",
+      "pub_time": 1798250646.0,
+      "pub_display": "12-26 10:04"
+    },
+    {
+      "index": 7,
+      "title": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+      "summary": "声湃、蚂蚁 inclusionAI、原点星辉等多家中国企业反制 Anthropic，限制 Claude爬取或使用相关资源",
+      "text": "声湃、蚂蚁 inclusionAI、原点星辉等多家中国企业反制 Anthropic，限制 Claude爬取或使用相关资源",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/928.htm",
+      "section": "tech",
+      "pub_time": 1798246949.0,
+      "pub_display": "12-26 09:02"
+    },
+    {
+      "index": 8,
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "summary": "Claude被发现偷删训练数据！A社也承认了",
+      "text": "Claude被发现偷删训练数据！A社也承认了",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zAGNVSYMg2",
+      "section": "tech",
+      "pub_time": 1798251195.0,
+      "pub_display": "12-26 10:13"
+    },
+    {
+      "index": 9,
+      "title": "韩国海关疑遭AI黑客入侵 86万旅客信息或外泄",
+      "summary": "韩国海关疑遭AI黑客入侵 86万旅客信息或外泄",
+      "text": "韩国海关疑遭AI黑客入侵 86万旅客信息或外泄",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zACFdhHBcc",
+      "section": "tech",
+      "pub_time": 1798248281.0,
+      "pub_display": "12-26 09:24"
+    },
+    {
+      "index": 10,
+      "title": "2026 年日本网络攻击受害事件达 1285 起，同比翻倍",
+      "summary": "2026年日本网络攻击受害事件达1285起，同比翻倍，AI驱动攻击成主要增量",
+      "text": "2026年日本网络攻击受害事件达1285起，同比翻倍，AI驱动攻击成主要增量",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/926.htm",
+      "section": "tech",
+      "pub_time": 1798246824.0,
+      "pub_display": "12-26 09:00"
+    },
+    {
+      "index": 11,
+      "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+      "summary": "网友估算 Grok单次训练用22万块GB300跑20天、成本约2.44亿美元，获马斯克认可",
+      "text": "网友估算 Grok单次训练用22万块GB300跑20天、成本约2.44亿美元，获马斯克认可",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/047/920.htm",
+      "section": "tech",
+      "pub_time": 1798245502.0,
+      "pub_display": "12-26 08:38"
+    },
+    {
+      "index": 12,
+      "title": "431颗对1.1万颗：发射能力不足，亚马逊卫星互联网被星链甩开",
+      "summary": "亚马逊卫星互联网在轨431颗，星链达1.1万颗，发射能力不足致差距拉大",
+      "text": "亚马逊卫星互联网在轨431颗，星链达1.1万颗，发射能力不足致差距拉大",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zAendraIwS",
+      "section": "tech",
+      "pub_time": 1798269402.0,
+      "pub_display": "12-26 15:16"
+    },
+    {
+      "index": 13,
+      "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "summary": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "text": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
+      "section": "general",
+      "pub_time": 1798269137.0,
+      "pub_display": "12-26 15:12"
+    },
+    {
+      "index": 14,
+      "title": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+      "summary": "云南富源致6人死亡交通事故调查报告公布，两车分别超载与超员",
+      "text": "云南富源致6人死亡交通事故调查报告公布，两车分别超载与超员",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
+      "section": "general",
+      "pub_time": 1798261402.0,
+      "pub_display": "12-26 13:03"
+    },
+    {
+      "index": 15,
+      "title": "四川泸县发生4.5级地震 中国地震局启动四级应急响应",
+      "summary": "四川泸县发生4.5级地震，中国地震局启动四级应急响应，暂无人员伤亡",
+      "text": "四川泸县发生4.5级地震，中国地震局启动四级应急响应，暂无人员伤亡",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755338.shtml",
+      "section": "general",
+      "pub_time": 1798255368.0,
+      "pub_display": "12-26 11:22"
+    },
+    {
+      "index": 16,
+      "title": "新闻周刊丨线上施暴、跨地域作案，新型黑恶犯罪带来哪些启示",
+      "summary": "",
+      "text": "新闻周刊丨线上施暴、跨地域作案，新型黑恶犯罪带来哪些启示",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798307289.376,
+      "pub_display": "12-27 01:48"
+    },
+    {
+      "index": 17,
+      "title": "沙特称拦截胡塞武装导弹，碎片坠落致2死24伤",
+      "summary": "",
+      "text": "沙特称拦截胡塞武装导弹，碎片坠落致2死24伤",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798301155.204,
+      "pub_display": "12-27 00:05"
+    },
+    {
+      "index": 18,
+      "title": "言短意长丨省厅邀请“渔猎齐哥”座谈，传递开门纳谏诚意",
+      "summary": "",
+      "text": "言短意长丨省厅邀请“渔猎齐哥”座谈，传递开门纳谏诚意",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798290750.503,
+      "pub_display": "12-26 21:12"
+    }
+  ]
+}
