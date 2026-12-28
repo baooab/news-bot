@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "OpenAI被曝计划明年对外销售自研，英伟达重组AI芯片测试部门",
+  "date": "2026-12-29",
+  "date_display": "2026年12月29日 星期二 农历冬月廿一",
+  "weekday": "星期二",
+  "lunar": "农历冬月廿一",
+  "overview": "本期主线是AI算力与资本的双向扩张：OpenAI被曝明年对外销售自研芯片，英伟达重组测试部门并研发2万亿参数Nemotron模型，卫蓝新能源完成约20亿元融资。但扩张的代价同时浮现——多家银行提示银企直连端口资金风险，金蝶客户被转走数百万元至数千万元。",
+  "generated_at": "2026-12-29 07:06:17",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+      "summary": "OpenAI被曝计划明年对外销售自研芯片，广告收入预计可覆盖全球免费用户成本",
+      "text": "OpenAI被曝计划明年对外销售自研芯片，广告收入预计可覆盖全球免费用户成本",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/782.htm",
+      "section": "tech",
+      "pub_time": 1798439136.0,
+      "pub_display": "12-28 14:25"
+    },
+    {
+      "index": 2,
+      "title": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升",
+      "summary": "英伟达重组AI芯片测试部门，应对GPU设计复杂度持续上升",
+      "text": "英伟达重组AI芯片测试部门，应对GPU设计复杂度持续上升",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/709.htm",
+      "section": "tech",
+      "pub_time": 1798425066.0,
+      "pub_display": "12-28 10:31"
+    },
+    {
+      "index": 3,
+      "title": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+      "summary": "英伟达研究员透露正研发2万亿参数旗舰 Nemotron模型，预计2027年发布",
+      "text": "英伟达研究员透露正研发2万亿参数旗舰 Nemotron模型，预计2027年发布",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/780.htm",
+      "section": "tech",
+      "pub_time": 1798438039.0,
+      "pub_display": "12-28 14:07"
+    },
+    {
+      "index": 4,
+      "title": "固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre-IPO 轮融资",
+      "summary": "固态电池独角兽卫蓝新能源完成约20亿元 Pre-IPO轮融资",
+      "text": "固态电池独角兽卫蓝新能源完成约20亿元 Pre-IPO轮融资",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/809.htm",
+      "section": "tech",
+      "pub_time": 1798442387.0,
+      "pub_display": "12-28 15:19"
+    },
+    {
+      "index": 5,
+      "title": "腾讯混元发布物理世界智能体Hypa",
+      "summary": "腾讯混元发布物理世界智能体 Hypa",
+      "text": "腾讯混元发布物理世界智能体 Hypa",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zEVbgVvwYy",
+      "section": "tech",
+      "pub_time": 1798469301.0,
+      "pub_display": "12-28 22:48"
+    },
+    {
+      "index": 6,
+      "title": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+      "summary": "宇树全开源 Unitree Dex5-S转笔与遥操新技能",
+      "text": "宇树全开源 Unitree Dex5-S转笔与遥操新技能",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/648.htm",
+      "section": "tech",
+      "pub_time": 1798423147.0,
+      "pub_display": "12-28 09:59"
+    },
+    {
+      "index": 7,
+      "title": "中国博士生蔡泽凡团队推出LastKV大模型缓存技术",
+      "summary": "中国博士生蔡泽凡团队推出 LastKV大模型缓存技术",
+      "text": "中国博士生蔡泽凡团队推出 LastKV大模型缓存技术",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zDqOyIFDVu",
+      "section": "tech",
+      "pub_time": 1798442468.0,
+      "pub_display": "12-28 15:21"
+    },
+    {
+      "index": 8,
+      "title": "图灵量子发布QuSlim 1.0，推理成本降低约20%",
+      "summary": "图灵量子发布 QuSlim 1.0，量子算法助力大模型推理成本降低约20%",
+      "text": "图灵量子发布 QuSlim 1.0，量子算法助力大模型推理成本降低约20%",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zENDvcSwtt",
+      "section": "tech",
+      "pub_time": 1798464657.0,
+      "pub_display": "12-28 21:30"
+    },
+    {
+      "index": 9,
+      "title": "中国博士生给AI开发“减肥药”，能帮DeepSeek省出10万块1TB硬盘",
+      "summary": "中国博士生为AI开发“减肥药”，可帮 DeepSeek省出10万块1TB硬盘",
+      "text": "中国博士生为AI开发“减肥药”，可帮 DeepSeek省出10万块1TB硬盘",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4131566648041990",
+      "section": "tech",
+      "pub_time": 1798445751.599,
+      "pub_display": "12-28 16:15"
+    },
+    {
+      "index": 10,
+      "title": "南京启动首批词元券（Token 券）兑付，单个主体最高补贴 500 万元",
+      "summary": "南京启动首批词元券（Token券）兑付，单个主体最高补贴500万元",
+      "text": "南京启动首批词元券（Token券）兑付，单个主体最高补贴500万元",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/720.htm",
+      "section": "tech",
+      "pub_time": 1798428514.0,
+      "pub_display": "12-28 11:28"
+    },
+    {
+      "index": 11,
+      "title": "多家银行提示企业资金安全风险，银企直连端口成排查重点",
+      "summary": "多家银行提示企业资金安全风险，银企直连端口成排查重点",
+      "text": "多家银行提示企业资金安全风险，银企直连端口成排查重点",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zDqOyIFDVj",
+      "section": "tech",
+      "pub_time": 1798435020.0,
+      "pub_display": "12-28 13:17"
+    },
+    {
+      "index": 12,
+      "title": "金蝶内部人士：已有数家规模较大的客户被转走数百万元至数千万元资金",
+      "summary": "金蝶内部人士称已有数家规模较大客户被转走数百万元至数千万元资金",
+      "text": "金蝶内部人士称已有数家规模较大客户被转走数百万元至数千万元资金",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zDv2aMM9PP",
+      "section": "tech",
+      "pub_time": 1798437846.0,
+      "pub_display": "12-28 14:04"
+    },
+    {
+      "index": 13,
+      "title": "陕西吴堡县一中学教师坠楼身亡，官方通报",
+      "summary": "陕西吴堡县一中学教师坠楼身亡，官方通报",
+      "text": "陕西吴堡县一中学教师坠楼身亡，官方通报",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798468088.969,
+      "pub_display": "12-28 22:28"
+    },
+    {
+      "index": 14,
+      "title": "打假网红“铁头”敲诈勒索案二审维持原判，获刑 8 年",
+      "summary": "打假网红“铁头”敲诈勒索案二审维持原判，获刑8年",
+      "text": "打假网红“铁头”敲诈勒索案二审维持原判，获刑8年",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/760.htm",
+      "section": "general",
+      "pub_time": 1798431367.0,
+      "pub_display": "12-28 12:16"
+    },
+    {
+      "index": 15,
+      "title": "河南省科学院院长徐红星被查，2017年曾当选中科院院士",
+      "summary": "河南省科学院院长徐红星被查，2017年曾当选中科院院士",
+      "text": "河南省科学院院长徐红星被查，2017年曾当选中科院院士",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798424908.259,
+      "pub_display": "12-28 10:28"
+    },
+    {
+      "index": 16,
+      "title": "“全国首例反强拆致人死亡被判正当防卫案”当事人获国家赔偿76万余元",
+      "summary": "“全国首例反强拆致人死亡被判正当防卫案”当事人获国家赔偿76万余元",
+      "text": "“全国首例反强拆致人死亡被判正当防卫案”当事人获国家赔偿76万余元",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798438928.94,
+      "pub_display": "12-28 14:22"
+    },
+    {
+      "index": 17,
+      "title": "新版《生物降解塑料购物袋》国标 2027 年 1 月 1 日起实施，细化标识与降解性能要求",
+      "summary": "新版《生物降解塑料购物袋》国标2027年1月1日起实施，细化标识与降解性能要求",
+      "text": "新版《生物降解塑料购物袋》国标2027年1月1日起实施，细化标识与降解性能要求",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/048/620.htm",
+      "section": "general",
+      "pub_time": 1798422473.0,
+      "pub_display": "12-28 09:47"
+    },
+    {
+      "index": 18,
+      "title": "贵州实现51个行业3676个事项“全省通办”",
+      "summary": "贵州实现51个行业3676个事项“全省通办”",
+      "text": "贵州实现51个行业3676个事项“全省通办”",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-28/10756193.shtml",
+      "section": "general",
+      "pub_time": 1798430835.0,
+      "pub_display": "12-28 12:07"
+    }
+  ]
+}
