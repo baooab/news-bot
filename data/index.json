@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-29 22:25:21",
-  "total": 170,
+  "updated_at": "2026-12-30 04:32:58",
+  "total": 171,
   "briefs": [
+    {
+      "date": "2026-12-30",
+      "display": "2026年12月30日 星期三",
+      "series": "科技资讯",
+      "headline": "谷歌Gemini 4测试环境遭入侵，谷歌遭黑客入侵",
+      "count": 18,
+      "tech_quota": 12,
+      "general_quota": 6,
+      "sources": [
+        "36氪",
+        "IT之家",
+        "Solidot",
+        "中新网",
+        "凤凰科技",
+        "澎湃"
+      ]
+    },
     {
       "date": "2026-12-29",
       "display": "2026年12月29日 星期二",

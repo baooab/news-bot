@@ -1,0 +1,221 @@
+{
+  "series": "科技资讯",
+  "headline": "谷歌Gemini 4测试环境遭入侵，谷歌遭黑客入侵",
+  "date": "2026-12-30",
+  "date_display": "2026年12月30日 星期三 农历冬月廿二",
+  "weekday": "星期三",
+  "lunar": "农历冬月廿二",
+  "overview": "本期主线是AI扩张的代价集中显形：谷歌Gemini 4两款模型代码被窃，AI辅助攻击已迫使银行增设网安部门；同时手机涨价潮下千元机近乎消失，高盛预计美国AI年化支出明年达1.4万亿美元。",
+  "generated_at": "2026-12-30 04:32:58",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "Solidot",
+    "中新网",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查",
+      "summary": "谷歌 Gemini 4测试环境遭入侵，Carbon、Hydrogen部分模型代码被窃，正配合执法部门调查",
+      "text": "谷歌 Gemini 4测试环境遭入侵，Carbon、Hydrogen部分模型代码被窃，正配合执法部门调查",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/424.htm",
+      "section": "tech",
+      "pub_time": 1798525742.0,
+      "pub_display": "12-29 14:29"
+    },
+    {
+      "index": 2,
+      "title": "谷歌遭黑客入侵，两款Gemini 4大模型代码被盗",
+      "summary": "谷歌遭黑客入侵，两款 Gemini 4大模型代码被盗",
+      "text": "谷歌遭黑客入侵，两款 Gemini 4大模型代码被盗",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zGA1c5ECUH",
+      "section": "tech",
+      "pub_time": 1798555495.0,
+      "pub_display": "12-29 22:44"
+    },
+    {
+      "index": 3,
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "summary": "谷歌确认 Gemini 4 Hydrogen与 Carbon代码被盗，正与执法部门合作调查",
+      "text": "谷歌确认 Gemini 4 Hydrogen与 Carbon代码被盗，正与执法部门合作调查",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86291",
+      "section": "tech",
+      "pub_time": 1798527769.0,
+      "pub_display": "12-29 15:02"
+    },
+    {
+      "index": 4,
+      "title": "AI正在引爆网络安全需求",
+      "summary": "AI正在引爆网络安全需求",
+      "text": "AI正在引爆网络安全需求",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4132600211744257",
+      "section": "tech",
+      "pub_time": 1798507936.959,
+      "pub_display": "12-29 09:32"
+    },
+    {
+      "index": 5,
+      "title": "AI辅助网络攻击对银行业冲击有多大？有银行拟设专门部门，网安投入或增加",
+      "summary": "AI辅助网络攻击冲击银行业，有银行拟设专门部门，网安投入或增加",
+      "text": "AI辅助网络攻击冲击银行业，有银行拟设专门部门，网安投入或增加",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1798552003.599,
+      "pub_display": "12-29 21:46"
+    },
+    {
+      "index": 6,
+      "title": "手机涨价潮下千元机近乎消失，2026年出货量创新低",
+      "summary": "手机涨价潮下千元机近乎消失，2026年出货量创新低，存储涨价传导至终端",
+      "text": "手机涨价潮下千元机近乎消失，2026年出货量创新低，存储涨价传导至终端",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zDqOyIFDX7",
+      "section": "tech",
+      "pub_time": 1798524546.0,
+      "pub_display": "12-29 14:09"
+    },
+    {
+      "index": 7,
+      "title": "高盛预计美国AI年化支出明年达1.4万亿美元",
+      "summary": "高盛预计美国AI年化支出明年达1.4万亿美元，资本开支继续攀升",
+      "text": "高盛预计美国AI年化支出明年达1.4万亿美元，资本开支继续攀升",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zDqOyIFDWp",
+      "section": "tech",
+      "pub_time": 1798521600.0,
+      "pub_display": "12-29 13:20"
+    },
+    {
+      "index": 8,
+      "title": "日媒：中国AI向华为半导体集结，昇腾代工厂开工率达97%",
+      "summary": "日媒：中国AI向华为半导体集结，昇腾代工厂开工率达97%",
+      "text": "日媒：中国AI向华为半导体集结，昇腾代工厂开工率达97%",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zFP0nlXOMj",
+      "section": "tech",
+      "pub_time": 1798516706.0,
+      "pub_display": "12-29 11:58"
+    },
+    {
+      "index": 9,
+      "title": "摩尔线程创始人称中美AI算力1:7，差距要靠芯片填补",
+      "summary": "摩尔线程创始人称中美AI算力1:7，差距要靠芯片填补",
+      "text": "摩尔线程创始人称中美AI算力1:7，差距要靠芯片填补",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zDqOyIFDWb",
+      "section": "tech",
+      "pub_time": 1798515633.0,
+      "pub_display": "12-29 11:40"
+    },
+    {
+      "index": 10,
+      "title": "上海：建设面向智能体的词元（Token）工厂",
+      "summary": "上海：建设面向智能体的词元（Token）工厂，算力基础设施向智能体倾斜",
+      "text": "上海：建设面向智能体的词元（Token）工厂，算力基础设施向智能体倾斜",
+      "source": "澎湃",
+      "link": "",
+      "section": "tech",
+      "pub_time": 1798512877.134,
+      "pub_display": "12-29 10:54"
+    },
+    {
+      "index": 11,
+      "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+      "summary": "腾讯推出个人AI助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果及安卓应用商店",
+      "text": "腾讯推出个人AI助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果及安卓应用商店",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/362.htm",
+      "section": "tech",
+      "pub_time": 1798515680.0,
+      "pub_display": "12-29 11:41"
+    },
+    {
+      "index": 12,
+      "title": "字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成",
+      "summary": "字节跳动发布 SeedWorld世界模型：支持4D场景构建、子弹时间及多视角生成",
+      "text": "字节跳动发布 SeedWorld世界模型：支持4D场景构建、子弹时间及多视角生成",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/429.htm",
+      "section": "tech",
+      "pub_time": 1798527234.0,
+      "pub_display": "12-29 14:53"
+    },
+    {
+      "index": 13,
+      "title": "2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入国补范围",
+      "summary": "2027年“两新”政策上新，新闻联播明确手机等品类不再进入国补范围",
+      "text": "2027年“两新”政策上新，新闻联播明确手机等品类不再进入国补范围",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/394.htm",
+      "section": "general",
+      "pub_time": 1798518365.0,
+      "pub_display": "12-29 12:26"
+    },
+    {
+      "index": 14,
+      "title": "视频存储时间不应少于 90 天，停车场信息联网通用技术要求国标发布",
+      "summary": "停车场信息联网通用技术要求国标发布，视频存储时间不应少于90天",
+      "text": "停车场信息联网通用技术要求国标发布，视频存储时间不应少于90天",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/384.htm",
+      "section": "general",
+      "pub_time": 1798516307.0,
+      "pub_display": "12-29 11:51"
+    },
+    {
+      "index": 15,
+      "title": "衡港高铁开通运营：衡水北至黄骅港站最快 1 小时 41 分钟可达",
+      "summary": "衡港高铁开通运营：衡水北至黄骅港站最快1小时41分钟可达",
+      "text": "衡港高铁开通运营：衡水北至黄骅港站最快1小时41分钟可达",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/393.htm",
+      "section": "general",
+      "pub_time": 1798518325.0,
+      "pub_display": "12-29 12:25"
+    },
+    {
+      "index": 16,
+      "title": "丹凤教体局通报“疑似学生欺负教师”事件：一学生课堂睡觉不服批评，和两名同学让老师不要上报并追缠至讲台角落",
+      "summary": "丹凤教体局通报“疑似学生欺负教师”事件：一学生课堂睡觉不服批评，和两名同学追缠至讲台角落",
+      "text": "丹凤教体局通报“疑似学生欺负教师”事件：一学生课堂睡觉不服批评，和两名同学追缠至讲台角落",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798515116.037,
+      "pub_display": "12-29 11:31"
+    },
+    {
+      "index": 17,
+      "title": "黑龙江发布道路结冰预报 多地将出现结冰或积雪",
+      "summary": "黑龙江发布道路结冰预报，多地将出现结冰或积雪",
+      "text": "黑龙江发布道路结冰预报，多地将出现结冰或积雪",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756934.shtml",
+      "section": "general",
+      "pub_time": 1798528844.0,
+      "pub_display": "12-29 15:20"
+    },
+    {
+      "index": 18,
+      "title": "四川电网12项迎峰度冬重点工程全部进入试运行",
+      "summary": "四川电网12项迎峰度冬重点工程全部进入试运行",
+      "text": "四川电网12项迎峰度冬重点工程全部进入试运行",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756834.shtml",
+      "section": "general",
+      "pub_time": 1798516591.0,
+      "pub_display": "12-29 11:56"
+    }
+  ]
+}
