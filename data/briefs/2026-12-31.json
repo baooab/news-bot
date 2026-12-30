@@ -1,0 +1,219 @@
+{
+  "series": "科技资讯",
+  "headline": "智谱发布3万亿参数旗舰模型，谷歌以7000亿美元AI算力投入追击",
+  "date": "2026-12-31",
+  "date_display": "2026年12月31日 星期四 农历冬月廿三",
+  "weekday": "星期四",
+  "lunar": "农历冬月廿三",
+  "overview": "本期主线是国产大模型与算力的双线推进：智谱3万亿参数GLM-5.5发布、DeepSeek拿下中国大模型市场半壁江山，同时摩尔线程MTT S180跑分逼近RTX 5060。矛盾在于AI代币消费量升价跌、模型价格战持续，而谷歌7000亿美元算力投入与数据中心日耗水抵6500户家庭，扩张代价同步浮现。",
+  "generated_at": "2026-12-31 03:59:04",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "中新网",
+    "凤凰科技"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "3万亿参数，国产大模型新旗舰GLM-5.5性能大幅领先",
+      "summary": "智谱发布3万亿参数旗舰模型GLM-5.5，性能大幅领先，国产大模型参数规模再上台阶",
+      "text": "智谱发布3万亿参数旗舰模型GLM-5.5，性能大幅领先，国产大模型参数规模再上台阶",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zFhesVAFql",
+      "section": "tech",
+      "pub_time": 1798637611.0,
+      "pub_display": "12-30 21:33"
+    },
+    {
+      "index": 2,
+      "title": "谷歌芯片追击英伟达，7000亿AI算力星战开打",
+      "summary": "谷歌以7000亿美元AI算力投入追击英伟达，芯片与算力军备竞赛升级",
+      "text": "谷歌以7000亿美元AI算力投入追击英伟达，芯片与算力军备竞赛升级",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4133966429480449",
+      "section": "tech",
+      "pub_time": 1798590574.148,
+      "pub_display": "12-30 08:29"
+    },
+    {
+      "index": 3,
+      "title": "DeepSeek拿下半壁江山：中国大模型开始反攻",
+      "summary": "DeepSeek拿下中国大模型市场半壁江山，国产模型份额与调用量同步反攻",
+      "text": "DeepSeek拿下中国大模型市场半壁江山，国产模型份额与调用量同步反攻",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4133388821111554",
+      "section": "tech",
+      "pub_time": 1798589657.991,
+      "pub_display": "12-30 08:14"
+    },
+    {
+      "index": 4,
+      "title": "AI代币消费“量升价跌”模型开发商大打价格战",
+      "summary": "AI代币消费呈现量升价跌，模型开发商大打价格战，推理成本持续下探",
+      "text": "AI代币消费呈现量升价跌，模型开发商大打价格战，推理成本持续下探",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zHPOfptl1n",
+      "section": "tech",
+      "pub_time": 1798620840.0,
+      "pub_display": "12-30 16:54"
+    },
+    {
+      "index": 5,
+      "title": "4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%",
+      "summary": "工信部披露前11个月移动互联网流量达4187亿GB，同比增长16.7%",
+      "text": "工信部披露前11个月移动互联网流量达4187亿GB，同比增长16.7%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/063.htm",
+      "section": "tech",
+      "pub_time": 1798618721.0,
+      "pub_display": "12-30 16:18"
+    },
+    {
+      "index": 6,
+      "title": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布",
+      "summary": "智谱等国产大模型企业正推进国产芯片适配，近期将有进展发布",
+      "text": "智谱等国产大模型企业正推进国产芯片适配，近期将有进展发布",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/053.htm",
+      "section": "tech",
+      "pub_time": 1798614316.0,
+      "pub_display": "12-30 15:05"
+    },
+    {
+      "index": 7,
+      "title": "最强国产显卡：摩尔线程 MTT S180 初测 3DMark Speedway，跑分接近 RTX 5060",
+      "summary": "摩尔线程MTT S180初测3DMark Speedway跑分接近RTX 5060，国产显卡性能逼近主流",
+      "text": "摩尔线程MTT S180初测3DMark Speedway跑分接近RTX 5060，国产显卡性能逼近主流",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/982.htm",
+      "section": "tech",
+      "pub_time": 1798598229.0,
+      "pub_display": "12-30 10:37"
+    },
+    {
+      "index": 8,
+      "title": "小米发布新一代机器人基座模型 Xiaomi-Robotics-2",
+      "summary": "小米发布新一代机器人基座模型 Xiaomi-Robotics-2，雷军称将全面开源",
+      "text": "小米发布新一代机器人基座模型 Xiaomi-Robotics-2，雷军称将全面开源",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zHFajioMdB",
+      "section": "tech",
+      "pub_time": 1798613666.0,
+      "pub_display": "12-30 14:54"
+    },
+    {
+      "index": 9,
+      "title": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型",
+      "summary": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个真实场景开箱即用具身模型",
+      "text": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个真实场景开箱即用具身模型",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/986.htm",
+      "section": "tech",
+      "pub_time": 1798599176.0,
+      "pub_display": "12-30 10:52"
+    },
+    {
+      "index": 10,
+      "title": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑",
+      "summary": "字节TRAE Agent Team支持本地运行，可直接访问本地文件与工具并连接多台电脑",
+      "text": "字节TRAE Agent Team支持本地运行，可直接访问本地文件与工具并连接多台电脑",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/050.htm",
+      "section": "tech",
+      "pub_time": 1798612919.0,
+      "pub_display": "12-30 14:41"
+    },
+    {
+      "index": 11,
+      "title": "中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题",
+      "summary": "中科院研发自进化元求解器，引入AI大语言模型智能体自主设计优化算法，一套算法解决多问题",
+      "text": "中科院研发自进化元求解器，引入AI大语言模型智能体自主设计优化算法，一套算法解决多问题",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/049/998.htm",
+      "section": "tech",
+      "pub_time": 1798600231.0,
+      "pub_display": "12-30 11:10"
+    },
+    {
+      "index": 12,
+      "title": "最高法：人工智能系统不能作为专利法意义上的发明人",
+      "summary": "最高法明确人工智能系统不能作为专利法意义上的发明人，厘清AI创新法律边界",
+      "text": "最高法明确人工智能系统不能作为专利法意义上的发明人，厘清AI创新法律边界",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/031.htm",
+      "section": "tech",
+      "pub_time": 1798608849.0,
+      "pub_display": "12-30 13:34"
+    },
+    {
+      "index": 13,
+      "title": "云南迪庆德钦县城地质灾害避险搬迁第二批安置房交付",
+      "summary": "云南迪庆德钦县城地质灾害避险搬迁第二批安置房交付，受灾群众陆续入住",
+      "text": "云南迪庆德钦县城地质灾害避险搬迁第二批安置房交付，受灾群众陆续入住",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757569.shtml",
+      "section": "general",
+      "pub_time": 1798610415.0,
+      "pub_display": "12-30 14:00"
+    },
+    {
+      "index": 14,
+      "title": "成都六部门联合印发县中振兴六条措施 到2030年将新增学位1万个",
+      "summary": "成都六部门联合印发县中振兴六条措施，到2030年将新增学位1万个",
+      "text": "成都六部门联合印发县中振兴六条措施，到2030年将新增学位1万个",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757500.shtml",
+      "section": "general",
+      "pub_time": 1798603524.0,
+      "pub_display": "12-30 12:05"
+    },
+    {
+      "index": 15,
+      "title": "上海虹桥机场启用“浦东机场值机中心”：实现双向跨场值机，免去携带行李奔波",
+      "summary": "上海虹桥机场启用浦东机场值机中心，实现双向跨场值机，免去携带行李奔波",
+      "text": "上海虹桥机场启用浦东机场值机中心，实现双向跨场值机，免去携带行李奔波",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/028.htm",
+      "section": "general",
+      "pub_time": 1798608141.0,
+      "pub_display": "12-30 13:22"
+    },
+    {
+      "index": 16,
+      "title": "海南57项户籍业务实现“全省通办”",
+      "summary": "海南57项户籍业务实现全省通办，群众异地办事无需往返",
+      "text": "海南57项户籍业务实现全省通办，群众异地办事无需往返",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757504.shtml",
+      "section": "general",
+      "pub_time": 1798604143.0,
+      "pub_display": "12-30 12:15"
+    },
+    {
+      "index": 17,
+      "title": "海南20款App违法违规收集使用个人信息被责令限期整改",
+      "summary": "海南20款 App因违法违规收集使用个人信息被责令限期整改",
+      "text": "海南20款 App因违法违规收集使用个人信息被责令限期整改",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757505.shtml",
+      "section": "general",
+      "pub_time": 1798604053.0,
+      "pub_display": "12-30 12:14"
+    },
+    {
+      "index": 18,
+      "title": "琼州海峡海口“三港”或将于31日凌晨因雾停运",
+      "summary": "琼州海峡海口三港或于31日凌晨因雾停运，过海旅客需关注航班调整",
+      "text": "琼州海峡海口三港或于31日凌晨因雾停运，过海旅客需关注航班调整",
+      "source": "中新网",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-30/10757595.shtml",
+      "section": "general",
+      "pub_time": 1798612936.0,
+      "pub_display": "12-30 14:42"
+    }
+  ]
+}
