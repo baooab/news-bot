@@ -1,0 +1,219 @@
+{
+  "series": "科技资讯",
+  "headline": "国产算力硬件提速，华为昇腾单卡解码破5000 tokens/s",
+  "date": "2027-01-01",
+  "date_display": "2027年01月01日 星期五 农历冬月廿四",
+  "weekday": "星期五",
+  "lunar": "农历冬月廿四",
+  "overview": "本期要闻：华为昇腾 Atlas 650E 推理提速；高端光模块出口飙涨超 10000%；DeepSeek和豆包。",
+  "generated_at": "2027-01-01 04:18:57",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "summary": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "text": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/668.htm",
+      "section": "tech",
+      "pub_time": 1798702414.0,
+      "pub_display": "12-31 15:33"
+    },
+    {
+      "index": 2,
+      "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+      "summary": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+      "text": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/652.htm",
+      "section": "tech",
+      "pub_time": 1798693639.0,
+      "pub_display": "12-31 13:07"
+    },
+    {
+      "index": 3,
+      "title": "DeepSeek和豆包，悄悄改了营业执照",
+      "summary": "DeepSeek和豆包，悄悄改了营业执照",
+      "text": "DeepSeek和豆包，悄悄改了营业执照",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4134692658783747",
+      "section": "tech",
+      "pub_time": 1798680521.229,
+      "pub_display": "12-31 09:28"
+    },
+    {
+      "index": 4,
+      "title": "成立两年，估值超百亿，蚂蚁的野心藏不住了",
+      "summary": "蚂蚁灵波科技完成 60 亿元 A 轮融资，成立两年估值超百亿",
+      "text": "蚂蚁灵波科技完成 60 亿元 A 轮融资，成立两年估值超百亿",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4135376014534409",
+      "section": "tech",
+      "pub_time": 1798678273.376,
+      "pub_display": "12-31 08:51"
+    },
+    {
+      "index": 5,
+      "title": "理想汽车芯片子公司再获2亿元融资，累计融资18.25亿元",
+      "summary": "理想汽车芯片子公司再获 2 亿元融资，累计融资 18.25 亿元",
+      "text": "理想汽车芯片子公司再获 2 亿元融资，累计融资 18.25 亿元",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zJ85MZPghN",
+      "section": "tech",
+      "pub_time": 1798723098.0,
+      "pub_display": "12-31 21:18"
+    },
+    {
+      "index": 6,
+      "title": "头部关节模组厂商获近10亿元融资，产品加速规模化量产｜硬氪首发",
+      "summary": "头部关节模组厂商获近 10 亿元融资，人形机器人核心部件加速量产",
+      "text": "头部关节模组厂商获近 10 亿元融资，人形机器人核心部件加速量产",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4132952452146689",
+      "section": "tech",
+      "pub_time": 1798680600.337,
+      "pub_display": "12-31 09:30"
+    },
+    {
+      "index": 7,
+      "title": "中国芯片另辟蹊径：芯动科技展示3D堆叠芯片",
+      "summary": "芯动科技展示 3D 堆叠芯片，国产芯片在先进封装方向另辟蹊径",
+      "text": "芯动科技展示 3D 堆叠芯片，国产芯片在先进封装方向另辟蹊径",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zIg7v0N0n0",
+      "section": "tech",
+      "pub_time": 1798685340.0,
+      "pub_display": "12-31 10:49"
+    },
+    {
+      "index": 8,
+      "title": "龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，最终目标与 x86、ARM 三足鼎立",
+      "summary": "龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，目标与 x86、ARM 三足鼎立",
+      "text": "龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，目标与 x86、ARM 三足鼎立",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/659.htm",
+      "section": "tech",
+      "pub_time": 1798697721.0,
+      "pub_display": "12-31 14:15"
+    },
+    {
+      "index": 9,
+      "title": "国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料",
+      "summary": "长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料",
+      "text": "长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/587.htm",
+      "section": "tech",
+      "pub_time": 1798682857.0,
+      "pub_display": "12-31 10:07"
+    },
+    {
+      "index": 10,
+      "title": "上汽 MG 品牌 2026 年全球累计销量突破 111 万台，明年起面向中国大陆市场停产燃油车",
+      "summary": "上汽 MG 品牌 2026 年全球累计销量突破 111 万台，明年起面向中国大陆市场停产燃油车",
+      "text": "上汽 MG 品牌 2026 年全球累计销量突破 111 万台，明年起面向中国大陆市场停产燃油车",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/655.htm",
+      "section": "tech",
+      "pub_time": 1798694776.0,
+      "pub_display": "12-31 13:26"
+    },
+    {
+      "index": 11,
+      "title": "里程碑时刻！国产商用飞机 C909 和 C919 累计载客突破 5000 万人次",
+      "summary": "国产商用飞机 C909 和 C919 累计载客突破 5000 万人次",
+      "text": "国产商用飞机 C909 和 C919 累计载客突破 5000 万人次",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/648.htm",
+      "section": "tech",
+      "pub_time": 1798691494.0,
+      "pub_display": "12-31 12:31"
+    },
+    {
+      "index": 12,
+      "title": "储能电池出货全球第二：亿纬锂能预计 2026 全年归母净利润超 60.36 亿元，同比预增 46~56%",
+      "summary": "亿纬锂能预计 2026 全年归母净利润超 60.36 亿元，同比预增 46~56%，储能电池出货全球第二",
+      "text": "亿纬锂能预计 2026 全年归母净利润超 60.36 亿元，同比预增 46~56%，储能电池出货全球第二",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/528.htm",
+      "section": "tech",
+      "pub_time": 1798681458.0,
+      "pub_display": "12-31 09:44"
+    },
+    {
+      "index": 13,
+      "title": "上海约谈滴滴、享道、T3、曹操、高德等 10 家重点网约车及聚合平台，规范计价、加价、抽成与费用公示",
+      "summary": "上海约谈滴滴、享道、T3、曹操、高德等 10 家网约车及聚合平台，规范计价、加价、抽成与费用公示",
+      "text": "上海约谈滴滴、享道、T3、曹操、高德等 10 家网约车及聚合平台，规范计价、加价、抽成与费用公示",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/667.htm",
+      "section": "general",
+      "pub_time": 1798701604.0,
+      "pub_display": "12-31 15:20"
+    },
+    {
+      "index": 14,
+      "title": "深圳公积金新规：装修最高提取25万元，交物业费每月最高提取550元",
+      "summary": "深圳公积金新规：装修最高提取 25 万元，交物业费每月最高提取 550 元",
+      "text": "深圳公积金新规：装修最高提取 25 万元，交物业费每月最高提取 550 元",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798728460.292,
+      "pub_display": "12-31 22:47"
+    },
+    {
+      "index": 15,
+      "title": "宁夏固原市原州区发生4.1级地震，震源深度8千米",
+      "summary": "宁夏固原市原州区发生 4.1 级地震，震源深度 8 千米",
+      "text": "宁夏固原市原州区发生 4.1 级地震，震源深度 8 千米",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798745911.829,
+      "pub_display": "01-01 03:38"
+    },
+    {
+      "index": 16,
+      "title": "圆通回应寄件人名被改成“骨灰盒”：已当面道歉并改正，修改原因仍在调查",
+      "summary": "圆通回应寄件人名被改成“骨灰盒”：已当面道歉并改正，修改原因仍在调查",
+      "text": "圆通回应寄件人名被改成“骨灰盒”：已当面道歉并改正，修改原因仍在调查",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/649.htm",
+      "section": "general",
+      "pub_time": 1798691807.0,
+      "pub_display": "12-31 12:36"
+    },
+    {
+      "index": 17,
+      "title": "广西百色交警通报“一货车推行小轿车”：未造成人员受伤，双方就赔偿达成一致",
+      "summary": "",
+      "text": "广西百色交警通报“一货车推行小轿车”：未造成人员受伤，双方就赔偿达成一致",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798745602.806,
+      "pub_display": "01-01 03:33"
+    },
+    {
+      "index": 18,
+      "title": "2027，我们一路向前",
+      "summary": "",
+      "text": "2027，我们一路向前",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798732806.201,
+      "pub_display": "01-01 00:00"
+    }
+  ]
+}
