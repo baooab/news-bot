@@ -1,7 +1,23 @@
 {
-  "updated_at": "2027-01-01 04:18:57",
-  "total": 173,
+  "updated_at": "2027-01-02 04:37:16",
+  "total": 174,
   "briefs": [
+    {
+      "date": "2027-01-02",
+      "display": "2027年01月02日 星期六",
+      "series": "科技资讯",
+      "headline": "跨年大瓜！OpenAI，OpenAI负责人Tibo回应偷传数",
+      "count": 18,
+      "tech_quota": 12,
+      "general_quota": 6,
+      "sources": [
+        "36氪",
+        "IT之家",
+        "Solidot",
+        "凤凰科技",
+        "澎湃"
+      ]
+    },
     {
       "date": "2027-01-01",
       "display": "2027年01月01日 星期五",

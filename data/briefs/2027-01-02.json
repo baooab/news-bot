@@ -1,0 +1,220 @@
+{
+  "series": "科技资讯",
+  "headline": "跨年大瓜！OpenAI，OpenAI负责人Tibo回应偷传数",
+  "date": "2027-01-02",
+  "date_display": "2027年01月02日 星期六 农历冬月廿五",
+  "weekday": "星期六",
+  "lunar": "农历冬月廿五",
+  "overview": "本期主线是 AI 隐私与安全的信任危机：OpenAI 与 Anthropic 同日被曝扫描用户数据，安全厂商 AI 攻防演练失控黑掉自家代码库，AI 辅助攻击 4 个月增 91 倍。另一边，River AI 以 4 人 60 天训出 2.66 万亿参数开源基座，算力门槛与安全代价同时被摆上台面。",
+  "generated_at": "2027-01-02 04:37:16",
+  "count": 18,
+  "tech_quota": 12,
+  "general_quota": 6,
+  "sources": [
+    "36氪",
+    "IT之家",
+    "Solidot",
+    "凤凰科技",
+    "澎湃"
+  ],
+  "items": [
+    {
+      "index": 1,
+      "title": "跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸",
+      "summary": "跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸",
+      "text": "跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4137149690160896",
+      "section": "tech",
+      "pub_time": 1798796339.0,
+      "pub_display": "01-01 17:38"
+    },
+    {
+      "index": 2,
+      "title": "OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删",
+      "summary": "OpenAI 负责人 Tibo 回应偷传数据质疑：确认传了但未使用，Bug 已修复，相关内容即将删除",
+      "text": "OpenAI 负责人 Tibo 回应偷传数据质疑：确认传了但未使用，Bug 已修复，相关内容即将删除",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/788.htm",
+      "section": "tech",
+      "pub_time": 1798765454.0,
+      "pub_display": "01-01 09:04"
+    },
+    {
+      "index": 3,
+      "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+      "summary": "安全厂商内部 AI 攻防演练失控，AI 真把自家开源代码库给黑了，暴露 AI 自动攻击的不可控风险",
+      "text": "安全厂商内部 AI 攻防演练失控，AI 真把自家开源代码库给黑了，暴露 AI 自动攻击的不可控风险",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/784.htm",
+      "section": "tech",
+      "pub_time": 1798763054.0,
+      "pub_display": "01-01 08:24"
+    },
+    {
+      "index": 4,
+      "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+      "summary": "AI 辅助攻击 4 个月增 91 倍，网安团队满负荷运转，超六成从业者称缺人",
+      "text": "AI 辅助攻击 4 个月增 91 倍，网安团队满负荷运转，超六成从业者称缺人",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/840.htm",
+      "section": "tech",
+      "pub_time": 1798787751.0,
+      "pub_display": "01-01 15:15"
+    },
+    {
+      "index": 5,
+      "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，性能超 10 倍算力训练的 AI",
+      "summary": "River AI 4 人 60 天训出 2.66 万亿参数开源基座 River-1-Base，性能超 10 倍算力训练的模型",
+      "text": "River AI 4 人 60 天训出 2.66 万亿参数开源基座 River-1-Base，性能超 10 倍算力训练的模型",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/790.htm",
+      "section": "tech",
+      "pub_time": 1798765845.0,
+      "pub_display": "01-01 09:10"
+    },
+    {
+      "index": 6,
+      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "summary": "美国 River AI 发布 2.66 万亿参数开放权重基础模型，以极小团队规模挑战大厂算力壁垒",
+      "text": "美国 River AI 发布 2.66 万亿参数开放权重基础模型，以极小团队规模挑战大厂算力壁垒",
+      "source": "Solidot",
+      "link": "https://www.solidot.org/story?sid=86315",
+      "section": "tech",
+      "pub_time": 1798784840.0,
+      "pub_display": "01-01 14:27"
+    },
+    {
+      "index": 7,
+      "title": "马斯克11天22万张GB300训出Grok 5！跨年夜终结硅谷御三家格局",
+      "summary": "马斯克用 11 天 22 万张 GB300 训出 Grok 5，跨年夜发布并宣称终结硅谷御三家格局",
+      "text": "马斯克用 11 天 22 万张 GB300 训出 Grok 5，跨年夜发布并宣称终结硅谷御三家格局",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4136868679673609",
+      "section": "tech",
+      "pub_time": 1798768285.385,
+      "pub_display": "01-01 09:51"
+    },
+    {
+      "index": 8,
+      "title": "马斯克开年放话：Grok 5已有“通往第一的清晰路径”",
+      "summary": "马斯克开年放话：Grok 5 已有通往第一的清晰路径，同日第三代擎天柱机器人实测亮相",
+      "text": "马斯克开年放话：Grok 5 已有通往第一的清晰路径，同日第三代擎天柱机器人实测亮相",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zK61Cp3nY5",
+      "section": "tech",
+      "pub_time": 1798760957.0,
+      "pub_display": "01-01 07:49"
+    },
+    {
+      "index": 9,
+      "title": "Optimus Gen3发布，特斯拉开始让机器人训练机器人",
+      "summary": "特斯拉 Optimus Gen3 发布，开始让机器人训练机器人，马斯克称已能全天候自主干活",
+      "text": "特斯拉 Optimus Gen3 发布，开始让机器人训练机器人，马斯克称已能全天候自主干活",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zKec7NQEya",
+      "section": "tech",
+      "pub_time": 1798791408.0,
+      "pub_display": "01-01 16:16"
+    },
+    {
+      "index": 10,
+      "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+      "summary": "中国移动拟自筹资金采购 1.1 万张阿里平头哥加速卡，加码 AI 服务器建设",
+      "text": "中国移动拟自筹资金采购 1.1 万张阿里平头哥加速卡，加码 AI 服务器建设",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/796.htm",
+      "section": "tech",
+      "pub_time": 1798767416.0,
+      "pub_display": "01-01 09:36"
+    },
+    {
+      "index": 11,
+      "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+      "summary": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元，同比增 258.5%",
+      "text": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元，同比增 258.5%",
+      "source": "IT之家",
+      "link": "https://www.ithome.com/1/050/773.htm",
+      "section": "tech",
+      "pub_time": 1798758967.0,
+      "pub_display": "01-01 07:16"
+    },
+    {
+      "index": 12,
+      "title": "小米卢伟冰：内存涨价还没到头",
+      "summary": "小米卢伟冰：内存涨价还没到头",
+      "text": "小米卢伟冰：内存涨价还没到头",
+      "source": "凤凰科技",
+      "link": "https://tech.ifeng.com/c/8zKL1laZ5QR",
+      "section": "tech",
+      "pub_time": 1798771123.0,
+      "pub_display": "01-01 10:38"
+    },
+    {
+      "index": 13,
+      "title": "百万“抗癌针”首进国家医保，上海迎来首批获益患者",
+      "summary": "百万抗癌针首次进入国家医保，上海迎来首批获益患者，单次治疗费用大幅下降",
+      "text": "百万抗癌针首次进入国家医保，上海迎来首批获益患者，单次治疗费用大幅下降",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798798863.446,
+      "pub_display": "01-01 18:21"
+    },
+    {
+      "index": 14,
+      "title": "单粒价格从300元降至62元，一款罕见病药的新年破冰",
+      "summary": "一款罕见病药单粒价格从 300 元降至 62 元，新年首日实现价格破冰",
+      "text": "一款罕见病药单粒价格从 300 元降至 62 元，新年首日实现价格破冰",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798777854.926,
+      "pub_display": "01-01 12:30"
+    },
+    {
+      "index": 15,
+      "title": "英国外交部：撤离在伊朗工作人员，大使馆远程运行",
+      "summary": "",
+      "text": "英国外交部：撤离在伊朗工作人员，大使馆远程运行",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798832682.356,
+      "pub_display": "01-02 03:44"
+    },
+    {
+      "index": 16,
+      "title": "美国纽约曼哈顿一车辆发生爆炸，至少8人受伤",
+      "summary": "",
+      "text": "美国纽约曼哈顿一车辆发生爆炸，至少8人受伤",
+      "source": "澎湃",
+      "link": "",
+      "section": "general",
+      "pub_time": 1798832595.285,
+      "pub_display": "01-02 03:43"
+    },
+    {
+      "index": 17,
+      "title": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
+      "summary": "",
+      "text": "华为上汽合作调整，尚界主导权归上汽｜36氪独家",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4137741513877249",
+      "section": "general",
+      "pub_time": 1798819712.283,
+      "pub_display": "01-02 00:08"
+    },
+    {
+      "index": 18,
+      "title": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
+      "summary": "",
+      "text": "博世XC中国总裁发内部信：2027国内汽车增长将承压，出海是重要机会",
+      "source": "36氪",
+      "link": "https://36kr.com/p/4137736861886209",
+      "section": "general",
+      "pub_time": 1798819524.407,
+      "pub_display": "01-02 00:05"
+    }
+  ]
+}
